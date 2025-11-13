@@ -1,0 +1,4 @@
+/home/sky/tspi_sdk/Home_gateway/build/CMakeFiles/mqtt.dir
+/home/sky/tspi_sdk/Home_gateway/build/CMakeFiles/home_gatway.dir
+/home/sky/tspi_sdk/Home_gateway/build/CMakeFiles/edit_cache.dir
+/home/sky/tspi_sdk/Home_gateway/build/CMakeFiles/rebuild_cache.dir
