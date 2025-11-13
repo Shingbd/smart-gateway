@@ -117,19 +117,6 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named mqtt
-
-# Build rule for target.
-mqtt: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mqtt
-.PHONY : mqtt
-
-# fast build rule for target.
-mqtt/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mqtt.dir/build.make CMakeFiles/mqtt.dir/build
-.PHONY : mqtt/fast
-
-#=============================================================================
 # Target rules for targets named home_gatway
 
 # Build rule for target.
@@ -142,101 +129,81 @@ home_gatway/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/home_gatway.dir/build.make CMakeFiles/home_gatway.dir/build
 .PHONY : home_gatway/fast
 
-main.o: main.c.o
-.PHONY : main.o
+#=============================================================================
+# Target rules for targets named driver
+
+# Build rule for target.
+driver: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 driver
+.PHONY : driver
+
+# fast build rule for target.
+driver/fast:
+	$(MAKE) $(MAKESILENT) -f src/driver/CMakeFiles/driver.dir/build.make src/driver/CMakeFiles/driver.dir/build
+.PHONY : driver/fast
+
+#=============================================================================
+# Target rules for targets named protocol
+
+# Build rule for target.
+protocol: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 protocol
+.PHONY : protocol
+
+# fast build rule for target.
+protocol/fast:
+	$(MAKE) $(MAKESILENT) -f src/protocol/CMakeFiles/protocol.dir/build.make src/protocol/CMakeFiles/protocol.dir/build
+.PHONY : protocol/fast
+
+#=============================================================================
+# Target rules for targets named core
+
+# Build rule for target.
+core: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 core
+.PHONY : core
+
+# fast build rule for target.
+core/fast:
+	$(MAKE) $(MAKESILENT) -f src/core/CMakeFiles/core.dir/build.make src/core/CMakeFiles/core.dir/build
+.PHONY : core/fast
+
+#=============================================================================
+# Target rules for targets named app
+
+# Build rule for target.
+app: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 app
+.PHONY : app
+
+# fast build rule for target.
+app/fast:
+	$(MAKE) $(MAKESILENT) -f src/app/CMakeFiles/app.dir/build.make src/app/CMakeFiles/app.dir/build
+.PHONY : app/fast
+
+src/main.o: src/main.c.o
+.PHONY : src/main.o
 
 # target to build an object file
-main.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/home_gatway.dir/build.make CMakeFiles/home_gatway.dir/main.c.o
-.PHONY : main.c.o
+src/main.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/home_gatway.dir/build.make CMakeFiles/home_gatway.dir/src/main.c.o
+.PHONY : src/main.c.o
 
-main.i: main.c.i
-.PHONY : main.i
-
-# target to preprocess a source file
-main.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/home_gatway.dir/build.make CMakeFiles/home_gatway.dir/main.c.i
-.PHONY : main.c.i
-
-main.s: main.c.s
-.PHONY : main.s
-
-# target to generate assembly for a file
-main.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/home_gatway.dir/build.make CMakeFiles/home_gatway.dir/main.c.s
-.PHONY : main.c.s
-
-mqtt/MQTTAsync_publish.o: mqtt/MQTTAsync_publish.c.o
-.PHONY : mqtt/MQTTAsync_publish.o
-
-# target to build an object file
-mqtt/MQTTAsync_publish.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mqtt.dir/build.make CMakeFiles/mqtt.dir/mqtt/MQTTAsync_publish.c.o
-.PHONY : mqtt/MQTTAsync_publish.c.o
-
-mqtt/MQTTAsync_publish.i: mqtt/MQTTAsync_publish.c.i
-.PHONY : mqtt/MQTTAsync_publish.i
+src/main.i: src/main.c.i
+.PHONY : src/main.i
 
 # target to preprocess a source file
-mqtt/MQTTAsync_publish.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mqtt.dir/build.make CMakeFiles/mqtt.dir/mqtt/MQTTAsync_publish.c.i
-.PHONY : mqtt/MQTTAsync_publish.c.i
+src/main.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/home_gatway.dir/build.make CMakeFiles/home_gatway.dir/src/main.c.i
+.PHONY : src/main.c.i
 
-mqtt/MQTTAsync_publish.s: mqtt/MQTTAsync_publish.c.s
-.PHONY : mqtt/MQTTAsync_publish.s
-
-# target to generate assembly for a file
-mqtt/MQTTAsync_publish.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mqtt.dir/build.make CMakeFiles/mqtt.dir/mqtt/MQTTAsync_publish.c.s
-.PHONY : mqtt/MQTTAsync_publish.c.s
-
-mqtt/MQTTAsync_subscribe.o: mqtt/MQTTAsync_subscribe.c.o
-.PHONY : mqtt/MQTTAsync_subscribe.o
-
-# target to build an object file
-mqtt/MQTTAsync_subscribe.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mqtt.dir/build.make CMakeFiles/mqtt.dir/mqtt/MQTTAsync_subscribe.c.o
-.PHONY : mqtt/MQTTAsync_subscribe.c.o
-
-mqtt/MQTTAsync_subscribe.i: mqtt/MQTTAsync_subscribe.c.i
-.PHONY : mqtt/MQTTAsync_subscribe.i
-
-# target to preprocess a source file
-mqtt/MQTTAsync_subscribe.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mqtt.dir/build.make CMakeFiles/mqtt.dir/mqtt/MQTTAsync_subscribe.c.i
-.PHONY : mqtt/MQTTAsync_subscribe.c.i
-
-mqtt/MQTTAsync_subscribe.s: mqtt/MQTTAsync_subscribe.c.s
-.PHONY : mqtt/MQTTAsync_subscribe.s
+src/main.s: src/main.c.s
+.PHONY : src/main.s
 
 # target to generate assembly for a file
-mqtt/MQTTAsync_subscribe.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mqtt.dir/build.make CMakeFiles/mqtt.dir/mqtt/MQTTAsync_subscribe.c.s
-.PHONY : mqtt/MQTTAsync_subscribe.c.s
-
-mqtt/mqtt.o: mqtt/mqtt.c.o
-.PHONY : mqtt/mqtt.o
-
-# target to build an object file
-mqtt/mqtt.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mqtt.dir/build.make CMakeFiles/mqtt.dir/mqtt/mqtt.c.o
-.PHONY : mqtt/mqtt.c.o
-
-mqtt/mqtt.i: mqtt/mqtt.c.i
-.PHONY : mqtt/mqtt.i
-
-# target to preprocess a source file
-mqtt/mqtt.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mqtt.dir/build.make CMakeFiles/mqtt.dir/mqtt/mqtt.c.i
-.PHONY : mqtt/mqtt.c.i
-
-mqtt/mqtt.s: mqtt/mqtt.c.s
-.PHONY : mqtt/mqtt.s
-
-# target to generate assembly for a file
-mqtt/mqtt.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mqtt.dir/build.make CMakeFiles/mqtt.dir/mqtt/mqtt.c.s
-.PHONY : mqtt/mqtt.c.s
+src/main.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/home_gatway.dir/build.make CMakeFiles/home_gatway.dir/src/main.c.s
+.PHONY : src/main.c.s
 
 # Help Target
 help:
@@ -246,20 +213,14 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
+	@echo "... app"
+	@echo "... core"
+	@echo "... driver"
 	@echo "... home_gatway"
-	@echo "... mqtt"
-	@echo "... main.o"
-	@echo "... main.i"
-	@echo "... main.s"
-	@echo "... mqtt/MQTTAsync_publish.o"
-	@echo "... mqtt/MQTTAsync_publish.i"
-	@echo "... mqtt/MQTTAsync_publish.s"
-	@echo "... mqtt/MQTTAsync_subscribe.o"
-	@echo "... mqtt/MQTTAsync_subscribe.i"
-	@echo "... mqtt/MQTTAsync_subscribe.s"
-	@echo "... mqtt/mqtt.o"
-	@echo "... mqtt/mqtt.i"
-	@echo "... mqtt/mqtt.s"
+	@echo "... protocol"
+	@echo "... src/main.o"
+	@echo "... src/main.i"
+	@echo "... src/main.s"
 .PHONY : help
 
 

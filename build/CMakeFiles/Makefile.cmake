@@ -10,6 +10,10 @@ set(CMAKE_MAKEFILE_DEPENDS
   "/home/sky/tspi_sdk/Home_gateway/CMakeLists.txt"
   "CMakeFiles/3.28.3/CMakeCCompiler.cmake"
   "CMakeFiles/3.28.3/CMakeSystem.cmake"
+  "/home/sky/tspi_sdk/Home_gateway/src/app/CMakeLists.txt"
+  "/home/sky/tspi_sdk/Home_gateway/src/core/CMakeLists.txt"
+  "/home/sky/tspi_sdk/Home_gateway/src/driver/CMakeLists.txt"
+  "/home/sky/tspi_sdk/Home_gateway/src/protocol/CMakeLists.txt"
   "/usr/share/cmake-3.28/Modules/CMakeCInformation.cmake"
   "/usr/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake"
   "/usr/share/cmake-3.28/Modules/CMakeGenericSystem.cmake"
@@ -43,10 +47,17 @@ set(CMAKE_MAKEFILE_OUTPUTS
 # Byproducts of CMake generate step:
 set(CMAKE_MAKEFILE_PRODUCTS
   "CMakeFiles/CMakeDirectoryInformation.cmake"
+  "src/driver/CMakeFiles/CMakeDirectoryInformation.cmake"
+  "src/protocol/CMakeFiles/CMakeDirectoryInformation.cmake"
+  "src/core/CMakeFiles/CMakeDirectoryInformation.cmake"
+  "src/app/CMakeFiles/CMakeDirectoryInformation.cmake"
   )
 
 # Dependency information for all targets:
 set(CMAKE_DEPEND_INFO_FILES
-  "CMakeFiles/mqtt.dir/DependInfo.cmake"
   "CMakeFiles/home_gatway.dir/DependInfo.cmake"
+  "src/driver/CMakeFiles/driver.dir/DependInfo.cmake"
+  "src/protocol/CMakeFiles/protocol.dir/DependInfo.cmake"
+  "src/core/CMakeFiles/core.dir/DependInfo.cmake"
+  "src/app/CMakeFiles/app.dir/DependInfo.cmake"
   )

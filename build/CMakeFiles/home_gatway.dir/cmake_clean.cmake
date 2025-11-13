@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/home_gatway.dir/main.c.o"
-  "CMakeFiles/home_gatway.dir/main.c.o.d"
+  "CMakeFiles/home_gatway.dir/src/main.c.o"
+  "CMakeFiles/home_gatway.dir/src/main.c.o.d"
   "home_gatway"
   "home_gatway.pdb"
 )

@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/sky/tspi_sdk/Home_gateway/main.c" "CMakeFiles/home_gatway.dir/main.c.o" "gcc" "CMakeFiles/home_gatway.dir/main.c.o.d"
+  "/home/sky/tspi_sdk/Home_gateway/src/main.c" "CMakeFiles/home_gatway.dir/src/main.c.o" "gcc" "CMakeFiles/home_gatway.dir/src/main.c.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

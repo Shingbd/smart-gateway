@@ -69,30 +69,34 @@ include CMakeFiles/home_gatway.dir/progress.make
 # Include the compile flags for this target's objects.
 include CMakeFiles/home_gatway.dir/flags.make
 
-CMakeFiles/home_gatway.dir/main.c.o: CMakeFiles/home_gatway.dir/flags.make
-CMakeFiles/home_gatway.dir/main.c.o: /home/sky/tspi_sdk/Home_gateway/main.c
-CMakeFiles/home_gatway.dir/main.c.o: CMakeFiles/home_gatway.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/sky/tspi_sdk/Home_gateway/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/home_gatway.dir/main.c.o"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/home_gatway.dir/main.c.o -MF CMakeFiles/home_gatway.dir/main.c.o.d -o CMakeFiles/home_gatway.dir/main.c.o -c /home/sky/tspi_sdk/Home_gateway/main.c
+CMakeFiles/home_gatway.dir/src/main.c.o: CMakeFiles/home_gatway.dir/flags.make
+CMakeFiles/home_gatway.dir/src/main.c.o: /home/sky/tspi_sdk/Home_gateway/src/main.c
+CMakeFiles/home_gatway.dir/src/main.c.o: CMakeFiles/home_gatway.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/sky/tspi_sdk/Home_gateway/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/home_gatway.dir/src/main.c.o"
+	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/home_gatway.dir/src/main.c.o -MF CMakeFiles/home_gatway.dir/src/main.c.o.d -o CMakeFiles/home_gatway.dir/src/main.c.o -c /home/sky/tspi_sdk/Home_gateway/src/main.c
 
-CMakeFiles/home_gatway.dir/main.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/home_gatway.dir/main.c.i"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/sky/tspi_sdk/Home_gateway/main.c > CMakeFiles/home_gatway.dir/main.c.i
+CMakeFiles/home_gatway.dir/src/main.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/home_gatway.dir/src/main.c.i"
+	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/sky/tspi_sdk/Home_gateway/src/main.c > CMakeFiles/home_gatway.dir/src/main.c.i
 
-CMakeFiles/home_gatway.dir/main.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/home_gatway.dir/main.c.s"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/sky/tspi_sdk/Home_gateway/main.c -o CMakeFiles/home_gatway.dir/main.c.s
+CMakeFiles/home_gatway.dir/src/main.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/home_gatway.dir/src/main.c.s"
+	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/sky/tspi_sdk/Home_gateway/src/main.c -o CMakeFiles/home_gatway.dir/src/main.c.s
 
 # Object files for target home_gatway
 home_gatway_OBJECTS = \
-"CMakeFiles/home_gatway.dir/main.c.o"
+"CMakeFiles/home_gatway.dir/src/main.c.o"
 
 # External object files for target home_gatway
 home_gatway_EXTERNAL_OBJECTS =
 
-home_gatway: CMakeFiles/home_gatway.dir/main.c.o
+home_gatway: CMakeFiles/home_gatway.dir/src/main.c.o
 home_gatway: CMakeFiles/home_gatway.dir/build.make
-home_gatway: libmqtt.a
+home_gatway: src/app/libapp.a
+home_gatway: src/protocol/libprotocol.a
+home_gatway: src/core/libcore.a
+home_gatway: src/driver/libdriver.a
+home_gatway: src/protocol/libprotocol.a
 home_gatway: CMakeFiles/home_gatway.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/sky/tspi_sdk/Home_gateway/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking C executable home_gatway"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/home_gatway.dir/link.txt --verbose=$(VERBOSE)

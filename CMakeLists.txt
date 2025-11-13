@@ -17,24 +17,36 @@ find_package(Threads REQUIRED)
 
 
 # 添加头文件搜索路径
-include_directories(${PROJECT_SOURCE_DIR}/mqtt)
-include_directories(${MQTT_LIB_PATH}/include)
+include_directories(
+     ${PROJECT_SOURCE_DIR}/include
+     ${PROJECT_SOURCE_DIR}/include/driver
+     ${PROJECT_SOURCE_DIR}/include/protocol
+     ${PROJECT_SOURCE_DIR}/include/core
+     ${PROJECT_SOURCE_DIR}/include/app
+ )
+
 
 # 添加源文件
-file(GLOB MQTT_SRC "${PROJECT_SOURCE_DIR}/mqtt/*.c")
-set(MAIN_SOURCES "${PROJECT_SOURCE_DIR}/main.c")
-add_library(mqtt ${MQTT_SRC})
+add_subdirectory(src/driver)
+add_subdirectory(src/protocol)
+add_subdirectory(src/core)
+add_subdirectory(src/app)
 
-add_executable(home_gatway ${MAIN_SOURCES})
+#连接外部库
+link_directories(${PROJECT_SOURCE_DIR}/lib)
 
 
 
+add_executable(home_gatway src/main.c)
+
+# 在Linux中，依赖库应在使用它的库之前链接
 target_link_libraries(home_gatway
-    mqtt
+    app       # 应用库
+    protocol  # 包含MQTT实现的协议库
+    core      # 核心库
+    driver    # 驱动库
     ${CMAKE_THREAD_LIBS_INIT}  # 自动链接 pthread 或其他系统线程库
-    # ${MQTT_LIB_PATH}/lib/libpaho-mqtt3a.so
-    paho-mqtt3a
-    # -Wl,-rpath=/home/sky/paho.mqtt.c_result/lib
+    paho-mqtt3a  # MQTT客户端库
 )
 
 # 设置运行时库路径
