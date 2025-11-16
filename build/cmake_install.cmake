@@ -48,6 +48,7 @@ if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   include("/home/sky/tspi_sdk/Home_gateway/build/src/protocol/cmake_install.cmake")
   include("/home/sky/tspi_sdk/Home_gateway/build/src/core/cmake_install.cmake")
   include("/home/sky/tspi_sdk/Home_gateway/build/src/app/cmake_install.cmake")
+  include("/home/sky/tspi_sdk/Home_gateway/build/test/cmake_install.cmake")
 
 endif()
 

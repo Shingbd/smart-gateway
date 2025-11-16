@@ -1,2 +1,0 @@
-/usr/bin/ar qc libmqtt.a CMakeFiles/mqtt.dir/mqtt/MQTTAsync_publish.c.o CMakeFiles/mqtt.dir/mqtt/MQTTAsync_subscribe.c.o CMakeFiles/mqtt.dir/mqtt/mqtt.c.o
-/usr/bin/ranlib libmqtt.a

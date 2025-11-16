@@ -13,15 +13,21 @@
 },
 {
   "directory": "/home/sky/tspi_sdk/Home_gateway/build/src/protocol",
-  "command": "aarch64-linux-gnu-gcc  -I/home/sky/tspi_sdk/Home_gateway/include -I/home/sky/tspi_sdk/Home_gateway/include/driver -I/home/sky/tspi_sdk/Home_gateway/include/protocol -I/home/sky/tspi_sdk/Home_gateway/include/core -I/home/sky/tspi_sdk/Home_gateway/include/app -g -std=gnu11 -o CMakeFiles/protocol.dir/MQTTAsync_publish.c.o -c /home/sky/tspi_sdk/Home_gateway/src/protocol/MQTTAsync_publish.c",
-  "file": "/home/sky/tspi_sdk/Home_gateway/src/protocol/MQTTAsync_publish.c",
-  "output": "src/protocol/CMakeFiles/protocol.dir/MQTTAsync_publish.c.o"
+  "command": "aarch64-linux-gnu-gcc  -I/home/sky/tspi_sdk/Home_gateway/include -I/home/sky/tspi_sdk/Home_gateway/include/driver -I/home/sky/tspi_sdk/Home_gateway/include/protocol -I/home/sky/tspi_sdk/Home_gateway/include/core -I/home/sky/tspi_sdk/Home_gateway/include/app -g -std=gnu11 -o CMakeFiles/protocol.dir/mqtt.c.o -c /home/sky/tspi_sdk/Home_gateway/src/protocol/mqtt.c",
+  "file": "/home/sky/tspi_sdk/Home_gateway/src/protocol/mqtt.c",
+  "output": "src/protocol/CMakeFiles/protocol.dir/mqtt.c.o"
 },
 {
   "directory": "/home/sky/tspi_sdk/Home_gateway/build/src/protocol",
-  "command": "aarch64-linux-gnu-gcc  -I/home/sky/tspi_sdk/Home_gateway/include -I/home/sky/tspi_sdk/Home_gateway/include/driver -I/home/sky/tspi_sdk/Home_gateway/include/protocol -I/home/sky/tspi_sdk/Home_gateway/include/core -I/home/sky/tspi_sdk/Home_gateway/include/app -g -std=gnu11 -o CMakeFiles/protocol.dir/MQTTAsync_subscribe.c.o -c /home/sky/tspi_sdk/Home_gateway/src/protocol/MQTTAsync_subscribe.c",
-  "file": "/home/sky/tspi_sdk/Home_gateway/src/protocol/MQTTAsync_subscribe.c",
-  "output": "src/protocol/CMakeFiles/protocol.dir/MQTTAsync_subscribe.c.o"
+  "command": "aarch64-linux-gnu-gcc  -I/home/sky/tspi_sdk/Home_gateway/include -I/home/sky/tspi_sdk/Home_gateway/include/driver -I/home/sky/tspi_sdk/Home_gateway/include/protocol -I/home/sky/tspi_sdk/Home_gateway/include/core -I/home/sky/tspi_sdk/Home_gateway/include/app -g -std=gnu11 -o CMakeFiles/protocol.dir/mqtt_platform.c.o -c /home/sky/tspi_sdk/Home_gateway/src/protocol/mqtt_platform.c",
+  "file": "/home/sky/tspi_sdk/Home_gateway/src/protocol/mqtt_platform.c",
+  "output": "src/protocol/CMakeFiles/protocol.dir/mqtt_platform.c.o"
+},
+{
+  "directory": "/home/sky/tspi_sdk/Home_gateway/build/src/protocol",
+  "command": "aarch64-linux-gnu-gcc  -I/home/sky/tspi_sdk/Home_gateway/include -I/home/sky/tspi_sdk/Home_gateway/include/driver -I/home/sky/tspi_sdk/Home_gateway/include/protocol -I/home/sky/tspi_sdk/Home_gateway/include/core -I/home/sky/tspi_sdk/Home_gateway/include/app -g -std=gnu11 -o CMakeFiles/protocol.dir/mqtt_platform_mock.c.o -c /home/sky/tspi_sdk/Home_gateway/src/protocol/mqtt_platform_mock.c",
+  "file": "/home/sky/tspi_sdk/Home_gateway/src/protocol/mqtt_platform_mock.c",
+  "output": "src/protocol/CMakeFiles/protocol.dir/mqtt_platform_mock.c.o"
 },
 {
   "directory": "/home/sky/tspi_sdk/Home_gateway/build/src/core",
@@ -34,5 +40,11 @@
   "command": "aarch64-linux-gnu-gcc  -I/home/sky/tspi_sdk/Home_gateway/include -I/home/sky/tspi_sdk/Home_gateway/include/driver -I/home/sky/tspi_sdk/Home_gateway/include/protocol -I/home/sky/tspi_sdk/Home_gateway/include/core -I/home/sky/tspi_sdk/Home_gateway/include/app -g -std=gnu11 -o CMakeFiles/app.dir/app.c.o -c /home/sky/tspi_sdk/Home_gateway/src/app/app.c",
   "file": "/home/sky/tspi_sdk/Home_gateway/src/app/app.c",
   "output": "src/app/CMakeFiles/app.dir/app.c.o"
+},
+{
+  "directory": "/home/sky/tspi_sdk/Home_gateway/build/test",
+  "command": "aarch64-linux-gnu-gcc  -I/home/sky/tspi_sdk/Home_gateway/include -I/home/sky/tspi_sdk/Home_gateway/include/driver -I/home/sky/tspi_sdk/Home_gateway/include/protocol -I/home/sky/tspi_sdk/Home_gateway/include/core -I/home/sky/tspi_sdk/Home_gateway/include/app -g -std=gnu11 -o CMakeFiles/mqtt_test.dir/mqtt_test.c.o -c /home/sky/tspi_sdk/Home_gateway/test/mqtt_test.c",
+  "file": "/home/sky/tspi_sdk/Home_gateway/test/mqtt_test.c",
+  "output": "test/CMakeFiles/mqtt_test.dir/mqtt_test.c.o"
 }
 ]

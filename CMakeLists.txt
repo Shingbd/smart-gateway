@@ -32,6 +32,10 @@ add_subdirectory(src/protocol)
 add_subdirectory(src/core)
 add_subdirectory(src/app)
 
+# 添加测试目录
+enable_testing()
+add_subdirectory(test)
+
 #连接外部库
 link_directories(${PROJECT_SOURCE_DIR}/lib)
 

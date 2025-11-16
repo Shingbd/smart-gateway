@@ -1,2 +1,2 @@
-/usr/bin/ar qc libprotocol.a CMakeFiles/protocol.dir/MQTTAsync_publish.c.o CMakeFiles/protocol.dir/MQTTAsync_subscribe.c.o
+/usr/bin/ar qc libprotocol.a CMakeFiles/protocol.dir/mqtt.c.o CMakeFiles/protocol.dir/mqtt_platform.c.o CMakeFiles/protocol.dir/mqtt_platform_mock.c.o
 /usr/bin/ranlib libprotocol.a

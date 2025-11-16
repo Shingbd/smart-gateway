@@ -65,6 +65,16 @@ CMAKE_BINARY_DIR = /home/sky/tspi_sdk/Home_gateway/build
 #=============================================================================
 # Targets provided globally by CMake.
 
+# Special rule for the target test
+test:
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Running tests..."
+	/usr/bin/ctest --force-new-ctest-process $(ARGS)
+.PHONY : test
+
+# Special rule for the target test
+test/fast: test
+.PHONY : test/fast
+
 # Special rule for the target edit_cache
 edit_cache:
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "No interactive CMake dialog available..."
@@ -181,6 +191,19 @@ app/fast:
 	$(MAKE) $(MAKESILENT) -f src/app/CMakeFiles/app.dir/build.make src/app/CMakeFiles/app.dir/build
 .PHONY : app/fast
 
+#=============================================================================
+# Target rules for targets named mqtt_test
+
+# Build rule for target.
+mqtt_test: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mqtt_test
+.PHONY : mqtt_test
+
+# fast build rule for target.
+mqtt_test/fast:
+	$(MAKE) $(MAKESILENT) -f test/CMakeFiles/mqtt_test.dir/build.make test/CMakeFiles/mqtt_test.dir/build
+.PHONY : mqtt_test/fast
+
 src/main.o: src/main.c.o
 .PHONY : src/main.o
 
@@ -213,10 +236,12 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
+	@echo "... test"
 	@echo "... app"
 	@echo "... core"
 	@echo "... driver"
 	@echo "... home_gatway"
+	@echo "... mqtt_test"
 	@echo "... protocol"
 	@echo "... src/main.o"
 	@echo "... src/main.i"

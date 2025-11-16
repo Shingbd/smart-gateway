@@ -65,6 +65,16 @@ CMAKE_BINARY_DIR = /home/sky/tspi_sdk/Home_gateway/build
 #=============================================================================
 # Targets provided globally by CMake.
 
+# Special rule for the target test
+test:
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Running tests..."
+	/usr/bin/ctest --force-new-ctest-process $(ARGS)
+.PHONY : test
+
+# Special rule for the target test
+test/fast: test
+.PHONY : test/fast
+
 # Special rule for the target edit_cache
 edit_cache:
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "No interactive CMake dialog available..."
@@ -130,53 +140,77 @@ protocol/fast:
 	cd /home/sky/tspi_sdk/Home_gateway/build && $(MAKE) $(MAKESILENT) -f src/protocol/CMakeFiles/protocol.dir/build.make src/protocol/CMakeFiles/protocol.dir/build
 .PHONY : protocol/fast
 
-MQTTAsync_publish.o: MQTTAsync_publish.c.o
-.PHONY : MQTTAsync_publish.o
+mqtt.o: mqtt.c.o
+.PHONY : mqtt.o
 
 # target to build an object file
-MQTTAsync_publish.c.o:
-	cd /home/sky/tspi_sdk/Home_gateway/build && $(MAKE) $(MAKESILENT) -f src/protocol/CMakeFiles/protocol.dir/build.make src/protocol/CMakeFiles/protocol.dir/MQTTAsync_publish.c.o
-.PHONY : MQTTAsync_publish.c.o
+mqtt.c.o:
+	cd /home/sky/tspi_sdk/Home_gateway/build && $(MAKE) $(MAKESILENT) -f src/protocol/CMakeFiles/protocol.dir/build.make src/protocol/CMakeFiles/protocol.dir/mqtt.c.o
+.PHONY : mqtt.c.o
 
-MQTTAsync_publish.i: MQTTAsync_publish.c.i
-.PHONY : MQTTAsync_publish.i
+mqtt.i: mqtt.c.i
+.PHONY : mqtt.i
 
 # target to preprocess a source file
-MQTTAsync_publish.c.i:
-	cd /home/sky/tspi_sdk/Home_gateway/build && $(MAKE) $(MAKESILENT) -f src/protocol/CMakeFiles/protocol.dir/build.make src/protocol/CMakeFiles/protocol.dir/MQTTAsync_publish.c.i
-.PHONY : MQTTAsync_publish.c.i
+mqtt.c.i:
+	cd /home/sky/tspi_sdk/Home_gateway/build && $(MAKE) $(MAKESILENT) -f src/protocol/CMakeFiles/protocol.dir/build.make src/protocol/CMakeFiles/protocol.dir/mqtt.c.i
+.PHONY : mqtt.c.i
 
-MQTTAsync_publish.s: MQTTAsync_publish.c.s
-.PHONY : MQTTAsync_publish.s
+mqtt.s: mqtt.c.s
+.PHONY : mqtt.s
 
 # target to generate assembly for a file
-MQTTAsync_publish.c.s:
-	cd /home/sky/tspi_sdk/Home_gateway/build && $(MAKE) $(MAKESILENT) -f src/protocol/CMakeFiles/protocol.dir/build.make src/protocol/CMakeFiles/protocol.dir/MQTTAsync_publish.c.s
-.PHONY : MQTTAsync_publish.c.s
+mqtt.c.s:
+	cd /home/sky/tspi_sdk/Home_gateway/build && $(MAKE) $(MAKESILENT) -f src/protocol/CMakeFiles/protocol.dir/build.make src/protocol/CMakeFiles/protocol.dir/mqtt.c.s
+.PHONY : mqtt.c.s
 
-MQTTAsync_subscribe.o: MQTTAsync_subscribe.c.o
-.PHONY : MQTTAsync_subscribe.o
+mqtt_platform.o: mqtt_platform.c.o
+.PHONY : mqtt_platform.o
 
 # target to build an object file
-MQTTAsync_subscribe.c.o:
-	cd /home/sky/tspi_sdk/Home_gateway/build && $(MAKE) $(MAKESILENT) -f src/protocol/CMakeFiles/protocol.dir/build.make src/protocol/CMakeFiles/protocol.dir/MQTTAsync_subscribe.c.o
-.PHONY : MQTTAsync_subscribe.c.o
+mqtt_platform.c.o:
+	cd /home/sky/tspi_sdk/Home_gateway/build && $(MAKE) $(MAKESILENT) -f src/protocol/CMakeFiles/protocol.dir/build.make src/protocol/CMakeFiles/protocol.dir/mqtt_platform.c.o
+.PHONY : mqtt_platform.c.o
 
-MQTTAsync_subscribe.i: MQTTAsync_subscribe.c.i
-.PHONY : MQTTAsync_subscribe.i
+mqtt_platform.i: mqtt_platform.c.i
+.PHONY : mqtt_platform.i
 
 # target to preprocess a source file
-MQTTAsync_subscribe.c.i:
-	cd /home/sky/tspi_sdk/Home_gateway/build && $(MAKE) $(MAKESILENT) -f src/protocol/CMakeFiles/protocol.dir/build.make src/protocol/CMakeFiles/protocol.dir/MQTTAsync_subscribe.c.i
-.PHONY : MQTTAsync_subscribe.c.i
+mqtt_platform.c.i:
+	cd /home/sky/tspi_sdk/Home_gateway/build && $(MAKE) $(MAKESILENT) -f src/protocol/CMakeFiles/protocol.dir/build.make src/protocol/CMakeFiles/protocol.dir/mqtt_platform.c.i
+.PHONY : mqtt_platform.c.i
 
-MQTTAsync_subscribe.s: MQTTAsync_subscribe.c.s
-.PHONY : MQTTAsync_subscribe.s
+mqtt_platform.s: mqtt_platform.c.s
+.PHONY : mqtt_platform.s
 
 # target to generate assembly for a file
-MQTTAsync_subscribe.c.s:
-	cd /home/sky/tspi_sdk/Home_gateway/build && $(MAKE) $(MAKESILENT) -f src/protocol/CMakeFiles/protocol.dir/build.make src/protocol/CMakeFiles/protocol.dir/MQTTAsync_subscribe.c.s
-.PHONY : MQTTAsync_subscribe.c.s
+mqtt_platform.c.s:
+	cd /home/sky/tspi_sdk/Home_gateway/build && $(MAKE) $(MAKESILENT) -f src/protocol/CMakeFiles/protocol.dir/build.make src/protocol/CMakeFiles/protocol.dir/mqtt_platform.c.s
+.PHONY : mqtt_platform.c.s
+
+mqtt_platform_mock.o: mqtt_platform_mock.c.o
+.PHONY : mqtt_platform_mock.o
+
+# target to build an object file
+mqtt_platform_mock.c.o:
+	cd /home/sky/tspi_sdk/Home_gateway/build && $(MAKE) $(MAKESILENT) -f src/protocol/CMakeFiles/protocol.dir/build.make src/protocol/CMakeFiles/protocol.dir/mqtt_platform_mock.c.o
+.PHONY : mqtt_platform_mock.c.o
+
+mqtt_platform_mock.i: mqtt_platform_mock.c.i
+.PHONY : mqtt_platform_mock.i
+
+# target to preprocess a source file
+mqtt_platform_mock.c.i:
+	cd /home/sky/tspi_sdk/Home_gateway/build && $(MAKE) $(MAKESILENT) -f src/protocol/CMakeFiles/protocol.dir/build.make src/protocol/CMakeFiles/protocol.dir/mqtt_platform_mock.c.i
+.PHONY : mqtt_platform_mock.c.i
+
+mqtt_platform_mock.s: mqtt_platform_mock.c.s
+.PHONY : mqtt_platform_mock.s
+
+# target to generate assembly for a file
+mqtt_platform_mock.c.s:
+	cd /home/sky/tspi_sdk/Home_gateway/build && $(MAKE) $(MAKESILENT) -f src/protocol/CMakeFiles/protocol.dir/build.make src/protocol/CMakeFiles/protocol.dir/mqtt_platform_mock.c.s
+.PHONY : mqtt_platform_mock.c.s
 
 # Help Target
 help:
@@ -186,13 +220,17 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
+	@echo "... test"
 	@echo "... protocol"
-	@echo "... MQTTAsync_publish.o"
-	@echo "... MQTTAsync_publish.i"
-	@echo "... MQTTAsync_publish.s"
-	@echo "... MQTTAsync_subscribe.o"
-	@echo "... MQTTAsync_subscribe.i"
-	@echo "... MQTTAsync_subscribe.s"
+	@echo "... mqtt.o"
+	@echo "... mqtt.i"
+	@echo "... mqtt.s"
+	@echo "... mqtt_platform.o"
+	@echo "... mqtt_platform.i"
+	@echo "... mqtt_platform.s"
+	@echo "... mqtt_platform_mock.o"
+	@echo "... mqtt_platform_mock.i"
+	@echo "... mqtt_platform_mock.s"
 .PHONY : help
 
 

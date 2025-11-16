@@ -1,5 +1,13 @@
 # 协议层模块构建脚本
-file(GLOB PROTOCOL_SRCS *.c)
+# 明确列出需要的源文件，排除旧的MQTT实现
+set(PROTOCOL_SRCS
+    mqtt.c
+    mqtt_platform.c
+    mqtt_platform_mock.c
+    # 排除旧的MQTT实现文件
+    # MQTTAsync_publish.c
+    # MQTTAsync_subscribe.c
+)
 add_library(protocol STATIC ${PROTOCOL_SRCS})
 
 # 只链接必要的外部库，移除对driver的依赖以避免潜在的循环依赖问题

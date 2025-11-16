@@ -72,11 +72,13 @@ src/protocol/CMakeFiles/protocol.dir/MQTTAsync_subscribe.c.o: \
  /usr/aarch64-linux-gnu/include/string.h \
  /usr/aarch64-linux-gnu/include/strings.h \
  /home/sky/tspi_sdk/Home_gateway/include/protocol/mqtt.h \
- /usr/include/MQTTAsync.h /usr/include/MQTTExportDeclarations.h \
- /usr/include/MQTTProperties.h /usr/include/MQTTReasonCodes.h \
- /usr/include/MQTTSubscribeOpts.h /usr/include/MQTTClientPersistence.h \
+ /home/sky/tspi_sdk/Home_gateway/include/protocol/mqtt_platform.h \
  /usr/lib/gcc-cross/aarch64-linux-gnu/13/include/stdint.h \
  /usr/aarch64-linux-gnu/include/stdint.h \
  /usr/aarch64-linux-gnu/include/bits/wchar.h \
  /usr/aarch64-linux-gnu/include/bits/stdint-uintn.h \
- /usr/aarch64-linux-gnu/include/bits/stdint-least.h
+ /usr/aarch64-linux-gnu/include/bits/stdint-least.h \
+ /usr/lib/gcc-cross/aarch64-linux-gnu/13/include/stdbool.h \
+ /usr/include/MQTTAsync.h /usr/include/MQTTExportDeclarations.h \
+ /usr/include/MQTTProperties.h /usr/include/MQTTReasonCodes.h \
+ /usr/include/MQTTSubscribeOpts.h /usr/include/MQTTClientPersistence.h

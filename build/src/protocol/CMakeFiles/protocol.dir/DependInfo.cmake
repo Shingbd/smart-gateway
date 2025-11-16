@@ -8,8 +8,9 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/sky/tspi_sdk/Home_gateway/src/protocol/MQTTAsync_publish.c" "src/protocol/CMakeFiles/protocol.dir/MQTTAsync_publish.c.o" "gcc" "src/protocol/CMakeFiles/protocol.dir/MQTTAsync_publish.c.o.d"
-  "/home/sky/tspi_sdk/Home_gateway/src/protocol/MQTTAsync_subscribe.c" "src/protocol/CMakeFiles/protocol.dir/MQTTAsync_subscribe.c.o" "gcc" "src/protocol/CMakeFiles/protocol.dir/MQTTAsync_subscribe.c.o.d"
+  "/home/sky/tspi_sdk/Home_gateway/src/protocol/mqtt.c" "src/protocol/CMakeFiles/protocol.dir/mqtt.c.o" "gcc" "src/protocol/CMakeFiles/protocol.dir/mqtt.c.o.d"
+  "/home/sky/tspi_sdk/Home_gateway/src/protocol/mqtt_platform.c" "src/protocol/CMakeFiles/protocol.dir/mqtt_platform.c.o" "gcc" "src/protocol/CMakeFiles/protocol.dir/mqtt_platform.c.o.d"
+  "/home/sky/tspi_sdk/Home_gateway/src/protocol/mqtt_platform_mock.c" "src/protocol/CMakeFiles/protocol.dir/mqtt_platform_mock.c.o" "gcc" "src/protocol/CMakeFiles/protocol.dir/mqtt_platform_mock.c.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.
