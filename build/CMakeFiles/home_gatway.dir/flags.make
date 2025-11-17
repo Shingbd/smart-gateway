@@ -4,7 +4,7 @@
 # compile C with aarch64-linux-gnu-gcc
 C_DEFINES = 
 
-C_INCLUDES = -I/home/sky/tspi_sdk/Home_gateway/include -I/home/sky/tspi_sdk/Home_gateway/include/driver -I/home/sky/tspi_sdk/Home_gateway/include/protocol -I/home/sky/tspi_sdk/Home_gateway/include/core -I/home/sky/tspi_sdk/Home_gateway/include/app
+C_INCLUDES = -I/home/sky/tspi_sdk/Home_gateway/include -I/home/sky/tspi_sdk/Home_gateway/include/driver -I/home/sky/tspi_sdk/Home_gateway/include/protocol -I/home/sky/tspi_sdk/Home_gateway/include/core -I/home/sky/tspi_sdk/Home_gateway/include/app -I/home/sky/tspi_sdk/Home_gateway/include/common
 
-C_FLAGS = -g -std=gnu11
+C_FLAGS = -std=gnu11
 

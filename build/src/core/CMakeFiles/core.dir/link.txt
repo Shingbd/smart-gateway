@@ -1,2 +1,2 @@
-/usr/bin/ar qc libcore.a CMakeFiles/core.dir/core.c.o
-/usr/bin/ranlib libcore.a
+/usr/bin/aarch64-linux-gnu-ar qc libcore.a CMakeFiles/core.dir/core.c.o
+/usr/bin/aarch64-linux-gnu-ranlib libcore.a

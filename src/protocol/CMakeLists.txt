@@ -1,12 +1,9 @@
 # 协议层模块构建脚本
 # 明确列出需要的源文件，排除旧的MQTT实现
 set(PROTOCOL_SRCS
-    mqtt.c
     mqtt_platform.c
     mqtt_platform_mock.c
-    # 排除旧的MQTT实现文件
-    # MQTTAsync_publish.c
-    # MQTTAsync_subscribe.c
+    usart.c
 )
 add_library(protocol STATIC ${PROTOCOL_SRCS})
 

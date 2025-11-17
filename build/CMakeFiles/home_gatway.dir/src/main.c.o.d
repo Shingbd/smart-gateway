@@ -71,4 +71,50 @@ CMakeFiles/home_gatway.dir/src/main.c.o: \
  /usr/aarch64-linux-gnu/include/bits/wchar.h \
  /usr/aarch64-linux-gnu/include/bits/stdint-uintn.h \
  /usr/aarch64-linux-gnu/include/bits/stdint-least.h \
- /usr/lib/gcc-cross/aarch64-linux-gnu/13/include/stdbool.h
+ /usr/lib/gcc-cross/aarch64-linux-gnu/13/include/stdbool.h \
+ /usr/aarch64-linux-gnu/include/signal.h \
+ /usr/aarch64-linux-gnu/include/bits/signum-generic.h \
+ /usr/aarch64-linux-gnu/include/bits/signum-arch.h \
+ /usr/aarch64-linux-gnu/include/bits/types/sig_atomic_t.h \
+ /usr/aarch64-linux-gnu/include/bits/types/siginfo_t.h \
+ /usr/aarch64-linux-gnu/include/bits/types/__sigval_t.h \
+ /usr/aarch64-linux-gnu/include/bits/siginfo-arch.h \
+ /usr/aarch64-linux-gnu/include/bits/siginfo-consts.h \
+ /usr/aarch64-linux-gnu/include/bits/types/sigval_t.h \
+ /usr/aarch64-linux-gnu/include/bits/types/sigevent_t.h \
+ /usr/aarch64-linux-gnu/include/bits/sigevent-consts.h \
+ /usr/aarch64-linux-gnu/include/bits/sigaction.h \
+ /usr/aarch64-linux-gnu/include/bits/sigcontext.h \
+ /usr/aarch64-linux-gnu/include/asm/sigcontext.h \
+ /usr/aarch64-linux-gnu/include/linux/types.h \
+ /usr/aarch64-linux-gnu/include/asm/types.h \
+ /usr/aarch64-linux-gnu/include/asm-generic/types.h \
+ /usr/aarch64-linux-gnu/include/asm-generic/int-ll64.h \
+ /usr/aarch64-linux-gnu/include/asm/bitsperlong.h \
+ /usr/aarch64-linux-gnu/include/asm-generic/bitsperlong.h \
+ /usr/aarch64-linux-gnu/include/linux/posix_types.h \
+ /usr/aarch64-linux-gnu/include/linux/stddef.h \
+ /usr/aarch64-linux-gnu/include/asm/posix_types.h \
+ /usr/aarch64-linux-gnu/include/asm-generic/posix_types.h \
+ /usr/aarch64-linux-gnu/include/asm/sve_context.h \
+ /usr/aarch64-linux-gnu/include/bits/types/stack_t.h \
+ /usr/aarch64-linux-gnu/include/sys/ucontext.h \
+ /usr/aarch64-linux-gnu/include/sys/procfs.h \
+ /usr/aarch64-linux-gnu/include/sys/time.h \
+ /usr/aarch64-linux-gnu/include/sys/user.h \
+ /usr/aarch64-linux-gnu/include/bits/procfs.h \
+ /usr/aarch64-linux-gnu/include/bits/procfs-id.h \
+ /usr/aarch64-linux-gnu/include/bits/procfs-prregset.h \
+ /usr/aarch64-linux-gnu/include/bits/procfs-extra.h \
+ /usr/aarch64-linux-gnu/include/bits/sigstack.h \
+ /usr/aarch64-linux-gnu/include/bits/sigstksz.h \
+ /usr/aarch64-linux-gnu/include/bits/ss_flags.h \
+ /usr/aarch64-linux-gnu/include/bits/types/struct_sigstack.h \
+ /usr/aarch64-linux-gnu/include/bits/sigthread.h \
+ /usr/aarch64-linux-gnu/include/bits/signal_ext.h \
+ /home/sky/tspi_sdk/Home_gateway/include/protocol/usart.h \
+ /usr/aarch64-linux-gnu/include/fcntl.h \
+ /usr/aarch64-linux-gnu/include/bits/fcntl.h \
+ /usr/aarch64-linux-gnu/include/bits/fcntl-linux.h \
+ /usr/aarch64-linux-gnu/include/bits/stat.h \
+ /usr/aarch64-linux-gnu/include/bits/struct_stat.h

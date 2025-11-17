@@ -1,1 +1,1 @@
-aarch64-linux-gnu-gcc -g CMakeFiles/mqtt_test.dir/mqtt_test.c.o -o mqtt_test   -L/home/sky/tspi_sdk/lib/dl/paho.mqtt.c_result/lib  -Wl,-rpath,/home/sky/tspi_sdk/lib/dl/paho.mqtt.c_result/lib ../src/protocol/libprotocol.a -lpaho-mqtt3a 
+aarch64-linux-gnu-gcc CMakeFiles/mqtt_test.dir/mqtt_test.c.o -o mqtt_test   -L/home/sky/tspi_sdk/lib/dl/paho.mqtt.c_result/lib  -Wl,-rpath,/home/sky/tspi_sdk/lib/dl/paho.mqtt.c_result/lib ../src/protocol/libprotocol.a -lpaho-mqtt3a 

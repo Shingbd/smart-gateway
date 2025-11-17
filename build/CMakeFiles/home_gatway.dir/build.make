@@ -96,6 +96,8 @@ home_gatway: src/app/libapp.a
 home_gatway: src/protocol/libprotocol.a
 home_gatway: src/core/libcore.a
 home_gatway: src/driver/libdriver.a
+home_gatway: src/common/libcommon.a
+home_gatway: src/core/libcore.a
 home_gatway: src/protocol/libprotocol.a
 home_gatway: CMakeFiles/home_gatway.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/sky/tspi_sdk/Home_gateway/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking C executable home_gatway"

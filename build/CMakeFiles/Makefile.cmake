@@ -11,6 +11,7 @@ set(CMAKE_MAKEFILE_DEPENDS
   "CMakeFiles/3.28.3/CMakeCCompiler.cmake"
   "CMakeFiles/3.28.3/CMakeSystem.cmake"
   "/home/sky/tspi_sdk/Home_gateway/src/app/CMakeLists.txt"
+  "/home/sky/tspi_sdk/Home_gateway/src/common/CMakeLists.txt"
   "/home/sky/tspi_sdk/Home_gateway/src/core/CMakeLists.txt"
   "/home/sky/tspi_sdk/Home_gateway/src/driver/CMakeLists.txt"
   "/home/sky/tspi_sdk/Home_gateway/src/protocol/CMakeLists.txt"
@@ -115,6 +116,7 @@ set(CMAKE_MAKEFILE_PRODUCTS
   "src/protocol/CMakeFiles/CMakeDirectoryInformation.cmake"
   "src/core/CMakeFiles/CMakeDirectoryInformation.cmake"
   "src/app/CMakeFiles/CMakeDirectoryInformation.cmake"
+  "src/common/CMakeFiles/CMakeDirectoryInformation.cmake"
   "test/CMakeFiles/CMakeDirectoryInformation.cmake"
   )
 
@@ -125,5 +127,6 @@ set(CMAKE_DEPEND_INFO_FILES
   "src/protocol/CMakeFiles/protocol.dir/DependInfo.cmake"
   "src/core/CMakeFiles/core.dir/DependInfo.cmake"
   "src/app/CMakeFiles/app.dir/DependInfo.cmake"
+  "src/common/CMakeFiles/common.dir/DependInfo.cmake"
   "test/CMakeFiles/mqtt_test.dir/DependInfo.cmake"
   )

@@ -12,7 +12,7 @@ if(NOT DEFINED CMAKE_INSTALL_CONFIG_NAME)
     string(REGEX REPLACE "^[^A-Za-z0-9_]+" ""
            CMAKE_INSTALL_CONFIG_NAME "${BUILD_TYPE}")
   else()
-    set(CMAKE_INSTALL_CONFIG_NAME "Debug")
+    set(CMAKE_INSTALL_CONFIG_NAME "")
   endif()
   message(STATUS "Install configuration: \"${CMAKE_INSTALL_CONFIG_NAME}\"")
 endif()
@@ -39,7 +39,7 @@ endif()
 
 # Set default install directory permissions.
 if(NOT DEFINED CMAKE_OBJDUMP)
-  set(CMAKE_OBJDUMP "/usr/bin/objdump")
+  set(CMAKE_OBJDUMP "/usr/bin/aarch64-linux-gnu-objdump")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
@@ -48,6 +48,7 @@ if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   include("/home/sky/tspi_sdk/Home_gateway/build/src/protocol/cmake_install.cmake")
   include("/home/sky/tspi_sdk/Home_gateway/build/src/core/cmake_install.cmake")
   include("/home/sky/tspi_sdk/Home_gateway/build/src/app/cmake_install.cmake")
+  include("/home/sky/tspi_sdk/Home_gateway/build/src/common/cmake_install.cmake")
   include("/home/sky/tspi_sdk/Home_gateway/build/test/cmake_install.cmake")
 
 endif()

@@ -1,2 +1,2 @@
-/usr/bin/ar qc libapp.a CMakeFiles/app.dir/app.c.o
-/usr/bin/ranlib libapp.a
+/usr/bin/aarch64-linux-gnu-ar qc libapp.a CMakeFiles/app.dir/app.c.o
+/usr/bin/aarch64-linux-gnu-ranlib libapp.a

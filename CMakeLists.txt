@@ -23,6 +23,7 @@ include_directories(
      ${PROJECT_SOURCE_DIR}/include/protocol
      ${PROJECT_SOURCE_DIR}/include/core
      ${PROJECT_SOURCE_DIR}/include/app
+     ${PROJECT_SOURCE_DIR}/include/common
  )
 
 
@@ -31,6 +32,7 @@ add_subdirectory(src/driver)
 add_subdirectory(src/protocol)
 add_subdirectory(src/core)
 add_subdirectory(src/app)
+add_subdirectory(src/common)
 
 # 添加测试目录
 enable_testing()
@@ -49,6 +51,7 @@ target_link_libraries(home_gatway
     protocol  # 包含MQTT实现的协议库
     core      # 核心库
     driver    # 驱动库
+    common    # 公共库
     ${CMAKE_THREAD_LIBS_INIT}  # 自动链接 pthread 或其他系统线程库
     paho-mqtt3a  # MQTT客户端库
 )

@@ -1,10 +1,10 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/protocol.dir/mqtt.c.o"
-  "CMakeFiles/protocol.dir/mqtt.c.o.d"
   "CMakeFiles/protocol.dir/mqtt_platform.c.o"
   "CMakeFiles/protocol.dir/mqtt_platform.c.o.d"
   "CMakeFiles/protocol.dir/mqtt_platform_mock.c.o"
   "CMakeFiles/protocol.dir/mqtt_platform_mock.c.o.d"
+  "CMakeFiles/protocol.dir/usart.c.o"
+  "CMakeFiles/protocol.dir/usart.c.o.d"
   "libprotocol.a"
   "libprotocol.pdb"
 )

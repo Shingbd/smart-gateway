@@ -192,6 +192,19 @@ app/fast:
 .PHONY : app/fast
 
 #=============================================================================
+# Target rules for targets named common
+
+# Build rule for target.
+common: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 common
+.PHONY : common
+
+# fast build rule for target.
+common/fast:
+	$(MAKE) $(MAKESILENT) -f src/common/CMakeFiles/common.dir/build.make src/common/CMakeFiles/common.dir/build
+.PHONY : common/fast
+
+#=============================================================================
 # Target rules for targets named mqtt_test
 
 # Build rule for target.
@@ -238,6 +251,7 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... test"
 	@echo "... app"
+	@echo "... common"
 	@echo "... core"
 	@echo "... driver"
 	@echo "... home_gatway"
