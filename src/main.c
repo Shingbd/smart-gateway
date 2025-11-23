@@ -6,14 +6,17 @@
 #include <signal.h>
 #include "usart.h"
 #include <fcntl.h>
+#include <pthread.h>
 
 // 静态全局上下文，用于在信号处理函数中安全访问资源
 static struct {
-    mqtt_client_t *client;
     volatile sig_atomic_t exit_flag;  // 用于安全地从信号处理函数设置退出标志
-} g_signal_context = {NULL, 0};
+} g_signal_context = {0};
 
+// 函数宣称
 static void signal_handler(int sig);
+static void *mqtt_service(void *arg);
+
 
 // 简单的MQTT状态回调处理
 void mqtt_state_change_handler(mqtt_state_t state, void* context) {
@@ -42,13 +45,8 @@ int main(int argc, char const *argv[])
 {
     printf("智能家居网关启动\n");
 
-
-    int fd = open(USART_FD, O_RDWR | O_NOCTTY | O_NDELAY);
-    if(fd == -1){
-        perror("open");
-        exit(-1);
-    }
-    uart_init(fd, 115200, 8, 'N', 1); 
+    pthread_t mqtt_tid;
+    int mqtt_ret = pthread_create(&mqtt_tid, NULL, mqtt_service, NULL);
 
     // 使用sigaction替代signal，更安全和可移植    
     struct sigaction sa;
@@ -61,11 +59,19 @@ int main(int argc, char const *argv[])
         exit(-1);
     }
         
+    //主循环
+    while(!g_signal_context.exit_flag){
 
-    // 平台初始化
+    }
+    sleep(3);
+    printf("主线程退出\r\n");
+}
+
+static void *mqtt_service(void *arg) {
+     // 平台初始化
     if (mqtt_platform_init() != 0) {
         printf("MQTT平台初始化失败\n");
-        return -1;
+        return NULL;
     }
     
     // 创建MQTT客户端
@@ -73,18 +79,16 @@ int main(int argc, char const *argv[])
     if (client == NULL) {
         printf("MQTT客户端创建失败\n");
         mqtt_platform_deinit();
-        return -1;
+        return NULL;
     }
     
-    // 将客户端指针保存到全局上下文，供信号处理函数使用
-    g_signal_context.client = client;
     client->interface->set_message_callback(client->instance, mqtt_message_received_handler, NULL);
     client->interface->set_state_callback(client->instance, mqtt_state_change_handler, NULL);
     if (client->interface->connect(client->instance) != 0) {
         printf("MQTT连接失败\n");
         mqtt_client_destroy(client);
         mqtt_platform_deinit();
-        return -1;
+        return NULL;
     }
     sleep(2); // 等待连接稳定
     // 订阅主题
@@ -95,16 +99,14 @@ int main(int argc, char const *argv[])
     // 主循环
     int message_count = 0;
     char payload[100];
-    
+    // 准备消息
+    mqtt_message_t message = {
+        .topic = "tspi0",
+        .payload = payload,
+        .qos = 1,
+        .retained = false
+    };
     while(!g_signal_context.exit_flag) {
-        // 准备消息
-        mqtt_message_t message = {
-            .topic = "tspi0",
-            .payload = payload,
-            .qos = 1,
-            .retained = false
-        };
-        
         // 生成测试消息
         snprintf(payload, sizeof(payload), "测试消息内容 - 消息编号: %d", message_count++);
         message.payload_len = strlen(payload);
@@ -113,8 +115,6 @@ int main(int argc, char const *argv[])
         if (client->interface->publish(client->instance, &message) != 0) {
             printf("消息发布失败\n");
         }
-
-        uart_write(fd, "USART初始化成功\n", strlen("USART初始化成功\n"));
         sleep(2); // 5秒发送一次消息
     }    
 
@@ -125,15 +125,13 @@ int main(int argc, char const *argv[])
         client->interface->disconnect(client->instance);
         // 销毁客户端
         mqtt_client_destroy(client);
-        g_signal_context.client = NULL;
+        client = NULL;
     }
     // 平台反初始化
     mqtt_platform_deinit();
     printf("资源清理完成，程序退出\n");
-    close(fd);  // 关闭串口
-    return 0;
+    return NULL;
 }
-
 
 static void signal_handler(int sig) {
     printf("收到信号 %d，正在设置退出标志...\n", sig);

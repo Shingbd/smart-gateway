@@ -54,7 +54,7 @@
 			"compileCommandFragments" : 
 			[
 				{
-					"fragment" : "-std=gnu11"
+					"fragment" : "-g -std=gnu11"
 				}
 			],
 			"includes" : 

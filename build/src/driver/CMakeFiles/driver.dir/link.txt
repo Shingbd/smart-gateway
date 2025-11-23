@@ -1,2 +1,2 @@
-/usr/bin/aarch64-linux-gnu-ar qc libdriver.a CMakeFiles/driver.dir/driver.c.o
-/usr/bin/aarch64-linux-gnu-ranlib libdriver.a
+/usr/bin/ar qc libdriver.a CMakeFiles/driver.dir/driver.c.o
+/usr/bin/ranlib libdriver.a

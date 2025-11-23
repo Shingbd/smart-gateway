@@ -1,2 +1,2 @@
-/usr/bin/aarch64-linux-gnu-ar qc libcommon.a CMakeFiles/common.dir/list.c.o
-/usr/bin/aarch64-linux-gnu-ranlib libcommon.a
+/usr/bin/ar qc libcommon.a CMakeFiles/common.dir/list.c.o
+/usr/bin/ranlib libcommon.a
