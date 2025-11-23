@@ -164,6 +164,30 @@ driver.c.s:
 	cd /home/sky/tspi_sdk/Home_gateway/build && $(MAKE) $(MAKESILENT) -f src/driver/CMakeFiles/driver.dir/build.make src/driver/CMakeFiles/driver.dir/driver.c.s
 .PHONY : driver.c.s
 
+usart.o: usart.c.o
+.PHONY : usart.o
+
+# target to build an object file
+usart.c.o:
+	cd /home/sky/tspi_sdk/Home_gateway/build && $(MAKE) $(MAKESILENT) -f src/driver/CMakeFiles/driver.dir/build.make src/driver/CMakeFiles/driver.dir/usart.c.o
+.PHONY : usart.c.o
+
+usart.i: usart.c.i
+.PHONY : usart.i
+
+# target to preprocess a source file
+usart.c.i:
+	cd /home/sky/tspi_sdk/Home_gateway/build && $(MAKE) $(MAKESILENT) -f src/driver/CMakeFiles/driver.dir/build.make src/driver/CMakeFiles/driver.dir/usart.c.i
+.PHONY : usart.c.i
+
+usart.s: usart.c.s
+.PHONY : usart.s
+
+# target to generate assembly for a file
+usart.c.s:
+	cd /home/sky/tspi_sdk/Home_gateway/build && $(MAKE) $(MAKESILENT) -f src/driver/CMakeFiles/driver.dir/build.make src/driver/CMakeFiles/driver.dir/usart.c.s
+.PHONY : usart.c.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -177,6 +201,9 @@ help:
 	@echo "... driver.o"
 	@echo "... driver.i"
 	@echo "... driver.s"
+	@echo "... usart.o"
+	@echo "... usart.i"
+	@echo "... usart.s"
 .PHONY : help
 
 

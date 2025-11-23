@@ -1,6 +1,8 @@
 file(REMOVE_RECURSE
   "CMakeFiles/driver.dir/driver.c.o"
   "CMakeFiles/driver.dir/driver.c.o.d"
+  "CMakeFiles/driver.dir/usart.c.o"
+  "CMakeFiles/driver.dir/usart.c.o.d"
   "libdriver.a"
   "libdriver.pdb"
 )

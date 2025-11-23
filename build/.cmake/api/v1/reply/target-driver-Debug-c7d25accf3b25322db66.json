@@ -3,7 +3,7 @@
 	"artifacts" : 
 	[
 		{
-			"path" : "src/protocol/libprotocol.a"
+			"path" : "src/driver/libdriver.a"
 		}
 	],
 	"backtrace" : 1,
@@ -16,7 +16,7 @@
 		],
 		"files" : 
 		[
-			"src/protocol/CMakeLists.txt",
+			"src/driver/CMakeLists.txt",
 			"CMakeLists.txt"
 		],
 		"nodes" : 
@@ -27,7 +27,7 @@
 			{
 				"command" : 0,
 				"file" : 0,
-				"line" : 8,
+				"line" : 3,
 				"parent" : 0
 			},
 			{
@@ -89,18 +89,17 @@
 			"sourceIndexes" : 
 			[
 				0,
-				1,
-				2
+				1
 			]
 		}
 	],
-	"id" : "protocol::@265c2c6246c6aa3fd761",
-	"name" : "protocol",
-	"nameOnDisk" : "libprotocol.a",
+	"id" : "driver::@49e83f50c4c71b496537",
+	"name" : "driver",
+	"nameOnDisk" : "libdriver.a",
 	"paths" : 
 	{
-		"build" : "src/protocol",
-		"source" : "src/protocol"
+		"build" : "src/driver",
+		"source" : "src/driver"
 	},
 	"sourceGroups" : 
 	[
@@ -109,8 +108,7 @@
 			"sourceIndexes" : 
 			[
 				0,
-				1,
-				2
+				1
 			]
 		}
 	],
@@ -119,19 +117,13 @@
 		{
 			"backtrace" : 1,
 			"compileGroupIndex" : 0,
-			"path" : "src/protocol/mqtt_platform.c",
+			"path" : "src/driver/driver.c",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 1,
 			"compileGroupIndex" : 0,
-			"path" : "src/protocol/mqtt_platform_mock.c",
-			"sourceGroupIndex" : 0
-		},
-		{
-			"backtrace" : 1,
-			"compileGroupIndex" : 0,
-			"path" : "src/protocol/usart.c",
+			"path" : "src/driver/usart.c",
 			"sourceGroupIndex" : 0
 		}
 	],

@@ -188,30 +188,6 @@ mqtt_platform_mock.c.s:
 	cd /home/sky/tspi_sdk/Home_gateway/build && $(MAKE) $(MAKESILENT) -f src/protocol/CMakeFiles/protocol.dir/build.make src/protocol/CMakeFiles/protocol.dir/mqtt_platform_mock.c.s
 .PHONY : mqtt_platform_mock.c.s
 
-usart.o: usart.c.o
-.PHONY : usart.o
-
-# target to build an object file
-usart.c.o:
-	cd /home/sky/tspi_sdk/Home_gateway/build && $(MAKE) $(MAKESILENT) -f src/protocol/CMakeFiles/protocol.dir/build.make src/protocol/CMakeFiles/protocol.dir/usart.c.o
-.PHONY : usart.c.o
-
-usart.i: usart.c.i
-.PHONY : usart.i
-
-# target to preprocess a source file
-usart.c.i:
-	cd /home/sky/tspi_sdk/Home_gateway/build && $(MAKE) $(MAKESILENT) -f src/protocol/CMakeFiles/protocol.dir/build.make src/protocol/CMakeFiles/protocol.dir/usart.c.i
-.PHONY : usart.c.i
-
-usart.s: usart.c.s
-.PHONY : usart.s
-
-# target to generate assembly for a file
-usart.c.s:
-	cd /home/sky/tspi_sdk/Home_gateway/build && $(MAKE) $(MAKESILENT) -f src/protocol/CMakeFiles/protocol.dir/build.make src/protocol/CMakeFiles/protocol.dir/usart.c.s
-.PHONY : usart.c.s
-
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -228,9 +204,6 @@ help:
 	@echo "... mqtt_platform_mock.o"
 	@echo "... mqtt_platform_mock.i"
 	@echo "... mqtt_platform_mock.s"
-	@echo "... usart.o"
-	@echo "... usart.i"
-	@echo "... usart.s"
 .PHONY : help
 
 

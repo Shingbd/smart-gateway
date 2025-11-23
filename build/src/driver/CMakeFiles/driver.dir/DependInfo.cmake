@@ -9,6 +9,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/sky/tspi_sdk/Home_gateway/src/driver/driver.c" "src/driver/CMakeFiles/driver.dir/driver.c.o" "gcc" "src/driver/CMakeFiles/driver.dir/driver.c.o.d"
+  "/home/sky/tspi_sdk/Home_gateway/src/driver/usart.c" "src/driver/CMakeFiles/driver.dir/usart.c.o" "gcc" "src/driver/CMakeFiles/driver.dir/usart.c.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.
