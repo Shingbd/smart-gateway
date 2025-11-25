@@ -43,6 +43,8 @@ typedef struct mqtt_message_t {
     size_t payload_len;          // 负载长度
     int qos;                     // 服务质量等级（0, 1, 2）
     bool retained;               // 保留消息标志
+    bool inform_bool;            // 消息信息bool
+    uint8_t inform_int;          // 消息信息整形
 } mqtt_message_t;
 
 

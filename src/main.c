@@ -97,24 +97,45 @@ static void *mqtt_service(void *arg) {
     }
     
     // 主循环
-    int message_count = 0;
     char payload[100];
     // 准备消息
-    mqtt_message_t message = {
-        .topic = "tspi0",
+    mqtt_message_t message_led1 = {
+        .topic = "zigbee2mqtt",
         .payload = payload,
         .qos = 1,
-        .retained = false
+        .retained = false,
+        .inform_bool = false,
+    };
+
+    mqtt_message_t message_fan1 = {
+        .topic = "mqtt",
+        .payload = payload,
+        .qos = 1,
+        .retained = false,
+        .inform_bool = false,
     };
     while(!g_signal_context.exit_flag) {
-        // 生成测试消息
-        snprintf(payload, sizeof(payload), "测试消息内容 - 消息编号: %d", message_count++);
-        message.payload_len = strlen(payload);
+        // 生成消息
+        snprintf(payload, sizeof(payload), "{\"fan1\", %d}" , message_fan1.inform_bool);
+        message_fan1.payload_len = strlen(payload);
         
         // 发布消息
-        if (client->interface->publish(client->instance, &message) != 0) {
+        if (client->interface->publish(client->instance, &message_fan1) != 0) {
             printf("消息发布失败\n");
         }
+
+        // 生成消息
+        snprintf(payload, sizeof(payload), "{\"led1\", %d}" , message_led1.inform_bool);
+        message_led1.payload_len = strlen(payload);
+        
+        // 发布消息
+        if (client->interface->publish(client->instance, &message_led1) != 0) {
+            printf("消息发布失败\n");
+        }
+
+
+
+
         sleep(2); // 5秒发送一次消息
     }    
 
@@ -132,6 +153,8 @@ static void *mqtt_service(void *arg) {
     printf("资源清理完成，程序退出\n");
     return NULL;
 }
+
+
 
 static void signal_handler(int sig) {
     printf("收到信号 %d，正在设置退出标志...\n", sig);

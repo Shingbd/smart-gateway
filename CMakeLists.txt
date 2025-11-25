@@ -43,7 +43,8 @@ link_directories(${PROJECT_SOURCE_DIR}/lib)
 
 
 
-add_executable(home_gatway src/main.c)
+add_executable(home_gatway src/main.c
+        include/core/device_manage.h)
 
 # 在Linux中，依赖库应在使用它的库之前链接
 target_link_libraries(home_gatway
