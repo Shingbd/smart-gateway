@@ -3,8 +3,8 @@
 
 CMakeFiles/home_gatway.dir/src/main.c.o
  /home/sky/tspi_sdk/Home_gateway/src/main.c
+ /home/sky/tspi_sdk/Home_gateway/include/driver/usart.h
  /home/sky/tspi_sdk/Home_gateway/include/protocol/mqtt_platform.h
- /home/sky/tspi_sdk/Home_gateway/include/protocol/usart.h
  /usr/aarch64-linux-gnu/include/alloca.h
  /usr/aarch64-linux-gnu/include/asm-generic/bitsperlong.h
  /usr/aarch64-linux-gnu/include/asm-generic/int-ll64.h
