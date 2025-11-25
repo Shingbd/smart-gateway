@@ -3,8 +3,8 @@
 
 CMakeFiles/home_gatway.dir/src/main.c.o
  /home/sky/tspi_sdk/Home_gateway/src/main.c
+ /home/sky/tspi_sdk/Home_gateway/include/driver/usart.h
  /home/sky/tspi_sdk/Home_gateway/include/protocol/mqtt_platform.h
- /home/sky/tspi_sdk/Home_gateway/include/protocol/usart.h
  /usr/aarch64-linux-gnu/include/alloca.h
  /usr/aarch64-linux-gnu/include/asm-generic/bitsperlong.h
  /usr/aarch64-linux-gnu/include/asm-generic/int-ll64.h
@@ -18,6 +18,7 @@ CMakeFiles/home_gatway.dir/src/main.c.o
  /usr/aarch64-linux-gnu/include/bits/atomic_wide_counter.h
  /usr/aarch64-linux-gnu/include/bits/byteswap.h
  /usr/aarch64-linux-gnu/include/bits/confname.h
+ /usr/aarch64-linux-gnu/include/bits/cpu-set.h
  /usr/aarch64-linux-gnu/include/bits/endian.h
  /usr/aarch64-linux-gnu/include/bits/endianness.h
  /usr/aarch64-linux-gnu/include/bits/environments.h
@@ -34,9 +35,13 @@ CMakeFiles/home_gatway.dir/src/main.c.o
  /usr/aarch64-linux-gnu/include/bits/procfs-id.h
  /usr/aarch64-linux-gnu/include/bits/procfs-prregset.h
  /usr/aarch64-linux-gnu/include/bits/procfs.h
+ /usr/aarch64-linux-gnu/include/bits/pthread_stack_min-dynamic.h
+ /usr/aarch64-linux-gnu/include/bits/pthread_stack_min.h
  /usr/aarch64-linux-gnu/include/bits/pthreadtypes-arch.h
  /usr/aarch64-linux-gnu/include/bits/pthreadtypes.h
+ /usr/aarch64-linux-gnu/include/bits/sched.h
  /usr/aarch64-linux-gnu/include/bits/select.h
+ /usr/aarch64-linux-gnu/include/bits/setjmp.h
  /usr/aarch64-linux-gnu/include/bits/sigaction.h
  /usr/aarch64-linux-gnu/include/bits/sigcontext.h
  /usr/aarch64-linux-gnu/include/bits/sigevent-consts.h
@@ -59,6 +64,7 @@ CMakeFiles/home_gatway.dir/src/main.c.o
  /usr/aarch64-linux-gnu/include/bits/struct_rwlock.h
  /usr/aarch64-linux-gnu/include/bits/struct_stat.h
  /usr/aarch64-linux-gnu/include/bits/thread-shared-types.h
+ /usr/aarch64-linux-gnu/include/bits/time.h
  /usr/aarch64-linux-gnu/include/bits/time64.h
  /usr/aarch64-linux-gnu/include/bits/timesize.h
  /usr/aarch64-linux-gnu/include/bits/types.h
@@ -81,9 +87,13 @@ CMakeFiles/home_gatway.dir/src/main.c.o
  /usr/aarch64-linux-gnu/include/bits/types/sigval_t.h
  /usr/aarch64-linux-gnu/include/bits/types/stack_t.h
  /usr/aarch64-linux-gnu/include/bits/types/struct_FILE.h
+ /usr/aarch64-linux-gnu/include/bits/types/struct___jmp_buf_tag.h
+ /usr/aarch64-linux-gnu/include/bits/types/struct_itimerspec.h
+ /usr/aarch64-linux-gnu/include/bits/types/struct_sched_param.h
  /usr/aarch64-linux-gnu/include/bits/types/struct_sigstack.h
  /usr/aarch64-linux-gnu/include/bits/types/struct_timespec.h
  /usr/aarch64-linux-gnu/include/bits/types/struct_timeval.h
+ /usr/aarch64-linux-gnu/include/bits/types/struct_tm.h
  /usr/aarch64-linux-gnu/include/bits/types/time_t.h
  /usr/aarch64-linux-gnu/include/bits/types/timer_t.h
  /usr/aarch64-linux-gnu/include/bits/typesizes.h
@@ -102,6 +112,8 @@ CMakeFiles/home_gatway.dir/src/main.c.o
  /usr/aarch64-linux-gnu/include/linux/posix_types.h
  /usr/aarch64-linux-gnu/include/linux/stddef.h
  /usr/aarch64-linux-gnu/include/linux/types.h
+ /usr/aarch64-linux-gnu/include/pthread.h
+ /usr/aarch64-linux-gnu/include/sched.h
  /usr/aarch64-linux-gnu/include/signal.h
  /usr/aarch64-linux-gnu/include/stdc-predef.h
  /usr/aarch64-linux-gnu/include/stdint.h
@@ -116,6 +128,7 @@ CMakeFiles/home_gatway.dir/src/main.c.o
  /usr/aarch64-linux-gnu/include/sys/types.h
  /usr/aarch64-linux-gnu/include/sys/ucontext.h
  /usr/aarch64-linux-gnu/include/sys/user.h
+ /usr/aarch64-linux-gnu/include/time.h
  /usr/aarch64-linux-gnu/include/unistd.h
  /usr/lib/gcc-cross/aarch64-linux-gnu/13/include/stdarg.h
  /usr/lib/gcc-cross/aarch64-linux-gnu/13/include/stdbool.h

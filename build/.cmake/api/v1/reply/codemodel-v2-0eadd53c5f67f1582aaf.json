@@ -171,7 +171,7 @@
 				{
 					"directoryIndex" : 1,
 					"id" : "driver::@49e83f50c4c71b496537",
-					"jsonFile" : "target-driver-Debug-3972edd55773d83c0a4c.json",
+					"jsonFile" : "target-driver-Debug-c7d25accf3b25322db66.json",
 					"name" : "driver",
 					"projectIndex" : 0
 				},
@@ -185,14 +185,14 @@
 				{
 					"directoryIndex" : 6,
 					"id" : "mqtt_test::@36f028580bb02cc8272a",
-					"jsonFile" : "target-mqtt_test-Debug-4a87652d8e6f8f630194.json",
+					"jsonFile" : "target-mqtt_test-Debug-d8540615a9685a9a1c66.json",
 					"name" : "mqtt_test",
 					"projectIndex" : 0
 				},
 				{
 					"directoryIndex" : 2,
 					"id" : "protocol::@265c2c6246c6aa3fd761",
-					"jsonFile" : "target-protocol-Debug-2a7267c0ba2a0f88d227.json",
+					"jsonFile" : "target-protocol-Debug-a81f2e353d48bb64bf89.json",
 					"name" : "protocol",
 					"projectIndex" : 0
 				}

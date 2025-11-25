@@ -97,35 +97,19 @@ src/protocol/CMakeFiles/protocol.dir/mqtt_platform_mock.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/protocol.dir/mqtt_platform_mock.c.s"
 	cd /home/sky/tspi_sdk/Home_gateway/build/src/protocol && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/sky/tspi_sdk/Home_gateway/src/protocol/mqtt_platform_mock.c -o CMakeFiles/protocol.dir/mqtt_platform_mock.c.s
 
-src/protocol/CMakeFiles/protocol.dir/usart.c.o: src/protocol/CMakeFiles/protocol.dir/flags.make
-src/protocol/CMakeFiles/protocol.dir/usart.c.o: /home/sky/tspi_sdk/Home_gateway/src/protocol/usart.c
-src/protocol/CMakeFiles/protocol.dir/usart.c.o: src/protocol/CMakeFiles/protocol.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/sky/tspi_sdk/Home_gateway/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building C object src/protocol/CMakeFiles/protocol.dir/usart.c.o"
-	cd /home/sky/tspi_sdk/Home_gateway/build/src/protocol && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/protocol/CMakeFiles/protocol.dir/usart.c.o -MF CMakeFiles/protocol.dir/usart.c.o.d -o CMakeFiles/protocol.dir/usart.c.o -c /home/sky/tspi_sdk/Home_gateway/src/protocol/usart.c
-
-src/protocol/CMakeFiles/protocol.dir/usart.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/protocol.dir/usart.c.i"
-	cd /home/sky/tspi_sdk/Home_gateway/build/src/protocol && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/sky/tspi_sdk/Home_gateway/src/protocol/usart.c > CMakeFiles/protocol.dir/usart.c.i
-
-src/protocol/CMakeFiles/protocol.dir/usart.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/protocol.dir/usart.c.s"
-	cd /home/sky/tspi_sdk/Home_gateway/build/src/protocol && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/sky/tspi_sdk/Home_gateway/src/protocol/usart.c -o CMakeFiles/protocol.dir/usart.c.s
-
 # Object files for target protocol
 protocol_OBJECTS = \
 "CMakeFiles/protocol.dir/mqtt_platform.c.o" \
-"CMakeFiles/protocol.dir/mqtt_platform_mock.c.o" \
-"CMakeFiles/protocol.dir/usart.c.o"
+"CMakeFiles/protocol.dir/mqtt_platform_mock.c.o"
 
 # External object files for target protocol
 protocol_EXTERNAL_OBJECTS =
 
 src/protocol/libprotocol.a: src/protocol/CMakeFiles/protocol.dir/mqtt_platform.c.o
 src/protocol/libprotocol.a: src/protocol/CMakeFiles/protocol.dir/mqtt_platform_mock.c.o
-src/protocol/libprotocol.a: src/protocol/CMakeFiles/protocol.dir/usart.c.o
 src/protocol/libprotocol.a: src/protocol/CMakeFiles/protocol.dir/build.make
 src/protocol/libprotocol.a: src/protocol/CMakeFiles/protocol.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/sky/tspi_sdk/Home_gateway/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking C static library libprotocol.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/sky/tspi_sdk/Home_gateway/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking C static library libprotocol.a"
 	cd /home/sky/tspi_sdk/Home_gateway/build/src/protocol && $(CMAKE_COMMAND) -P CMakeFiles/protocol.dir/cmake_clean_target.cmake
 	cd /home/sky/tspi_sdk/Home_gateway/build/src/protocol && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/protocol.dir/link.txt --verbose=$(VERBOSE)
 

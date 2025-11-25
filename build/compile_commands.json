@@ -12,6 +12,12 @@
   "output": "src/driver/CMakeFiles/driver.dir/driver.c.o"
 },
 {
+  "directory": "/home/sky/tspi_sdk/Home_gateway/build/src/driver",
+  "command": "aarch64-linux-gnu-gcc  -I/home/sky/tspi_sdk/Home_gateway/include -I/home/sky/tspi_sdk/Home_gateway/include/driver -I/home/sky/tspi_sdk/Home_gateway/include/protocol -I/home/sky/tspi_sdk/Home_gateway/include/core -I/home/sky/tspi_sdk/Home_gateway/include/app -I/home/sky/tspi_sdk/Home_gateway/include/common -g -std=gnu11 -o CMakeFiles/driver.dir/usart.c.o -c /home/sky/tspi_sdk/Home_gateway/src/driver/usart.c",
+  "file": "/home/sky/tspi_sdk/Home_gateway/src/driver/usart.c",
+  "output": "src/driver/CMakeFiles/driver.dir/usart.c.o"
+},
+{
   "directory": "/home/sky/tspi_sdk/Home_gateway/build/src/protocol",
   "command": "aarch64-linux-gnu-gcc  -I/home/sky/tspi_sdk/Home_gateway/include -I/home/sky/tspi_sdk/Home_gateway/include/driver -I/home/sky/tspi_sdk/Home_gateway/include/protocol -I/home/sky/tspi_sdk/Home_gateway/include/core -I/home/sky/tspi_sdk/Home_gateway/include/app -I/home/sky/tspi_sdk/Home_gateway/include/common -g -std=gnu11 -o CMakeFiles/protocol.dir/mqtt_platform.c.o -c /home/sky/tspi_sdk/Home_gateway/src/protocol/mqtt_platform.c",
   "file": "/home/sky/tspi_sdk/Home_gateway/src/protocol/mqtt_platform.c",
@@ -22,12 +28,6 @@
   "command": "aarch64-linux-gnu-gcc  -I/home/sky/tspi_sdk/Home_gateway/include -I/home/sky/tspi_sdk/Home_gateway/include/driver -I/home/sky/tspi_sdk/Home_gateway/include/protocol -I/home/sky/tspi_sdk/Home_gateway/include/core -I/home/sky/tspi_sdk/Home_gateway/include/app -I/home/sky/tspi_sdk/Home_gateway/include/common -g -std=gnu11 -o CMakeFiles/protocol.dir/mqtt_platform_mock.c.o -c /home/sky/tspi_sdk/Home_gateway/src/protocol/mqtt_platform_mock.c",
   "file": "/home/sky/tspi_sdk/Home_gateway/src/protocol/mqtt_platform_mock.c",
   "output": "src/protocol/CMakeFiles/protocol.dir/mqtt_platform_mock.c.o"
-},
-{
-  "directory": "/home/sky/tspi_sdk/Home_gateway/build/src/protocol",
-  "command": "aarch64-linux-gnu-gcc  -I/home/sky/tspi_sdk/Home_gateway/include -I/home/sky/tspi_sdk/Home_gateway/include/driver -I/home/sky/tspi_sdk/Home_gateway/include/protocol -I/home/sky/tspi_sdk/Home_gateway/include/core -I/home/sky/tspi_sdk/Home_gateway/include/app -I/home/sky/tspi_sdk/Home_gateway/include/common -g -std=gnu11 -o CMakeFiles/protocol.dir/usart.c.o -c /home/sky/tspi_sdk/Home_gateway/src/protocol/usart.c",
-  "file": "/home/sky/tspi_sdk/Home_gateway/src/protocol/usart.c",
-  "output": "src/protocol/CMakeFiles/protocol.dir/usart.c.o"
 },
 {
   "directory": "/home/sky/tspi_sdk/Home_gateway/build/src/core",

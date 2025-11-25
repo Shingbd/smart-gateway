@@ -112,7 +112,7 @@ CMakeFiles/home_gatway.dir/src/main.c.o: \
  /usr/aarch64-linux-gnu/include/bits/types/struct_sigstack.h \
  /usr/aarch64-linux-gnu/include/bits/sigthread.h \
  /usr/aarch64-linux-gnu/include/bits/signal_ext.h \
- /home/sky/tspi_sdk/Home_gateway/include/protocol/usart.h \
+ /home/sky/tspi_sdk/Home_gateway/include/driver/usart.h \
  /usr/aarch64-linux-gnu/include/fcntl.h \
  /usr/aarch64-linux-gnu/include/bits/fcntl.h \
  /usr/aarch64-linux-gnu/include/bits/fcntl-linux.h \

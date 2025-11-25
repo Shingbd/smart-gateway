@@ -3,7 +3,6 @@
 set(PROTOCOL_SRCS
     mqtt_platform.c
     mqtt_platform_mock.c
-    usart.c
 )
 add_library(protocol STATIC ${PROTOCOL_SRCS})
 

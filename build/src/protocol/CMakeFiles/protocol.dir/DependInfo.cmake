@@ -10,7 +10,6 @@ set(CMAKE_DEPENDS_LANGUAGES
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/sky/tspi_sdk/Home_gateway/src/protocol/mqtt_platform.c" "src/protocol/CMakeFiles/protocol.dir/mqtt_platform.c.o" "gcc" "src/protocol/CMakeFiles/protocol.dir/mqtt_platform.c.o.d"
   "/home/sky/tspi_sdk/Home_gateway/src/protocol/mqtt_platform_mock.c" "src/protocol/CMakeFiles/protocol.dir/mqtt_platform_mock.c.o" "gcc" "src/protocol/CMakeFiles/protocol.dir/mqtt_platform_mock.c.o.d"
-  "/home/sky/tspi_sdk/Home_gateway/src/protocol/usart.c" "src/protocol/CMakeFiles/protocol.dir/usart.c.o" "gcc" "src/protocol/CMakeFiles/protocol.dir/usart.c.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

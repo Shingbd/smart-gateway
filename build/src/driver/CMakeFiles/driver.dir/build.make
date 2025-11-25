@@ -83,17 +83,33 @@ src/driver/CMakeFiles/driver.dir/driver.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/driver.dir/driver.c.s"
 	cd /home/sky/tspi_sdk/Home_gateway/build/src/driver && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/sky/tspi_sdk/Home_gateway/src/driver/driver.c -o CMakeFiles/driver.dir/driver.c.s
 
+src/driver/CMakeFiles/driver.dir/usart.c.o: src/driver/CMakeFiles/driver.dir/flags.make
+src/driver/CMakeFiles/driver.dir/usart.c.o: /home/sky/tspi_sdk/Home_gateway/src/driver/usart.c
+src/driver/CMakeFiles/driver.dir/usart.c.o: src/driver/CMakeFiles/driver.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/sky/tspi_sdk/Home_gateway/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object src/driver/CMakeFiles/driver.dir/usart.c.o"
+	cd /home/sky/tspi_sdk/Home_gateway/build/src/driver && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT src/driver/CMakeFiles/driver.dir/usart.c.o -MF CMakeFiles/driver.dir/usart.c.o.d -o CMakeFiles/driver.dir/usart.c.o -c /home/sky/tspi_sdk/Home_gateway/src/driver/usart.c
+
+src/driver/CMakeFiles/driver.dir/usart.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/driver.dir/usart.c.i"
+	cd /home/sky/tspi_sdk/Home_gateway/build/src/driver && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/sky/tspi_sdk/Home_gateway/src/driver/usart.c > CMakeFiles/driver.dir/usart.c.i
+
+src/driver/CMakeFiles/driver.dir/usart.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/driver.dir/usart.c.s"
+	cd /home/sky/tspi_sdk/Home_gateway/build/src/driver && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/sky/tspi_sdk/Home_gateway/src/driver/usart.c -o CMakeFiles/driver.dir/usart.c.s
+
 # Object files for target driver
 driver_OBJECTS = \
-"CMakeFiles/driver.dir/driver.c.o"
+"CMakeFiles/driver.dir/driver.c.o" \
+"CMakeFiles/driver.dir/usart.c.o"
 
 # External object files for target driver
 driver_EXTERNAL_OBJECTS =
 
 src/driver/libdriver.a: src/driver/CMakeFiles/driver.dir/driver.c.o
+src/driver/libdriver.a: src/driver/CMakeFiles/driver.dir/usart.c.o
 src/driver/libdriver.a: src/driver/CMakeFiles/driver.dir/build.make
 src/driver/libdriver.a: src/driver/CMakeFiles/driver.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/sky/tspi_sdk/Home_gateway/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking C static library libdriver.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/sky/tspi_sdk/Home_gateway/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking C static library libdriver.a"
 	cd /home/sky/tspi_sdk/Home_gateway/build/src/driver && $(CMAKE_COMMAND) -P CMakeFiles/driver.dir/cmake_clean_target.cmake
 	cd /home/sky/tspi_sdk/Home_gateway/build/src/driver && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/driver.dir/link.txt --verbose=$(VERBOSE)
 
