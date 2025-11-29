@@ -1,0 +1,2 @@
+/usr/bin/ar qc libprotocol.a CMakeFiles/protocol.dir/3_protocol/mqtt/mqtt_platform.c.o CMakeFiles/protocol.dir/3_protocol/mqtt/mqtt_platform_mock.c.o CMakeFiles/protocol.dir/3_protocol/zigbee/zigbee.c.o
+/usr/bin/ranlib libprotocol.a
