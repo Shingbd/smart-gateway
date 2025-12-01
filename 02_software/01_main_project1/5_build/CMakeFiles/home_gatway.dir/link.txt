@@ -1,1 +1,0 @@
-aarch64-linux-gnu-gcc CMakeFiles/home_gatway.dir/1_core/main.c.o -o home_gatway   -L/mnt/data/Project/Home_gateway/02_software/01_main_project1/5_lib/paho.mqtt.c_result/lib  -Wl,-rpath,/home/sky/paho.mqtt.c_result/lib 1_core/device/libcore.a libutils.a libprotocol.a libdriver.a -lpaho-mqtt3a -lpthread libutils.a 

@@ -1,9 +1,0 @@
-/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles/utils.dir
-/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles/protocol.dir
-/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles/driver.dir
-/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles/home_gatway.dir
-/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles/edit_cache.dir
-/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles/rebuild_cache.dir
-/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/1_core/device/CMakeFiles/core.dir
-/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/1_core/device/CMakeFiles/edit_cache.dir
-/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/1_core/device/CMakeFiles/rebuild_cache.dir

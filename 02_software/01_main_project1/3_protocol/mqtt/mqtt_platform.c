@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-#include "protocol/mqtt_platform.h"
+#include "mqtt_platform.h"
 #include "MQTTAsync.h"
 
 // 平台相关头文件

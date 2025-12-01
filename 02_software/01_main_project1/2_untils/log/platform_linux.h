@@ -5,7 +5,7 @@
 #ifndef HOME_GATWAY_PLATFORM_LINUX_H
 #define HOME_GATWAY_PLATFORM_LINUX_H
 
-#include "../../01_inc/utils/log.h"
+#include "log.h"
 
 // Linux平台特定头文件
 #include <pthread.h>

@@ -66,7 +66,7 @@ device_error_t device_manager_add(device_manager_t *manager, const device_info_t
         free(new_node);
         return DEVICE_ERROR_MEMORY;
     }
-    device_manager_add_log(manager, device->id, "设备已添加");
+    // 设备已添加
     return DEVICE_OK;
 }
 
@@ -126,12 +126,7 @@ device_error_t device_manager_update(device_manager_t *manager, uint32_t device_
     // 使用memcpy复制新的设备信息（确保完整复制所有字段）
     memcpy(list_node->data, new_info, sizeof(device_info_t));
 
-    // 如果状态发生变化，记录日志
-    if (old_state != new_info->state) {
-        device_manager_add_log(manager, device_id, "设备状态已更新");
-    } else {
-        device_manager_add_log(manager, device_id, "设备信息已更新");
-    }
+    // 设备信息已更新
 
     return DEVICE_OK;
 }

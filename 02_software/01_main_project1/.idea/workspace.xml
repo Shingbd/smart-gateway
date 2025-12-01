@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+  </component>
+  <component name="CMakePresetLoader">{
+  &quot;useNewFormat&quot;: true
+}</component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeReloadState">
+    <option name="reloaded" value="true" />
+  </component>
+  <component name="CMakeRunConfigurationManager">
+    <generated />
+  </component>
+  <component name="CMakeSettings">
+    <configurations>
+      <configuration PROFILE_NAME="Debug" ENABLED="true" CONFIG_NAME="Debug" />
+    </configurations>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="4dfbe5b3-21d6-496f-83eb-0f3a8cfb15bd" name="更改" comment="">
+      <change beforePath="$PROJECT_DIR$/../01_main_project/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/.idea/.name" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/.idea/01_main_project.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/.idea/editor.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/01_inc/core/device_manage.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/01_inc/driver/usart.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/01_inc/protocol/blue.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/01_inc/protocol/mqtt_platform.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/01_inc/protocol/zigbee.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/01_inc/utils/list.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/01_inc/utils/log.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/01_inc/utils/log_usage_example.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/01_inc/utils/platform_linux.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/01_inc/utils/platform_stm32.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/02_src/core/CMakeLists.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/02_src/core/device_manage.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/02_src/driver/CMakeLists.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/02_src/driver/driver.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/02_src/driver/usart.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/02_src/main.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/02_src/protocol/CMakeLists.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/02_src/protocol/bule.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/02_src/protocol/mqtt_platform.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/02_src/protocol/mqtt_platform_mock.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/02_src/protocol/zigbee.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/02_src/utils/CMakeLists.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/02_src/utils/list.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/02_src/utils/log.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/02_src/utils/log_usage_example.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/02_src/utils/platform_linux.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/02_src/utils/platform_stm32.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/03_lib/paho.mqtt.c_result/bin/paho_c_pub" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/03_lib/paho.mqtt.c_result/bin/paho_c_sub" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/03_lib/paho.mqtt.c_result/bin/paho_c_version" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/03_lib/paho.mqtt.c_result/bin/paho_cs_pub" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/03_lib/paho.mqtt.c_result/bin/paho_cs_sub" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/03_lib/paho.mqtt.c_result/include/MQTTAsync.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/03_lib/paho.mqtt.c_result/include/MQTTClient.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/03_lib/paho.mqtt.c_result/include/MQTTClientPersistence.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/03_lib/paho.mqtt.c_result/include/MQTTExportDeclarations.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/03_lib/paho.mqtt.c_result/include/MQTTProperties.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/03_lib/paho.mqtt.c_result/include/MQTTReasonCodes.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/03_lib/paho.mqtt.c_result/include/MQTTSubscribeOpts.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/03_lib/paho.mqtt.c_result/lib/libpaho-mqtt3a.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/03_lib/paho.mqtt.c_result/lib/libpaho-mqtt3a.so.1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/03_lib/paho.mqtt.c_result/lib/libpaho-mqtt3a.so.1.3" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/03_lib/paho.mqtt.c_result/lib/libpaho-mqtt3as.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/03_lib/paho.mqtt.c_result/lib/libpaho-mqtt3as.so.1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/03_lib/paho.mqtt.c_result/lib/libpaho-mqtt3as.so.1.3" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/03_lib/paho.mqtt.c_result/lib/libpaho-mqtt3c.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/03_lib/paho.mqtt.c_result/lib/libpaho-mqtt3c.so.1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/03_lib/paho.mqtt.c_result/lib/libpaho-mqtt3c.so.1.3" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/03_lib/paho.mqtt.c_result/lib/libpaho-mqtt3cs.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/03_lib/paho.mqtt.c_result/lib/libpaho-mqtt3cs.so.1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/03_lib/paho.mqtt.c_result/lib/libpaho-mqtt3cs.so.1.3" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/03_lib/paho.mqtt.c_result/share/man/man1/paho_c_pub.1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/03_lib/paho.mqtt.c_result/share/man/man1/paho_c_sub.1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/03_lib/paho.mqtt.c_result/share/man/man1/paho_cs_pub.1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/03_lib/paho.mqtt.c_result/share/man/man1/paho_cs_sub.1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/core/CMakeFiles/CMakeDirectoryInformation.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/core/CMakeFiles/core.dir/DependInfo.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/core/CMakeFiles/core.dir/build.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/core/CMakeFiles/core.dir/cmake_clean.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/core/CMakeFiles/core.dir/cmake_clean_target.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/core/CMakeFiles/core.dir/compiler_depend.internal" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/core/CMakeFiles/core.dir/compiler_depend.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/core/CMakeFiles/core.dir/compiler_depend.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/core/CMakeFiles/core.dir/depend.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/core/CMakeFiles/core.dir/device_manage.c.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/core/CMakeFiles/core.dir/device_manage.c.o.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/core/CMakeFiles/core.dir/device_manage_impl.c.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/core/CMakeFiles/core.dir/device_manage_impl.c.o.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/core/CMakeFiles/core.dir/flags.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/core/CMakeFiles/core.dir/link.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/core/CMakeFiles/core.dir/progress.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/core/CMakeFiles/progress.marks" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/core/Makefile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/core/cmake_install.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/core/libcore.a" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/driver/CMakeFiles/CMakeDirectoryInformation.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/driver/CMakeFiles/driver.dir/DependInfo.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/driver/CMakeFiles/driver.dir/build.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/driver/CMakeFiles/driver.dir/cmake_clean.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/driver/CMakeFiles/driver.dir/cmake_clean_target.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/driver/CMakeFiles/driver.dir/compiler_depend.internal" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/driver/CMakeFiles/driver.dir/compiler_depend.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/driver/CMakeFiles/driver.dir/compiler_depend.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/driver/CMakeFiles/driver.dir/depend.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/driver/CMakeFiles/driver.dir/driver.c.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/driver/CMakeFiles/driver.dir/driver.c.o.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/driver/CMakeFiles/driver.dir/flags.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/driver/CMakeFiles/driver.dir/link.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/driver/CMakeFiles/driver.dir/progress.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/driver/CMakeFiles/driver.dir/usart.c.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/driver/CMakeFiles/driver.dir/usart.c.o.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/driver/CMakeFiles/progress.marks" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/driver/Makefile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/driver/cmake_install.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/driver/libdriver.a" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/protocol/CMakeFiles/CMakeDirectoryInformation.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/protocol/CMakeFiles/progress.marks" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/protocol/CMakeFiles/protocol.dir/DependInfo.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/protocol/CMakeFiles/protocol.dir/build.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/protocol/CMakeFiles/protocol.dir/cmake_clean.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/protocol/CMakeFiles/protocol.dir/cmake_clean_target.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/protocol/CMakeFiles/protocol.dir/compiler_depend.internal" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/protocol/CMakeFiles/protocol.dir/compiler_depend.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/protocol/CMakeFiles/protocol.dir/compiler_depend.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/protocol/CMakeFiles/protocol.dir/depend.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/protocol/CMakeFiles/protocol.dir/flags.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/protocol/CMakeFiles/protocol.dir/link.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/protocol/CMakeFiles/protocol.dir/mqtt_platform.c.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/protocol/CMakeFiles/protocol.dir/mqtt_platform.c.o.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/protocol/CMakeFiles/protocol.dir/mqtt_platform_mock.c.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/protocol/CMakeFiles/protocol.dir/mqtt_platform_mock.c.o.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/protocol/CMakeFiles/protocol.dir/progress.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/protocol/Makefile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/protocol/cmake_install.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/protocol/libprotocol.a" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/utils/CMakeFiles/CMakeDirectoryInformation.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/utils/CMakeFiles/progress.marks" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/utils/CMakeFiles/utils.dir/DependInfo.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/utils/CMakeFiles/utils.dir/build.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/utils/CMakeFiles/utils.dir/cmake_clean.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/utils/CMakeFiles/utils.dir/cmake_clean_target.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/utils/CMakeFiles/utils.dir/compiler_depend.internal" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/utils/CMakeFiles/utils.dir/compiler_depend.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/utils/CMakeFiles/utils.dir/compiler_depend.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/utils/CMakeFiles/utils.dir/depend.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/utils/CMakeFiles/utils.dir/flags.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/utils/CMakeFiles/utils.dir/link.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/utils/CMakeFiles/utils.dir/list.c.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/utils/CMakeFiles/utils.dir/list.c.o.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/utils/CMakeFiles/utils.dir/log.c.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/utils/CMakeFiles/utils.dir/log.c.o.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/utils/CMakeFiles/utils.dir/progress.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/utils/Makefile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/utils/cmake_install.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/02_src/utils/libutils.a" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/CMakeCache.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/CMakeFiles/3.28.3/CMakeCCompiler.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/CMakeFiles/3.28.3/CMakeDetermineCompilerABI_C.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/CMakeFiles/3.28.3/CMakeSystem.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/CMakeFiles/3.28.3/CompilerIdC/CMakeCCompilerId.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/CMakeFiles/3.28.3/CompilerIdC/a.out" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/CMakeFiles/CMakeConfigureLog.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/CMakeFiles/CMakeDirectoryInformation.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/CMakeFiles/Makefile.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/CMakeFiles/Makefile2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/CMakeFiles/TargetDirectories.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/CMakeFiles/cmake.check_cache" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/CMakeFiles/home_gatway.dir/02_src/main.c.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/CMakeFiles/home_gatway.dir/02_src/main.c.o.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/CMakeFiles/home_gatway.dir/DependInfo.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/CMakeFiles/home_gatway.dir/build.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/CMakeFiles/home_gatway.dir/cmake_clean.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/CMakeFiles/home_gatway.dir/compiler_depend.internal" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/CMakeFiles/home_gatway.dir/compiler_depend.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/CMakeFiles/home_gatway.dir/compiler_depend.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/CMakeFiles/home_gatway.dir/depend.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/CMakeFiles/home_gatway.dir/flags.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/CMakeFiles/home_gatway.dir/link.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/CMakeFiles/home_gatway.dir/progress.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/CMakeFiles/progress.marks" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/Makefile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/cmake_install.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/04_build/home_gatway" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/CLAUDE.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/CMakeLists.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/main.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01_main_project/utils_log_README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/1_core/device/device_manage.c" beforeDir="false" afterPath="$PROJECT_DIR$/1_core/device/device_manage.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/1_core/device/device_manage.h" beforeDir="false" afterPath="$PROJECT_DIR$/1_core/device/device_manage.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/2_untils/log/log.c" beforeDir="false" afterPath="$PROJECT_DIR$/2_untils/log/log.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/2_untils/log/platform_linux.c" beforeDir="false" afterPath="$PROJECT_DIR$/2_untils/log/platform_linux.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/2_untils/log/platform_linux.h" beforeDir="false" afterPath="$PROJECT_DIR$/2_untils/log/platform_linux.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/3_protocol/mqtt/mqtt_platform.c" beforeDir="false" afterPath="$PROJECT_DIR$/3_protocol/mqtt/mqtt_platform.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/1_core/device/CMakeFiles/CMakeDirectoryInformation.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/1_core/device/CMakeFiles/core.dir/DependInfo.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/1_core/device/CMakeFiles/core.dir/build.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/1_core/device/CMakeFiles/core.dir/cmake_clean.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/1_core/device/CMakeFiles/core.dir/cmake_clean_target.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/1_core/device/CMakeFiles/core.dir/compiler_depend.internal" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/1_core/device/CMakeFiles/core.dir/compiler_depend.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/1_core/device/CMakeFiles/core.dir/compiler_depend.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/1_core/device/CMakeFiles/core.dir/depend.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/1_core/device/CMakeFiles/core.dir/device_manage.c.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/1_core/device/CMakeFiles/core.dir/device_manage.c.o.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/1_core/device/CMakeFiles/core.dir/flags.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/1_core/device/CMakeFiles/core.dir/link.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/1_core/device/CMakeFiles/core.dir/progress.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/1_core/device/CMakeFiles/progress.marks" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/1_core/device/Makefile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/1_core/device/cmake_install.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/1_core/device/libcore.a" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeCache.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/3.28.1/CMakeCCompiler.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/3.28.1/CMakeDetermineCompilerABI_C.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/3.28.1/CMakeSystem.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/3.28.1/CompilerIdC/CMakeCCompilerId.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/3.28.1/CompilerIdC/a.out" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/CMakeConfigureLog.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/CMakeDirectoryInformation.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/Makefile.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/Makefile2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/TargetDirectories.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/cmake.check_cache" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/driver.dir/4_driver/usart/usart.c.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/driver.dir/4_driver/usart/usart.c.o.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/driver.dir/DependInfo.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/driver.dir/build.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/driver.dir/cmake_clean.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/driver.dir/cmake_clean_target.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/driver.dir/compiler_depend.internal" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/driver.dir/compiler_depend.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/driver.dir/compiler_depend.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/driver.dir/depend.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/driver.dir/flags.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/driver.dir/link.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/driver.dir/progress.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/home_gatway.dir/1_core/main.c.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/home_gatway.dir/1_core/main.c.o.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/home_gatway.dir/DependInfo.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/home_gatway.dir/build.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/home_gatway.dir/cmake_clean.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/home_gatway.dir/compiler_depend.internal" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/home_gatway.dir/compiler_depend.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/home_gatway.dir/compiler_depend.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/home_gatway.dir/depend.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/home_gatway.dir/flags.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/home_gatway.dir/link.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/home_gatway.dir/progress.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/progress.marks" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/protocol.dir/3_protocol/mqtt/mqtt_platform.c.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/protocol.dir/3_protocol/mqtt/mqtt_platform.c.o.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/protocol.dir/3_protocol/mqtt/mqtt_platform_mock.c.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/protocol.dir/3_protocol/mqtt/mqtt_platform_mock.c.o.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/protocol.dir/3_protocol/zigbee/zigbee.c.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/protocol.dir/3_protocol/zigbee/zigbee.c.o.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/protocol.dir/DependInfo.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/protocol.dir/build.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/protocol.dir/cmake_clean.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/protocol.dir/cmake_clean_target.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/protocol.dir/compiler_depend.internal" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/protocol.dir/compiler_depend.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/protocol.dir/compiler_depend.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/protocol.dir/depend.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/protocol.dir/flags.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/protocol.dir/link.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/protocol.dir/progress.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/utils.dir/2_utils/list/list.c.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/utils.dir/2_utils/list/list.c.o.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/utils.dir/2_utils/log/log.c.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/utils.dir/2_utils/log/log.c.o.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/utils.dir/2_utils/log/platform_linux.c.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/utils.dir/2_utils/log/platform_linux.c.o.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/utils.dir/DependInfo.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/utils.dir/build.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/utils.dir/cmake_clean.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/utils.dir/cmake_clean_target.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/utils.dir/compiler_depend.internal" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/utils.dir/compiler_depend.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/utils.dir/compiler_depend.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/utils.dir/depend.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/utils.dir/flags.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/utils.dir/link.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/CMakeFiles/utils.dir/progress.make" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/Makefile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/cmake_install.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/home_gatway" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/libdriver.a" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/libprotocol.a" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/5_build/libutils.a" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="CMakeBuildProfile:Debug" />
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="ProjectApplicationVersion">
+    <option name="ide" value="CLion" />
+    <option name="majorVersion" value="2025" />
+    <option name="minorVersion" value="2.5" />
+    <option name="productBranch" value="Classic" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="369tYdDSuFDAW5RKepJBQzAswUn" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.west.config.association.type.startup.service": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "git-widget-placeholder": "log",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "通义灵码",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="4dfbe5b3-21d6-496f-83eb-0f3a8cfb15bd" name="更改" comment="" />
+      <created>1764430664173</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1764430664173</updated>
+      <workItem from="1764430665345" duration="9514000" />
+      <workItem from="1764569642472" duration="923000" />
+      <workItem from="1764570791565" duration="326000" />
+      <workItem from="1764571172534" duration="2498000" />
+      <workItem from="1764573727009" duration="980000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VCPKGProject">
+    <isAutomaticCheckingOnLaunch value="false" />
+    <isAutomaticFoundErrors value="true" />
+    <isAutomaticReloadCMake value="true" />
+  </component>
+</project>

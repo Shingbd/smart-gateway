@@ -1,2 +1,0 @@
-/usr/bin/ar qc libutils.a CMakeFiles/utils.dir/2_utils/list/list.c.o CMakeFiles/utils.dir/2_utils/log/log.c.o CMakeFiles/utils.dir/2_utils/log/platform_linux.c.o
-/usr/bin/ranlib libutils.a

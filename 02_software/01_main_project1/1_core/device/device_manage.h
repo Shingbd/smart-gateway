@@ -140,9 +140,6 @@ device_error_t device_manager_get_group_list(device_manager_t *manager, uint8_t 
 device_error_t device_manager_get_all_list(device_manager_t *manager,
                                            device_info_t **devices, uint32_t *count);
 
-// 添加设备日志
-device_error_t device_manager_add_log(device_manager_t *manager, uint32_t device_id,
-                                      const char *message);
 
 // 获取设备日志
 device_error_t device_manager_get_logs(device_manager_t *manager, uint32_t device_id,

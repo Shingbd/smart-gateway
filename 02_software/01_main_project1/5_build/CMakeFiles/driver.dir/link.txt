@@ -1,2 +1,0 @@
-/usr/bin/ar qc libdriver.a CMakeFiles/driver.dir/4_driver/usart/usart.c.o
-/usr/bin/ranlib libdriver.a

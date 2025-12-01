@@ -2,7 +2,7 @@
 // Created by sky on 2025/11/28.
 //
 
-#include "../../01_inc/utils/log.h"
+#include "log.h"
 #include <stdlib.h>
 #include <string.h>
 

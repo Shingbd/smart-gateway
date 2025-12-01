@@ -2,7 +2,7 @@
 // Created by sky on 2025/11/28.
 //
 
-#include "../../01_inc/utils/platform_linux.h"
+#include "platform_linux.h"
 #include <stdlib.h>
 #include <string.h>
 #include <stdio.h>
