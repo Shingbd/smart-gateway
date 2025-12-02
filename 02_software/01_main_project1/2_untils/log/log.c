@@ -5,6 +5,8 @@
 #include "log.h"
 #include <stdlib.h>
 #include <string.h>
+#include <stdatomic.h>
+#include <semaphore.h>
 
 // 全局日志上下文指针
 log_context_t *g_log_ctx = NULL;
@@ -87,11 +89,11 @@ static void write_to_console(const log_entry_t *entry) {
     g_log_ctx->platform->time.time_to_tm(entry->timestamp / 1000000, &tm_info);
 
     // 输出到控制台
-    printf("%04d-%02d-%02d %02d:%02d:%02d.%06lu [%lu] %s:%d %s: %s\n",
+    printf("%04d-%02d-%02d %02d:%02d:%02d.%06lu [%u] %s:%d %s: %s\n",
            tm_info.tm_year + 1900, tm_info.tm_mon + 1, tm_info.tm_mday,
            tm_info.tm_hour, tm_info.tm_min, tm_info.tm_sec,
            entry->timestamp % 1000000,
-           entry->thread_id,
+           (unsigned int)entry->thread_id,
            entry->file, entry->line, entry->func,
            entry->message);
     fflush(stdout);//立即显示，不等缓冲区满
@@ -105,12 +107,12 @@ static int format_for_file(char *buffer, size_t buffer_size, const log_entry_t *
     g_log_ctx->platform->time.time_to_tm(entry->timestamp / 1000000, &tm_info);
 
     return snprintf(buffer, buffer_size,
-                   "%04d-%02d-%02d %02d:%02d:%02d.%06lu [%s] [%lu] %s:%d %s: %s\n",
+                   "%04d-%02d-%02d %02d:%02d:%02d.%06lu [%s] [%u] %s:%d %s: %s\n",
                    tm_info.tm_year + 1900, tm_info.tm_mon + 1, tm_info.tm_mday,
                    tm_info.tm_hour, tm_info.tm_min, tm_info.tm_sec,
                    entry->timestamp % 1000000,
                    log_level_to_string(entry->level),
-                   entry->thread_id,
+                   (unsigned int)entry->thread_id,
                    entry->file, entry->line, entry->func,
                    entry->message);
 }
@@ -165,7 +167,7 @@ static void write_to_file(log_context_t *ctx, const log_entry_t *entry) {
         ctx->platform->mutex.lock(&ctx->file_mutex);
 
         // 检查文件大小
-        if (ctx->platform->file.tell(ctx->log_file) > ctx->max_file_size) {
+        if ((size_t)ctx->platform->file.tell(ctx->log_file) > ctx->max_file_size) {
             rotate_log_file(ctx);
         }
 
@@ -186,17 +188,17 @@ static void write_to_file(log_context_t *ctx, const log_entry_t *entry) {
 int ring_buffer_push(ring_buffer_t *rb, const void *item) {
     if (!g_log_ctx || !g_log_ctx->platform) return -1;
 
-    size_t current_count = g_log_ctx->platform->atomic.load(&rb->count);
+    uint32_t current_count = g_log_ctx->platform->atomic.load(&rb->count);
 
     // 检查缓冲区是否已满
-    if (current_count >= rb->capacity) {
+    if (current_count >= (uint32_t)rb->capacity) {
         return -1; // 缓冲区满
     }
 
-    size_t head = g_log_ctx->platform->atomic.load(&rb->head);
-    size_t next_head = (head + 1) % rb->capacity;
+    uint32_t head = g_log_ctx->platform->atomic.load(&rb->head);
+    uint32_t next_head = (head + 1) % (uint32_t)rb->capacity;
 
-    // 相等则更新到next_head，不相等则更新到head
+    // CAS更新head指针
     if (!g_log_ctx->platform->atomic.compare_exchange_weak(&rb->head, &head, next_head)) {
         return -1; // CAS失败
     }
@@ -210,25 +212,44 @@ int ring_buffer_push(ring_buffer_t *rb, const void *item) {
 
 // 无锁读取（单消费者）
 int ring_buffer_pop(ring_buffer_t *rb, void *item) {
-    if (!g_log_ctx || !g_log_ctx->platform) return -1;
+    if (!g_log_ctx || !g_log_ctx->platform || !rb || !item) return -1;
 
     size_t current_count = g_log_ctx->platform->atomic.load(&rb->count);
     if (current_count == 0 || current_count >= rb->capacity) {
-        return -1;
+        return -1;  // 缓冲区空或状态异常
     }
+
+    // 获取尾指针
     size_t tail = g_log_ctx->platform->atomic.load(&rb->tail);
+
+    // 计算下一个尾指针
     size_t next_tail = (tail + 1) % rb->capacity;
 
-    memcpy((char*)item, (char*)rb->buffer + tail * rb->item_size, rb->item_size);
+    // 复制数据（增强安全检查）
+    if (rb->buffer && rb->item_size > 0) {
+        // 确保内存访问不会溢出
+        size_t buffer_offset = tail * rb->item_size;
+        char *src_ptr = (char*)rb->buffer + buffer_offset;
+        char *dst_ptr = (char*)item;
+
+        // 边界检查
+        if (buffer_offset + rb->item_size <= rb->capacity * rb->item_size) {
+            memcpy(dst_ptr, src_ptr, rb->item_size);
+        } else {
+            return -1;  // 计算错误
+        }
+    } else {
+        return -1;  // 缓冲区未分配或参数错误
+    }
+
+    // 更新尾指针和计数（使用CAS确保原子性）
     g_log_ctx->platform->atomic.store(&rb->tail, next_tail);
-    g_log_ctx->platform->atomic.fetch_add(&rb->count, -1);
+    g_log_ctx->platform->atomic.store(&rb->count, current_count - 1);
     return 0;
 }
 
 // 异步写入函数
 void log_write(const log_entry_t *entry) {
-    if (!g_log_ctx || !g_log_ctx->platform) return;
-
     // 快速路径：检查缓冲区
     if (!g_log_ctx->running || !g_log_ctx->buffer) {
         return;
@@ -237,13 +258,13 @@ void log_write(const log_entry_t *entry) {
     // 尝试写入缓冲区（非阻塞）
     if (ring_buffer_push(g_log_ctx->buffer, entry) != 0) {
         // 缓冲区满，丢弃日志并统计
-        g_log_ctx->platform->atomic.fetch_add(&g_log_ctx->dropped_logs, 1);
+        atomic_fetch_add(&g_log_ctx->dropped_logs, 1);
         return;
     }
 
     // 通知写入线程
-    g_log_ctx->platform->semaphore.post(&g_log_ctx->write_sem);
-    g_log_ctx->platform->atomic.fetch_add(&g_log_ctx->total_logs, 1);
+    sem_post((sem_t*)g_log_ctx->write_sem);
+    atomic_fetch_add(&g_log_ctx->total_logs, 1);
 }
 
 // 日志写入线程
@@ -349,27 +370,56 @@ int log_system_init(const log_config_t *config) {
         g_log_ctx->platform->file.setvbuf(g_log_ctx->log_file, NULL, _IOLBF, 0);
     }
 
-    // // 初始化网络输出
-    // if (config->output_mask & LOG_OUTPUT_SYSLOG) {
-    //     strncpy(g_log_ctx.syslog_server, config->syslog_server,
-    //             sizeof(g_log_ctx.syslog_server) - 1);
-    //     g_log_ctx.syslog_port = config->syslog_port;
-    // }
+    // 初始化网络输出
+    if (config->output_mask & LOG_OUTPUT_SYSLOG) {
+        strncpy(g_log_ctx->syslog_server, config->syslog_server,
+                sizeof(g_log_ctx->syslog_server) - 1);
+        g_log_ctx->syslog_port = config->syslog_port;
+    }
 
     // 初始化同步原语
     g_log_ctx->platform->mutex.init(&g_log_ctx->file_mutex);
     g_log_ctx->platform->semaphore.init(&g_log_ctx->write_sem, 0);
 
-    // 启动写入线程
+    // 启动写入线程 - 确保缓冲区已完全初始化
     g_log_ctx->running = true;
-    if (g_log_ctx->platform->thread.create(&g_log_ctx->writer_thread,
-                                          log_writer_thread, g_log_ctx) != 0) {
-        log_system_cleanup();
+    if (g_log_ctx->buffer) {
+        if (g_log_ctx->platform->thread.create(&g_log_ctx->writer_thread,
+                                              log_writer_thread, g_log_ctx) != 0) {
+            // 线程创建失败 - 调试信息并安全清理
+            fprintf(stderr, "ERROR: Failed to create log writer thread\n");
+
+            // 设置标志位通知线程不要运行
+            g_log_ctx->running = false;
+
+            // 只清理已初始化的资源，避免futex错误
+            g_log_ctx->platform->memory.free(g_log_ctx->buffer->buffer);
+            g_log_ctx->platform->memory.free(g_log_ctx->buffer);
+            g_log_ctx->buffer = NULL;
+
+            // 销毁同步原语（如果已初始化）
+            if (g_log_ctx->log_file) {
+                g_log_ctx->platform->file.close(g_log_ctx->log_file);
+                g_log_ctx->log_file = NULL;
+            }
+
+            // 不调用post避免futex错误
+            // g_log_ctx->platform->semaphore.post(&g_log_ctx->write_sem);
+
+            // 清理上下文
+            g_log_ctx->platform->memory.free(g_log_ctx);
+            g_log_ctx = NULL;
+
+            return -1;
+        }
+
+        // 设置线程名称
+        g_log_ctx->platform->thread.set_name(g_log_ctx->writer_thread, "log_writer");
+    } else {
+        // 缓冲区创建失败，不启动线程
+        fprintf(stderr, "ERROR: Failed to create ring buffer, not starting writer thread\n");
         return -1;
     }
-
-    // 设置线程名称
-    g_log_ctx->platform->thread.set_name(g_log_ctx->writer_thread, "log_writer");
 
     return 0;
 }

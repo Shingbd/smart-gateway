@@ -153,12 +153,12 @@ clean: 4_driver/clean
 CMakeFiles/home_gatway.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/home_gatway.dir/build.make CMakeFiles/home_gatway.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/home_gatway.dir/build.make CMakeFiles/home_gatway.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=6,7,8,9,10,11,12,13,14,15 "Built target home_gatway"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=6,7,8,9,10,11,12,13,14 "Built target home_gatway"
 .PHONY : CMakeFiles/home_gatway.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/home_gatway.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles 10
+	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles 9
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/home_gatway.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles 0
 .PHONY : CMakeFiles/home_gatway.dir/rule
@@ -231,7 +231,7 @@ core: 1_core/CMakeFiles/core.dir/rule
 2_untils/CMakeFiles/utils.dir/all:
 	$(MAKE) $(MAKESILENT) -f 2_untils/CMakeFiles/utils.dir/build.make 2_untils/CMakeFiles/utils.dir/depend
 	$(MAKE) $(MAKESILENT) -f 2_untils/CMakeFiles/utils.dir/build.make 2_untils/CMakeFiles/utils.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=19,20,21,22 "Built target utils"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=18,19,20,21 "Built target utils"
 .PHONY : 2_untils/CMakeFiles/utils.dir/all
 
 # Build rule for subdir invocation for target.
@@ -257,7 +257,7 @@ utils: 2_untils/CMakeFiles/utils.dir/rule
 3_protocol/CMakeFiles/protocol.dir/all:
 	$(MAKE) $(MAKESILENT) -f 3_protocol/CMakeFiles/protocol.dir/build.make 3_protocol/CMakeFiles/protocol.dir/depend
 	$(MAKE) $(MAKESILENT) -f 3_protocol/CMakeFiles/protocol.dir/build.make 3_protocol/CMakeFiles/protocol.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=16,17,18 "Built target protocol"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=15,16,17 "Built target protocol"
 .PHONY : 3_protocol/CMakeFiles/protocol.dir/all
 
 # Build rule for subdir invocation for target.

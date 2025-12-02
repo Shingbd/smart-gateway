@@ -14,7 +14,6 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/mnt/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/log.c" "CMakeFiles/home_gatway.dir/2_untils/log/log.c.o" "gcc" "CMakeFiles/home_gatway.dir/2_untils/log/log.c.o.d"
   "/mnt/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/platform_linux.c" "CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.o" "gcc" "CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.o.d"
   "/mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform.c" "CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.o" "gcc" "CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.o.d"
-  "/mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform_test.c" "CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform_test.c.o" "gcc" "CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform_test.c.o.d"
   "/mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/zigbee/zigbee.c" "CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o" "gcc" "CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o.d"
   "/mnt/data/Project/Home_gateway/02_software/01_main_project1/4_driver/usart/usart.c" "CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o" "gcc" "CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o.d"
   )

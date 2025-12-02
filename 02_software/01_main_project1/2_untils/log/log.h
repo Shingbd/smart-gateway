@@ -11,6 +11,8 @@
 #include <stdarg.h>
 #include <stdio.h>
 #include <time.h>
+#include <string.h>
+#include <pthread.h>
 
 // 前向声明类型
 typedef void* thread_handle_t;
@@ -160,8 +162,8 @@ typedef struct {
     volatile bool running;          // 运行标志
 
     // 性能统计
-    uint64_t total_logs;      // 总日志数量
-    uint64_t dropped_logs;     // 丢弃日志数量
+    volatile uint32_t total_logs;      // 总日志数量
+    volatile uint32_t dropped_logs;     // 丢弃日志数量
     uint64_t bytes_written;    // 写入字节数
 } log_context_t;
 
@@ -236,23 +238,37 @@ static inline int format_log_entry(log_entry_t *entry, const char *fmt, va_list 
 }
 
 
+
+
 /**********************日志核心API*********************************/
 // 快速日志宏（面试重点）
-#define LOG_WRITE(level, fmt, ...) do { \
-    if (g_log_ctx && level >= g_log_ctx->min_level) { \
-        log_entry_t entry = { \
-            .level = level, \
-            .file = __FILE__, \
-            .line = __LINE__, \
-            .func = __FUNCTION__ \
-        }; \
-        va_list args; \
-        va_start(args, fmt); \
-        format_log_entry(&entry, fmt, args); \
-        va_end(args); \
-        log_write(&entry); \
+// Simple macro that always works - use a helper function
+#define LOG_WRITE(level1, fmt, ...) do { \
+    if (g_log_ctx && level1 >= g_log_ctx->min_level) { \
+        log_write_formatted(level1, __FILE__, __LINE__, __FUNCTION__, fmt, ##__VA_ARGS__); \
     } \
 } while(0)
+
+// Helper function declaration
+static inline void log_write_formatted(int level, const char* file, int line,
+                                      const char* func, const char* fmt, ...) {
+    log_entry_t entry = {
+        .level = level,
+        .file = file,
+        .line = line,
+        .func = func
+    };
+
+    va_list args;
+    va_start(args, fmt);
+    format_log_entry(&entry, fmt, args);
+    va_end(args);
+
+    log_write(&entry);
+}
+
+
+
 
     // 便捷宏定义
 #define LOG_TRACE(fmt, ...) LOG_WRITE(LOG_LEVEL_TRACE, fmt, ##__VA_ARGS__)
@@ -263,6 +279,6 @@ static inline int format_log_entry(log_entry_t *entry, const char *fmt, va_list 
 #define LOG_FATAL(fmt, ...) LOG_WRITE(LOG_LEVEL_FATAL, fmt, ##__VA_ARGS__)
 
 
-
+ 
 
 #endif //HOME_GATWAY_LOG_H

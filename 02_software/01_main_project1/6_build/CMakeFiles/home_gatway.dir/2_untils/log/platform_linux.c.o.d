@@ -37,6 +37,8 @@ CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.o: \
  /usr/aarch64-linux-gnu/include/bits/floatn-common.h \
  /usr/aarch64-linux-gnu/include/time.h \
  /usr/aarch64-linux-gnu/include/bits/time.h \
+ /usr/aarch64-linux-gnu/include/bits/timex.h \
+ /usr/aarch64-linux-gnu/include/bits/types/struct_timeval.h \
  /usr/aarch64-linux-gnu/include/bits/types/clock_t.h \
  /usr/aarch64-linux-gnu/include/bits/types/time_t.h \
  /usr/aarch64-linux-gnu/include/bits/types/struct_tm.h \
@@ -48,6 +50,8 @@ CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.o: \
  /usr/aarch64-linux-gnu/include/bits/types/struct_itimerspec.h \
  /usr/aarch64-linux-gnu/include/bits/types/locale_t.h \
  /usr/aarch64-linux-gnu/include/bits/types/__locale_t.h \
+ /usr/aarch64-linux-gnu/include/string.h \
+ /usr/aarch64-linux-gnu/include/strings.h \
  /usr/aarch64-linux-gnu/include/pthread.h \
  /usr/aarch64-linux-gnu/include/sched.h \
  /usr/aarch64-linux-gnu/include/bits/sched.h \
@@ -63,7 +67,6 @@ CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.o: \
  /usr/aarch64-linux-gnu/include/bits/types/__sigset_t.h \
  /usr/aarch64-linux-gnu/include/bits/types/struct___jmp_buf_tag.h \
  /usr/aarch64-linux-gnu/include/bits/pthread_stack_min-dynamic.h \
- /usr/aarch64-linux-gnu/include/bits/pthread_stack_min.h \
  /usr/aarch64-linux-gnu/include/semaphore.h \
  /usr/aarch64-linux-gnu/include/sys/types.h \
  /usr/aarch64-linux-gnu/include/endian.h \
@@ -72,7 +75,6 @@ CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.o: \
  /usr/aarch64-linux-gnu/include/sys/select.h \
  /usr/aarch64-linux-gnu/include/bits/select.h \
  /usr/aarch64-linux-gnu/include/bits/types/sigset_t.h \
- /usr/aarch64-linux-gnu/include/bits/types/struct_timeval.h \
  /usr/aarch64-linux-gnu/include/bits/semaphore.h \
  /usr/lib/gcc-cross/aarch64-linux-gnu/13/include/stdatomic.h \
  /usr/aarch64-linux-gnu/include/unistd.h \
@@ -82,11 +84,10 @@ CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.o: \
  /usr/aarch64-linux-gnu/include/bits/getopt_posix.h \
  /usr/aarch64-linux-gnu/include/bits/getopt_core.h \
  /usr/aarch64-linux-gnu/include/bits/unistd_ext.h \
+ /usr/aarch64-linux-gnu/include/linux/close_range.h \
  /usr/aarch64-linux-gnu/include/sys/time.h \
  /usr/aarch64-linux-gnu/include/stdlib.h \
  /usr/aarch64-linux-gnu/include/bits/waitflags.h \
  /usr/aarch64-linux-gnu/include/bits/waitstatus.h \
  /usr/aarch64-linux-gnu/include/alloca.h \
- /usr/aarch64-linux-gnu/include/bits/stdlib-float.h \
- /usr/aarch64-linux-gnu/include/string.h \
- /usr/aarch64-linux-gnu/include/strings.h
+ /usr/aarch64-linux-gnu/include/bits/stdlib-float.h

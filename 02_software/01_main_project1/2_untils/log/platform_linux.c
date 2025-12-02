@@ -2,11 +2,15 @@
 // Created by sky on 2025/11/28.
 //
 
+#define _GNU_SOURCE
 #include "platform_linux.h"
 #include <stdlib.h>
 #include <string.h>
 #include <stdio.h>
 #include <time.h>
+#include <pthread.h>
+#include <unistd.h>
+#include <stdatomic.h>
 
 // 线程实现
 static int linux_thread_create(thread_handle_t *thread, thread_func_t func, void *arg) {
@@ -121,21 +125,22 @@ static int linux_file_setvbuf(file_handle_t file, char *buffer, int mode, size_t
     return setvbuf((FILE*)file, buffer, mode, size);
 }
 
-// 原子操作实现
+// 原子操作实现 - 使用C11原子操作确保ARM64兼容性
 static uint32_t linux_atomic_load(volatile uint32_t *ptr) {
-    return atomic_load(ptr);
+    return atomic_load_explicit((_Atomic uint32_t*)ptr, memory_order_acquire);
 }
 
 static void linux_atomic_store(volatile uint32_t *ptr, uint32_t val) {
-    atomic_store(ptr, val);
+    atomic_store_explicit((_Atomic uint32_t*)ptr, val, memory_order_release);
 }
 
 static uint32_t linux_atomic_fetch_add(volatile uint32_t *ptr, uint32_t val) {
-    return atomic_fetch_add(ptr, val);
+    return atomic_fetch_add_explicit((_Atomic uint32_t*)ptr, val, memory_order_acq_rel);
 }
 
 static bool linux_atomic_compare_exchange_weak(volatile uint32_t *ptr, uint32_t *expected, uint32_t desired) {
-    return atomic_compare_exchange_weak(ptr, expected, desired);
+    return atomic_compare_exchange_weak_explicit((_Atomic uint32_t*)ptr, expected, desired,
+                                           memory_order_acq_rel, memory_order_acquire);
 }
 
 // Linux平台接口实例

@@ -8,7 +8,8 @@ set(CMAKE_C_STANDARD_REQUIRED ON)
 # 设置编译选项
 set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -Wall -Wextra")
 set(CMAKE_C_FLAGS_DEBUG "${CMAKE_C_FLAGS_DEBUG} -g -O0")
-set(CMAKE_C_FLAGS_RELEASE "${CMAKE_C_FLAGS_RELEASE} -O2 -DNDEBUG")
+# set(CMAKE_C_FLAGS_RELEASE "${CMAKE_C_FLAGS_RELEASE} -O2 -DNDEBUG")
+# CMAKE_BUILD_TYPE=Debug
 
 # 设置运行环境
 set(RUN_ENVIRONMENT "tspi" CACHE STRING "Choose run environment: tspi or ubuntu")
@@ -63,6 +64,10 @@ file(GLOB_RECURSE CORE_SOURCES "1_core/*.c")
 file(GLOB_RECURSE UTILS_SOURCES "2_untils/*.c")
 file(GLOB_RECURSE PROTOCOL_SOURCES "3_protocol/*.c")
 file(GLOB_RECURSE DRIVER_SOURCES "4_driver/*.c")
+
+# 排除示例文件和测试文件
+list(FILTER UTILS_SOURCES EXCLUDE REGEX ".*example_usage\\.c$")
+list(FILTER PROTOCOL_SOURCES EXCLUDE REGEX ".*test\\.c$")
 
 # 设置所有源文件
 set(ALL_SOURCES

@@ -383,30 +383,6 @@ driver/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/home_gatway.dir/build.make CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.s
 .PHONY : 3_protocol/mqtt/mqtt_platform.c.s
 
-3_protocol/mqtt/mqtt_platform_test.o: 3_protocol/mqtt/mqtt_platform_test.c.o
-.PHONY : 3_protocol/mqtt/mqtt_platform_test.o
-
-# target to build an object file
-3_protocol/mqtt/mqtt_platform_test.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/home_gatway.dir/build.make CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform_test.c.o
-.PHONY : 3_protocol/mqtt/mqtt_platform_test.c.o
-
-3_protocol/mqtt/mqtt_platform_test.i: 3_protocol/mqtt/mqtt_platform_test.c.i
-.PHONY : 3_protocol/mqtt/mqtt_platform_test.i
-
-# target to preprocess a source file
-3_protocol/mqtt/mqtt_platform_test.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/home_gatway.dir/build.make CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform_test.c.i
-.PHONY : 3_protocol/mqtt/mqtt_platform_test.c.i
-
-3_protocol/mqtt/mqtt_platform_test.s: 3_protocol/mqtt/mqtt_platform_test.c.s
-.PHONY : 3_protocol/mqtt/mqtt_platform_test.s
-
-# target to generate assembly for a file
-3_protocol/mqtt/mqtt_platform_test.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/home_gatway.dir/build.make CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform_test.c.s
-.PHONY : 3_protocol/mqtt/mqtt_platform_test.c.s
-
 3_protocol/zigbee/zigbee.o: 3_protocol/zigbee/zigbee.c.o
 .PHONY : 3_protocol/zigbee/zigbee.o
 
@@ -491,9 +467,6 @@ help:
 	@echo "... 3_protocol/mqtt/mqtt_platform.o"
 	@echo "... 3_protocol/mqtt/mqtt_platform.i"
 	@echo "... 3_protocol/mqtt/mqtt_platform.s"
-	@echo "... 3_protocol/mqtt/mqtt_platform_test.o"
-	@echo "... 3_protocol/mqtt/mqtt_platform_test.i"
-	@echo "... 3_protocol/mqtt/mqtt_platform_test.s"
 	@echo "... 3_protocol/zigbee/zigbee.o"
 	@echo "... 3_protocol/zigbee/zigbee.i"
 	@echo "... 3_protocol/zigbee/zigbee.s"

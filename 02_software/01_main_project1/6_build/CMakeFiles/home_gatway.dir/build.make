@@ -153,24 +153,10 @@ CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.s"
 	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform.c -o CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.s
 
-CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform_test.c.o: CMakeFiles/home_gatway.dir/flags.make
-CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform_test.c.o: /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform_test.c
-CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform_test.c.o: CMakeFiles/home_gatway.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building C object CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform_test.c.o"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform_test.c.o -MF CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform_test.c.o.d -o CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform_test.c.o -c /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform_test.c
-
-CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform_test.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform_test.c.i"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform_test.c > CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform_test.c.i
-
-CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform_test.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform_test.c.s"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform_test.c -o CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform_test.c.s
-
 CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o: CMakeFiles/home_gatway.dir/flags.make
 CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o: /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/zigbee/zigbee.c
 CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o: CMakeFiles/home_gatway.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building C object CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building C object CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o"
 	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o -MF CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o.d -o CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o -c /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/zigbee/zigbee.c
 
 CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.i: cmake_force
@@ -184,7 +170,7 @@ CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.s: cmake_force
 CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o: CMakeFiles/home_gatway.dir/flags.make
 CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o: /mnt/data/Project/Home_gateway/02_software/01_main_project1/4_driver/usart/usart.c
 CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o: CMakeFiles/home_gatway.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building C object CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building C object CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o"
 	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o -MF CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o.d -o CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o -c /mnt/data/Project/Home_gateway/02_software/01_main_project1/4_driver/usart/usart.c
 
 CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.i: cmake_force
@@ -203,7 +189,6 @@ home_gatway_OBJECTS = \
 "CMakeFiles/home_gatway.dir/2_untils/log/log.c.o" \
 "CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.o" \
 "CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.o" \
-"CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform_test.c.o" \
 "CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o" \
 "CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o"
 
@@ -216,14 +201,13 @@ bin/home_gatway: CMakeFiles/home_gatway.dir/2_untils/list/list.c.o
 bin/home_gatway: CMakeFiles/home_gatway.dir/2_untils/log/log.c.o
 bin/home_gatway: CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.o
 bin/home_gatway: CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.o
-bin/home_gatway: CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform_test.c.o
 bin/home_gatway: CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o
 bin/home_gatway: CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o
 bin/home_gatway: CMakeFiles/home_gatway.dir/build.make
 bin/home_gatway: /mnt/data/Project/Home_gateway/02_software/01_main_project1/5_lib/paho.mqtt.c_result/lib/libpaho-mqtt3c.so.1.3
 bin/home_gatway: /mnt/data/Project/Home_gateway/02_software/01_main_project1/5_lib/paho.mqtt.c_result/lib/libpaho-mqtt3a.so.1.3
 bin/home_gatway: CMakeFiles/home_gatway.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Linking C executable bin/home_gatway"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Linking C executable bin/home_gatway"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/home_gatway.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
