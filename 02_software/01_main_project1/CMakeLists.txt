@@ -116,3 +116,21 @@ add_custom_target(distclean
     COMMAND ${CMAKE_COMMAND} -E remove ${CMAKE_BINARY_DIR}/Makefile
     COMMENT "Cleaning build directory"
 )
+
+# # 添加自定义目标用于SCP部署到远程服务器
+# add_custom_target(deploy
+#     COMMAND scp ${CMAKE_BINARY_DIR}/bin/${PROJECT_NAME} sky@192.168.2.185:/home/sky/
+#     COMMENT "Deploying binary to 192.168.2.185:/home/sky"
+#     VERBATIM
+# )
+
+# # 添加自定义目标用于编译并部署
+# add_custom_target(build-and-deploy
+#     COMMAND ${CMAKE_COMMAND} --build ${CMAKE_BINARY_DIR} --target ${PROJECT_NAME}
+#     COMMAND scp ${CMAKE_BINARY_DIR}/bin/${PROJECT_NAME} sky@192.168.2.185:/home/sky/
+#     COMMENT "Building and deploying binary to 192.168.2.185:/home/sky"
+#     VERBATIM
+# )
+
+# # 设置deploy目标依赖于主程序
+# add_dependencies(deploy ${PROJECT_NAME})

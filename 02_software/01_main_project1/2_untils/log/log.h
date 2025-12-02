@@ -15,7 +15,7 @@
 #include <pthread.h>
 
 // 前向声明类型
-typedef void* thread_handle_t;
+typedef unsigned long thread_handle_t;
 typedef void* mutex_handle_t;
 typedef void* sem_handle_t;
 typedef void* file_handle_t;
@@ -159,7 +159,7 @@ typedef struct {
     thread_handle_t writer_thread; // 写入线程
     mutex_handle_t file_mutex;     // 文件互斥锁
     sem_handle_t write_sem;         // 写入信号量
-    volatile bool running;          // 运行标志
+    bool running;          // 运行标志
 
     // 性能统计
     volatile uint32_t total_logs;      // 总日志数量
@@ -214,7 +214,7 @@ extern log_context_t *g_log_ctx;
 int log_register_platform(const platform_interface_t *platform);
 
 // 日志系统初始化和清理函数
-int log_system_init(const log_config_t *config);
+int log_system_init(const log_config_t *config ,pthread_t log_tid);
 void log_system_cleanup(void);
 
 // 日志格式化（高性能版本）

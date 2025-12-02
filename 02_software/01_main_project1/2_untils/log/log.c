@@ -251,9 +251,9 @@ int ring_buffer_pop(ring_buffer_t *rb, void *item) {
 // 异步写入函数
 void log_write(const log_entry_t *entry) {
     // 快速路径：检查缓冲区
-    if (!g_log_ctx->running || !g_log_ctx->buffer) {
-        return;
-    }
+    // if (!g_log_ctx->running || !g_log_ctx->buffer) {
+    //     return;
+    // }
 
     // 尝试写入缓冲区（非阻塞）
     if (ring_buffer_push(g_log_ctx->buffer, entry) != 0) {
@@ -263,22 +263,28 @@ void log_write(const log_entry_t *entry) {
     }
 
     // 通知写入线程
-    sem_post((sem_t*)g_log_ctx->write_sem);
+    g_log_ctx->platform->semaphore.post(&g_log_ctx->write_sem);
     atomic_fetch_add(&g_log_ctx->total_logs, 1);
 }
 
 // 日志写入线程
 static void* log_writer_thread(void *arg) {
-    log_context_t *ctx = (log_context_t*)arg;
+    log_context_t *ctx = g_log_ctx;
     log_entry_t entry;
+    printf("成功进入log线程\r\n");
 
     if (!ctx || !ctx->platform) return NULL;
+    printf("成功进入log线程4\r\n");
 
     while (ctx->running) {
         // 等待日志条目
-        if (ctx->platform->semaphore.wait(&ctx->write_sem) != 0) {
-            continue;
-        }
+        sleep(2);
+        printf("成功进入log线程5\r\n");
+        // if (ctx->platform->semaphore.wait(&ctx->write_sem) != 0) {
+        //     continue;
+        //     printf("成功进入log线程6\r\n");
+        // }
+        printf("成功进入log线程1\r\n");
 
         // 批量处理日志（性能优化）
         int batch_count = 0;
@@ -302,7 +308,9 @@ static void* log_writer_thread(void *arg) {
 
             batch_count++;
                }
+               printf("成功进入log线程2\r\n");
     }
+    printf("成功进入log线程3\r\n");
 
     return NULL;
 }
@@ -311,7 +319,7 @@ static void* log_writer_thread(void *arg) {
 void log_system_cleanup(void) {
     if (!g_log_ctx || !g_log_ctx->platform) return;
 
-    g_log_ctx->running = false;
+    // g_log_ctx->running = false;
 
     // 通知写入线程退出
     g_log_ctx->platform->semaphore.post(&g_log_ctx->write_sem);
@@ -342,7 +350,7 @@ void log_system_cleanup(void) {
 }
 
 // 日志系统初始化
-int log_system_init(const log_config_t *config) {
+int log_system_init(const log_config_t *config ,pthread_t log_tid) {
     if (!g_log_ctx || !g_log_ctx->platform) return -1;
 
     // 保存配置
@@ -350,6 +358,7 @@ int log_system_init(const log_config_t *config) {
     g_log_ctx->output_mask = config->output_mask;
     g_log_ctx->max_file_size = config->max_file_size;
     g_log_ctx->max_backup_count = config->max_backup_count;
+    g_log_ctx->writer_thread = log_tid;
 
     // 创建环形缓冲区
     g_log_ctx->buffer = ring_buffer_create(LOG_BUFFER_SIZE, sizeof(log_entry_t));
@@ -377,49 +386,26 @@ int log_system_init(const log_config_t *config) {
         g_log_ctx->syslog_port = config->syslog_port;
     }
 
+
     // 初始化同步原语
     g_log_ctx->platform->mutex.init(&g_log_ctx->file_mutex);
     g_log_ctx->platform->semaphore.init(&g_log_ctx->write_sem, 0);
-
-    // 启动写入线程 - 确保缓冲区已完全初始化
+    printf("初始化同步原语\r\n");
+    
     g_log_ctx->running = true;
-    if (g_log_ctx->buffer) {
+    if(g_log_ctx->buffer){
         if (g_log_ctx->platform->thread.create(&g_log_ctx->writer_thread,
                                               log_writer_thread, g_log_ctx) != 0) {
-            // 线程创建失败 - 调试信息并安全清理
-            fprintf(stderr, "ERROR: Failed to create log writer thread\n");
-
-            // 设置标志位通知线程不要运行
+            
+            fprintf(stderr, "ERROR: Failed to create log writer thread\n");  
             g_log_ctx->running = false;
 
-            // 只清理已初始化的资源，避免futex错误
-            g_log_ctx->platform->memory.free(g_log_ctx->buffer->buffer);
-            g_log_ctx->platform->memory.free(g_log_ctx->buffer);
-            g_log_ctx->buffer = NULL;
-
-            // 销毁同步原语（如果已初始化）
-            if (g_log_ctx->log_file) {
-                g_log_ctx->platform->file.close(g_log_ctx->log_file);
-                g_log_ctx->log_file = NULL;
-            }
-
-            // 不调用post避免futex错误
-            // g_log_ctx->platform->semaphore.post(&g_log_ctx->write_sem);
-
-            // 清理上下文
-            g_log_ctx->platform->memory.free(g_log_ctx);
-            g_log_ctx = NULL;
-
-            return -1;
         }
-
-        // 设置线程名称
-        g_log_ctx->platform->thread.set_name(g_log_ctx->writer_thread, "log_writer");
-    } else {
-        // 缓冲区创建失败，不启动线程
-        fprintf(stderr, "ERROR: Failed to create ring buffer, not starting writer thread\n");
-        return -1;
+        printf("创建log线程成功\r\n");
+            
+            
     }
+    
 
     return 0;
 }

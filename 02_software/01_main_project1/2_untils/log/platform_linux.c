@@ -11,6 +11,7 @@
 #include <pthread.h>
 #include <unistd.h>
 #include <stdatomic.h>
+#include <semaphore.h>
 
 // 线程实现
 static int linux_thread_create(thread_handle_t *thread, thread_func_t func, void *arg) {

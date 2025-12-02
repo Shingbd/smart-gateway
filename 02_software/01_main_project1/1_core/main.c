@@ -13,10 +13,7 @@
 // 静态全局上下文，用于在信号处理函数中安全访问资源
 static volatile sig_atomic_t g_exit_flag = 0;  // 简化为全局变量避免内存对齐问题
 
-// static void signal_handler(int sig) {
-//     printf("收到信号 %d - 设置退出标志\n", sig);
-//     g_exit_flag = 1;  // 使用修复后的全局变量
-// }
+
 
 // 函数宣称
 static void signal_handler(int sig);
@@ -48,10 +45,12 @@ void mqtt_message_received_handler(const char* topic, const void* payload, size_
 
 int main(int argc, char const *argv[])
 {
-    printf("程序启动 - PID: %d\n", getpid());
+    // printf("程序启动 - PID: %d\n", getpid());
 
     pthread_t mqtt_tid;
     int mqtt_ret = pthread_create(&mqtt_tid, NULL, mqtt_service, NULL);
+
+    pthread_t log_tid;
 
 
     // 注册日志平台接口
@@ -65,7 +64,7 @@ int main(int argc, char const *argv[])
         .min_level = LOG_LEVEL_DEBUG,  // 设置为DEBUG级别以查看更多日志
         .output_mask = LOG_OUTPUT_CONSOLE | LOG_OUTPUT_FILE,
         .buffer_size = 8192,  // 增大缓冲区以获得更好的性能
-        .log_filename = "gateway_demo.log",
+        .log_filename = "gateway.log",
         .max_file_size = 5 * 1024 * 1024, // 5MB
         .max_backup_count = 3,
         .syslog_server = "127.0.0.1",
@@ -75,7 +74,7 @@ int main(int argc, char const *argv[])
     };
 
     // // 初始化日志系统
-    if (log_system_init(&config) != 0) {
+    if (log_system_init(&config, log_tid) != 0) {
         fprintf(stderr, "Failed to initialize log system\n");
         return -1;
     }
