@@ -53,19 +53,23 @@ static int linux_mutex_destroy(mutex_handle_t mutex) {
 
 // 信号量实现
 static int linux_sem_init(sem_handle_t *sem, unsigned int value) {
-    return sem_init((sem_t*)sem, 0, value);
+    sem_t* sem_ptr = (sem_t*)sem;
+    return sem_init(sem_ptr, 0, value);
 }
 
 static int linux_sem_wait(sem_handle_t sem) {
-    return sem_wait((sem_t*)sem);
+    sem_t* sem_ptr = (sem_t*)sem;
+    return sem_wait(sem_ptr);
 }
 
 static int linux_sem_post(sem_handle_t sem) {
-    return sem_post((sem_t*)sem);
+    sem_t* sem_ptr = (sem_t*)sem;
+    return sem_post(sem_ptr);
 }
 
 static int linux_sem_destroy(sem_handle_t sem) {
-    return sem_destroy((sem_t*)sem);
+    sem_t* sem_ptr = (sem_t*)sem;
+    return sem_destroy(sem_ptr);
 }
 
 // 时间实现

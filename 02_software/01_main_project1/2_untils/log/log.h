@@ -13,6 +13,7 @@
 #include <time.h>
 #include <string.h>
 #include <pthread.h>
+#include <semaphore.h>
 
 // 前向声明类型
 typedef unsigned long thread_handle_t;
@@ -158,7 +159,7 @@ typedef struct {
     // 异步写入
     thread_handle_t writer_thread; // 写入线程
     mutex_handle_t file_mutex;     // 文件互斥锁
-    sem_handle_t write_sem;         // 写入信号量
+    sem_t write_sem;               // 写入信号量
     bool running;          // 运行标志
 
     // 性能统计

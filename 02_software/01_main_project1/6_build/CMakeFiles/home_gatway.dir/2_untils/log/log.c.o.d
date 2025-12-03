@@ -65,9 +65,7 @@ CMakeFiles/home_gatway.dir/2_untils/log/log.c.o: \
  /usr/aarch64-linux-gnu/include/bits/types/struct___jmp_buf_tag.h \
  /usr/aarch64-linux-gnu/include/bits/pthread_stack_min-dynamic.h \
  /usr/aarch64-linux-gnu/include/bits/pthread_stack_min.h \
- /usr/aarch64-linux-gnu/include/stdlib.h \
- /usr/aarch64-linux-gnu/include/bits/waitflags.h \
- /usr/aarch64-linux-gnu/include/bits/waitstatus.h \
+ /usr/aarch64-linux-gnu/include/semaphore.h \
  /usr/aarch64-linux-gnu/include/sys/types.h \
  /usr/aarch64-linux-gnu/include/endian.h \
  /usr/aarch64-linux-gnu/include/bits/byteswap.h \
@@ -76,8 +74,10 @@ CMakeFiles/home_gatway.dir/2_untils/log/log.c.o: \
  /usr/aarch64-linux-gnu/include/bits/select.h \
  /usr/aarch64-linux-gnu/include/bits/types/sigset_t.h \
  /usr/aarch64-linux-gnu/include/bits/types/struct_timeval.h \
+ /usr/aarch64-linux-gnu/include/bits/semaphore.h \
+ /usr/aarch64-linux-gnu/include/stdlib.h \
+ /usr/aarch64-linux-gnu/include/bits/waitflags.h \
+ /usr/aarch64-linux-gnu/include/bits/waitstatus.h \
  /usr/aarch64-linux-gnu/include/alloca.h \
  /usr/aarch64-linux-gnu/include/bits/stdlib-float.h \
- /usr/lib/gcc-cross/aarch64-linux-gnu/13/include/stdatomic.h \
- /usr/aarch64-linux-gnu/include/semaphore.h \
- /usr/aarch64-linux-gnu/include/bits/semaphore.h
+ /usr/lib/gcc-cross/aarch64-linux-gnu/13/include/stdatomic.h

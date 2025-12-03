@@ -251,9 +251,9 @@ int ring_buffer_pop(ring_buffer_t *rb, void *item) {
 // 异步写入函数
 void log_write(const log_entry_t *entry) {
     // 快速路径：检查缓冲区
-    // if (!g_log_ctx->running || !g_log_ctx->buffer) {
-    //     return;
-    // }
+    if (!g_log_ctx->running || !g_log_ctx->buffer) {
+        return;
+    }
 
     // 尝试写入缓冲区（非阻塞）
     if (ring_buffer_push(g_log_ctx->buffer, entry) != 0) {
@@ -271,20 +271,15 @@ void log_write(const log_entry_t *entry) {
 static void* log_writer_thread(void *arg) {
     log_context_t *ctx = g_log_ctx;
     log_entry_t entry;
-    printf("成功进入log线程\r\n");
 
     if (!ctx || !ctx->platform) return NULL;
-    printf("成功进入log线程4\r\n");
 
     while (ctx->running) {
         // 等待日志条目
-        sleep(2);
-        printf("成功进入log线程5\r\n");
-        // if (ctx->platform->semaphore.wait(&ctx->write_sem) != 0) {
-        //     continue;
-        //     printf("成功进入log线程6\r\n");
-        // }
-        printf("成功进入log线程1\r\n");
+        // sleep(2);
+        if (ctx->platform->semaphore.wait(&ctx->write_sem) != 0) {
+            continue;
+        }
 
         // 批量处理日志（性能优化）
         int batch_count = 0;
@@ -308,9 +303,7 @@ static void* log_writer_thread(void *arg) {
 
             batch_count++;
                }
-               printf("成功进入log线程2\r\n");
     }
-    printf("成功进入log线程3\r\n");
 
     return NULL;
 }
@@ -358,6 +351,7 @@ int log_system_init(const log_config_t *config ,pthread_t log_tid) {
     g_log_ctx->output_mask = config->output_mask;
     g_log_ctx->max_file_size = config->max_file_size;
     g_log_ctx->max_backup_count = config->max_backup_count;
+
     g_log_ctx->writer_thread = log_tid;
 
     // 创建环形缓冲区
@@ -390,18 +384,16 @@ int log_system_init(const log_config_t *config ,pthread_t log_tid) {
     // 初始化同步原语
     g_log_ctx->platform->mutex.init(&g_log_ctx->file_mutex);
     g_log_ctx->platform->semaphore.init(&g_log_ctx->write_sem, 0);
-    printf("初始化同步原语\r\n");
     
     g_log_ctx->running = true;
     if(g_log_ctx->buffer){
         if (g_log_ctx->platform->thread.create(&g_log_ctx->writer_thread,
                                               log_writer_thread, g_log_ctx) != 0) {
-            
-            fprintf(stderr, "ERROR: Failed to create log writer thread\n");  
+
+            fprintf(stderr, "ERROR: Failed to create log writer thread\n");
             g_log_ctx->running = false;
 
         }
-        printf("创建log线程成功\r\n");
             
             
     }

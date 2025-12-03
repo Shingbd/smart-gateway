@@ -24,13 +24,13 @@ static void *mqtt_service(void *arg);
 void mqtt_state_change_handler(mqtt_state_t state, void* context) {
     switch (state) {
         case MQTT_STATE_CONNECTED:
-            // printf("MQTT已成功连接\n");
+            LOG_INFO("MQTT已成功连接");
             break;
         case MQTT_STATE_DISCONNECTED:
-            printf("MQTT已断开连接\n");
+            LOG_INFO("MQTT已断开连接");
             break;
         case MQTT_STATE_ERROR:
-            printf("MQTT发生错误\n");
+            LOG_ERROR("MQTT发生错误");
             break;
         default:
             break;
@@ -39,8 +39,8 @@ void mqtt_state_change_handler(mqtt_state_t state, void* context) {
 
 // 简单的MQTT消息回调处理
 void mqtt_message_received_handler(const char* topic, const void* payload, size_t payload_len, void* context) {
-    printf("收到消息 - 主题: %s\n", topic);
-    printf("消息内容: %.*s\n", (int)payload_len, (const char*)payload);
+    LOG_INFO("收到消息 - 主题: %s", topic);
+    LOG_INFO("消息内容: %.*s", (int)payload_len, (const char*)payload);
 }
 
 int main(int argc, char const *argv[])
@@ -93,26 +93,26 @@ int main(int argc, char const *argv[])
     }
         
     //主循环
-    printf("进入主循环 - 等待退出信号...\n");
+    LOG_INFO("进入主循环 - 等待退出信号...");
     while(!g_exit_flag){  // 使用修复后的全局变量
         sleep(1);  // 减少CPU使用率
     }
-    printf("收到退出信号，主循环结束\n");
+    LOG_INFO("收到退出信号，主循环结束");
     sleep(2);
-    printf("主线程退出\r\n");
+    LOG_INFO("主线程退出");
 }
 
 static void *mqtt_service(void *arg) {
      // 平台初始化
     if (mqtt_platform_init() != 0) {
-        printf("MQTT平台初始化失败\n");
+        LOG_ERROR("MQTT平台初始化失败");
         return NULL;
     }
-    
+
     // 创建MQTT客户端
     mqtt_client_t *client = mqtt_client_create();
     if (client == NULL) {
-        printf("MQTT客户端创建失败\n");
+        LOG_ERROR("MQTT客户端创建失败");
         mqtt_platform_deinit();
         return NULL;
     }
@@ -120,7 +120,7 @@ static void *mqtt_service(void *arg) {
     client->interface->set_message_callback(client->instance, mqtt_message_received_handler, NULL);
     client->interface->set_state_callback(client->instance, mqtt_state_change_handler, NULL);
     if (client->interface->connect(client->instance) != 0) {
-        printf("MQTT连接失败\n");
+        LOG_ERROR("MQTT连接失败");
         mqtt_client_destroy(client);
         mqtt_platform_deinit();
         return NULL;
@@ -128,7 +128,7 @@ static void *mqtt_service(void *arg) {
     sleep(2); // 等待连接稳定
     // 订阅主题
     if (client->interface->subscribe(client->instance, "tspi0", 1) != 0) {
-        printf("订阅主题失败\n");
+        LOG_ERROR("订阅主题失败");
     }
     
     // 主循环
@@ -156,16 +156,16 @@ static void *mqtt_service(void *arg) {
         
         // 发布消息
         if (client->interface->publish(client->instance, &message_fan1) != 0) {
-            printf("消息发布失败\n");
+            LOG_WARN("消息发布失败");
         }
 
         // 生成消息
         snprintf(payload, sizeof(payload), "{\"led1\", %d}" , message_led1.inform_bool);
         message_led1.payload_len = strlen(payload);
-        
+
         // 发布消息
         if (client->interface->publish(client->instance, &message_led1) != 0) {
-            printf("消息发布失败\n");
+            LOG_WARN("消息发布失败");
         }
 
 
@@ -175,7 +175,7 @@ static void *mqtt_service(void *arg) {
     }    
 
     // 退出循环后，在主线程中安全地清理资源
-    printf("正在清理资源...\n");
+    LOG_INFO("正在清理资源...");
     if (client != NULL) {
         // 可以先尝试优雅断开连接
         client->interface->disconnect(client->instance);
@@ -185,14 +185,14 @@ static void *mqtt_service(void *arg) {
     }
     // 平台反初始化
     mqtt_platform_deinit();
-    printf("资源清理完成，程序退出\n");
+    LOG_INFO("资源清理完成，程序退出");
     return NULL;
 }
 
 
 
 static void signal_handler(int sig) {
-    printf("收到信号 %d - signal_handler地址: %p, g_signal_context地址: %p\n", sig, (void*)&g_exit_flag, (void*)&g_exit_flag);
+    LOG_DEBUG("收到信号 %d", sig);
     // 在信号处理函数中只设置标志位，不进行复杂操作
     g_exit_flag = 1;
 }

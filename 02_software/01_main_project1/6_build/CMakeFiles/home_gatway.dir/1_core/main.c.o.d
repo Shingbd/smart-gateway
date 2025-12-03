@@ -132,8 +132,8 @@ CMakeFiles/home_gatway.dir/1_core/main.c.o: \
  /usr/aarch64-linux-gnu/include/bits/pthread_stack_min-dynamic.h \
  /usr/aarch64-linux-gnu/include/bits/pthread_stack_min.h \
  /mnt/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/log.h \
- /mnt/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/platform_linux.h \
- /mnt/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/log.h \
  /usr/aarch64-linux-gnu/include/semaphore.h \
  /usr/aarch64-linux-gnu/include/bits/semaphore.h \
+ /mnt/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/platform_linux.h \
+ /mnt/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/log.h \
  /usr/lib/gcc-cross/aarch64-linux-gnu/13/include/stdatomic.h
