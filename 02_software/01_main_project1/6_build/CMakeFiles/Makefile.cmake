@@ -7,13 +7,13 @@ set(CMAKE_DEPENDS_GENERATOR "Unix Makefiles")
 # The top level Makefile was generated from the following files:
 set(CMAKE_MAKEFILE_DEPENDS
   "CMakeCache.txt"
-  "/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/1_core/CMakeLists.txt"
-  "/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/2_untils/CMakeLists.txt"
-  "/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/CMakeLists.txt"
-  "/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/4_driver/CMakeLists.txt"
+  "/data/Project/Home_gateway/02_software/01_main_project1/1_core/CMakeLists.txt"
+  "/data/Project/Home_gateway/02_software/01_main_project1/2_untils/CMakeLists.txt"
+  "/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/CMakeLists.txt"
+  "/data/Project/Home_gateway/02_software/01_main_project1/4_driver/CMakeLists.txt"
   "CMakeFiles/3.28.1/CMakeCCompiler.cmake"
   "CMakeFiles/3.28.1/CMakeSystem.cmake"
-  "/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/CMakeLists.txt"
+  "/data/Project/Home_gateway/02_software/01_main_project1/CMakeLists.txt"
   "/opt/st/stm32cubeclt_1.20.0_2/CMake/share/cmake-3.28/Modules/CMakeCCompiler.cmake.in"
   "/opt/st/stm32cubeclt_1.20.0_2/CMake/share/cmake-3.28/Modules/CMakeCCompilerABI.c"
   "/opt/st/stm32cubeclt_1.20.0_2/CMake/share/cmake-3.28/Modules/CMakeCInformation.cmake"

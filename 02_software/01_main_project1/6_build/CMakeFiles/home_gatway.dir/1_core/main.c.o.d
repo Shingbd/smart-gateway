@@ -1,5 +1,5 @@
 CMakeFiles/home_gatway.dir/1_core/main.c.o: \
- /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/1_core/main.c \
+ /data/Project/Home_gateway/02_software/01_main_project1/1_core/main.c \
  /usr/aarch64-linux-gnu/include/stdc-predef.h \
  /usr/aarch64-linux-gnu/include/stdio.h \
  /usr/aarch64-linux-gnu/include/bits/libc-header-start.h \
@@ -65,7 +65,7 @@ CMakeFiles/home_gatway.dir/1_core/main.c.o: \
  /usr/aarch64-linux-gnu/include/bits/types/locale_t.h \
  /usr/aarch64-linux-gnu/include/bits/types/__locale_t.h \
  /usr/aarch64-linux-gnu/include/strings.h \
- /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform.h \
+ /data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform.h \
  /usr/lib/gcc-cross/aarch64-linux-gnu/13/include/stdint.h \
  /usr/aarch64-linux-gnu/include/stdint.h \
  /usr/aarch64-linux-gnu/include/bits/wchar.h \
@@ -112,7 +112,7 @@ CMakeFiles/home_gatway.dir/1_core/main.c.o: \
  /usr/aarch64-linux-gnu/include/bits/types/struct_sigstack.h \
  /usr/aarch64-linux-gnu/include/bits/sigthread.h \
  /usr/aarch64-linux-gnu/include/bits/signal_ext.h \
- /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/4_driver/usart/usart.h \
+ /data/Project/Home_gateway/02_software/01_main_project1/4_driver/usart/usart.h \
  /usr/aarch64-linux-gnu/include/fcntl.h \
  /usr/aarch64-linux-gnu/include/bits/fcntl.h \
  /usr/aarch64-linux-gnu/include/bits/fcntl-linux.h \
@@ -131,9 +131,9 @@ CMakeFiles/home_gatway.dir/1_core/main.c.o: \
  /usr/aarch64-linux-gnu/include/bits/types/struct___jmp_buf_tag.h \
  /usr/aarch64-linux-gnu/include/bits/pthread_stack_min-dynamic.h \
  /usr/aarch64-linux-gnu/include/bits/pthread_stack_min.h \
- /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/log.h \
+ /data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/log.h \
  /usr/aarch64-linux-gnu/include/semaphore.h \
  /usr/aarch64-linux-gnu/include/bits/semaphore.h \
- /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/platform_linux.h \
- /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/log.h \
+ /data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/platform_linux.h \
+ /data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/log.h \
  /usr/lib/gcc-cross/aarch64-linux-gnu/13/include/stdatomic.h

@@ -57,10 +57,10 @@ RM = /opt/st/stm32cubeclt_1.20.0_2/CMake/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /cloudreve/data/Project/Home_gateway/02_software/01_main_project1
+CMAKE_SOURCE_DIR = /data/Project/Home_gateway/02_software/01_main_project1
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build
+CMAKE_BINARY_DIR = /data/Project/Home_gateway/02_software/01_main_project1/6_build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -132,14 +132,14 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -E cmake_progress_start /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/3_protocol//CMakeFiles/progress.marks
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 3_protocol/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles 0
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -E cmake_progress_start /data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles /data/Project/Home_gateway/02_software/01_main_project1/6_build/3_protocol//CMakeFiles/progress.marks
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 3_protocol/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 3_protocol/clean
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 3_protocol/clean
 .PHONY : clean
 
 # The main clean target
@@ -148,22 +148,22 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 3_protocol/preinstall
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 3_protocol/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 3_protocol/preinstall
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 3_protocol/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Convenience name for target.
 3_protocol/CMakeFiles/protocol.dir/rule:
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 3_protocol/CMakeFiles/protocol.dir/rule
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 3_protocol/CMakeFiles/protocol.dir/rule
 .PHONY : 3_protocol/CMakeFiles/protocol.dir/rule
 
 # Convenience name for target.
@@ -172,7 +172,7 @@ protocol: 3_protocol/CMakeFiles/protocol.dir/rule
 
 # fast build rule for target.
 protocol/fast:
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 3_protocol/CMakeFiles/protocol.dir/build.make 3_protocol/CMakeFiles/protocol.dir/build
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 3_protocol/CMakeFiles/protocol.dir/build.make 3_protocol/CMakeFiles/protocol.dir/build
 .PHONY : protocol/fast
 
 mqtt/mqtt_platform.o: mqtt/mqtt_platform.c.o
@@ -180,7 +180,7 @@ mqtt/mqtt_platform.o: mqtt/mqtt_platform.c.o
 
 # target to build an object file
 mqtt/mqtt_platform.c.o:
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 3_protocol/CMakeFiles/protocol.dir/build.make 3_protocol/CMakeFiles/protocol.dir/mqtt/mqtt_platform.c.o
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 3_protocol/CMakeFiles/protocol.dir/build.make 3_protocol/CMakeFiles/protocol.dir/mqtt/mqtt_platform.c.o
 .PHONY : mqtt/mqtt_platform.c.o
 
 mqtt/mqtt_platform.i: mqtt/mqtt_platform.c.i
@@ -188,7 +188,7 @@ mqtt/mqtt_platform.i: mqtt/mqtt_platform.c.i
 
 # target to preprocess a source file
 mqtt/mqtt_platform.c.i:
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 3_protocol/CMakeFiles/protocol.dir/build.make 3_protocol/CMakeFiles/protocol.dir/mqtt/mqtt_platform.c.i
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 3_protocol/CMakeFiles/protocol.dir/build.make 3_protocol/CMakeFiles/protocol.dir/mqtt/mqtt_platform.c.i
 .PHONY : mqtt/mqtt_platform.c.i
 
 mqtt/mqtt_platform.s: mqtt/mqtt_platform.c.s
@@ -196,7 +196,7 @@ mqtt/mqtt_platform.s: mqtt/mqtt_platform.c.s
 
 # target to generate assembly for a file
 mqtt/mqtt_platform.c.s:
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 3_protocol/CMakeFiles/protocol.dir/build.make 3_protocol/CMakeFiles/protocol.dir/mqtt/mqtt_platform.c.s
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 3_protocol/CMakeFiles/protocol.dir/build.make 3_protocol/CMakeFiles/protocol.dir/mqtt/mqtt_platform.c.s
 .PHONY : mqtt/mqtt_platform.c.s
 
 zigbee/zigbee.o: zigbee/zigbee.c.o
@@ -204,7 +204,7 @@ zigbee/zigbee.o: zigbee/zigbee.c.o
 
 # target to build an object file
 zigbee/zigbee.c.o:
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 3_protocol/CMakeFiles/protocol.dir/build.make 3_protocol/CMakeFiles/protocol.dir/zigbee/zigbee.c.o
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 3_protocol/CMakeFiles/protocol.dir/build.make 3_protocol/CMakeFiles/protocol.dir/zigbee/zigbee.c.o
 .PHONY : zigbee/zigbee.c.o
 
 zigbee/zigbee.i: zigbee/zigbee.c.i
@@ -212,7 +212,7 @@ zigbee/zigbee.i: zigbee/zigbee.c.i
 
 # target to preprocess a source file
 zigbee/zigbee.c.i:
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 3_protocol/CMakeFiles/protocol.dir/build.make 3_protocol/CMakeFiles/protocol.dir/zigbee/zigbee.c.i
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 3_protocol/CMakeFiles/protocol.dir/build.make 3_protocol/CMakeFiles/protocol.dir/zigbee/zigbee.c.i
 .PHONY : zigbee/zigbee.c.i
 
 zigbee/zigbee.s: zigbee/zigbee.c.s
@@ -220,7 +220,7 @@ zigbee/zigbee.s: zigbee/zigbee.c.s
 
 # target to generate assembly for a file
 zigbee/zigbee.c.s:
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 3_protocol/CMakeFiles/protocol.dir/build.make 3_protocol/CMakeFiles/protocol.dir/zigbee/zigbee.c.s
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 3_protocol/CMakeFiles/protocol.dir/build.make 3_protocol/CMakeFiles/protocol.dir/zigbee/zigbee.c.s
 .PHONY : zigbee/zigbee.c.s
 
 # Help Target
@@ -253,6 +253,6 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

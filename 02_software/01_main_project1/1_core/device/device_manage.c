@@ -166,3 +166,38 @@ device_error_t device_manager_control(device_manager_t *manager, uint32_t device
     // 这里写消息发布逻辑
 
 }
+
+
+// 获取设备状态
+device_error_t device_manager_get_state(device_manager_t *manager, uint32_t device_id, device_state_t *state){
+
+}
+
+// 获取分组设备列表
+device_error_t device_manager_get_group_list(device_manager_t *manager, uint8_t group,
+                                             device_info_t **devices, uint32_t *count){
+
+                                             }
+
+// 获取所有设备列表
+device_error_t device_manager_get_all_list(device_manager_t *manager,
+                                           device_info_t **devices, uint32_t *count){
+
+                                           }
+
+
+// 获取设备日志
+device_error_t device_manager_get_logs(device_manager_t *manager, uint32_t device_id,
+                                       device_log_t **logs, uint32_t *count){
+
+                                       }
+
+// 设备状态检查
+device_error_t device_manager_check_device(device_manager_t *manager, uint32_t device_id){
+
+}
+
+// 批量状态检查
+device_error_t device_manager_check_all(device_manager_t *manager){
+    
+}

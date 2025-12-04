@@ -17,9 +17,11 @@ set(RUN_ENVIRONMENT "tspi" CACHE STRING "Choose run environment: tspi or ubuntu"
 if(RUN_ENVIRONMENT STREQUAL "ubuntu")
     set(CMAKE_C_COMPILER "gcc")
     set(MQTT_LIB_PATH ${PROJECT_SOURCE_DIR}/5_lib/paho.mqtt.c_result)
+    set(MODBUS_LIB_PATH ${PROJECT_SOURCE_DIR}/5_lib/libmodbus-aarch64)
 elseif(RUN_ENVIRONMENT STREQUAL "tspi")
     set(CMAKE_C_COMPILER "aarch64-linux-gnu-gcc")
     set(MQTT_LIB_PATH ${PROJECT_SOURCE_DIR}/5_lib/paho.mqtt.c_result)
+    set(MODBUS_LIB_PATH ${PROJECT_SOURCE_DIR}/5_lib/libmodbus-aarch64)
 endif()
 
 # 查找线程库
@@ -37,10 +39,12 @@ include_directories(
     ${PROJECT_SOURCE_DIR}/4_driver
     ${PROJECT_SOURCE_DIR}/4_driver/usart
     ${PROJECT_SOURCE_DIR}/5_lib/paho.mqtt.c_result/include
+    ${PROJECT_SOURCE_DIR}/5_lib/libmodbus-aarch64/include
 )
 
 # 添加库目录
 link_directories(${MQTT_LIB_PATH}/lib)
+link_directories(${MODBUS_LIB_PATH}/lib)
 
 # 设置Paho MQTT库
 add_library(paho-mqtt3c STATIC IMPORTED)
@@ -51,6 +55,13 @@ set_target_properties(paho-mqtt3c PROPERTIES
 add_library(paho-mqtt3a STATIC IMPORTED)
 set_target_properties(paho-mqtt3a PROPERTIES
     IMPORTED_LOCATION ${MQTT_LIB_PATH}/lib/libpaho-mqtt3a.so.1.3
+)
+
+# 设置libmodbus库
+add_library(modbus STATIC IMPORTED)
+set_target_properties(modbus PROPERTIES
+    IMPORTED_LOCATION ${MODBUS_LIB_PATH}/lib/libmodbus.so.5.1.0
+    INTERFACE_INCLUDE_DIRECTORIES ${MODBUS_LIB_PATH}/include/modbus
 )
 
 # 添加子目录
@@ -83,8 +94,9 @@ add_executable(${PROJECT_NAME} ${ALL_SOURCES})
 # 链接库
 target_link_libraries(${PROJECT_NAME}
     ${CMAKE_THREAD_LIBS_INIT}
-    ${MQTT_LIB_PATH}/lib/libpaho-mqtt3c.so.1.3
-    ${MQTT_LIB_PATH}/lib/libpaho-mqtt3a.so.1.3
+    paho-mqtt3c
+    paho-mqtt3a
+    modbus
     m  # 数学库
     dl  # 动态链接库
     rt  # 实时库

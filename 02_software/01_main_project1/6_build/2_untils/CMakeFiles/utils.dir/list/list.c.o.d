@@ -1,7 +1,7 @@
 2_untils/CMakeFiles/utils.dir/list/list.c.o: \
- /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/2_untils/list/list.c \
+ /data/Project/Home_gateway/02_software/01_main_project1/2_untils/list/list.c \
  /usr/aarch64-linux-gnu/include/stdc-predef.h \
- /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/2_untils/list/list.h \
+ /data/Project/Home_gateway/02_software/01_main_project1/2_untils/list/list.h \
  /usr/lib/gcc-cross/aarch64-linux-gnu/13/include/stddef.h \
  /usr/lib/gcc-cross/aarch64-linux-gnu/13/include/stdint.h \
  /usr/aarch64-linux-gnu/include/stdint.h \
@@ -64,7 +64,7 @@
  /usr/aarch64-linux-gnu/include/bits/types/locale_t.h \
  /usr/aarch64-linux-gnu/include/bits/types/__locale_t.h \
  /usr/aarch64-linux-gnu/include/strings.h \
- /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/2_untils/list/../log/log.h \
+ /data/Project/Home_gateway/02_software/01_main_project1/2_untils/list/../log/log.h \
  /usr/lib/gcc-cross/aarch64-linux-gnu/13/include/stdbool.h \
  /usr/aarch64-linux-gnu/include/time.h \
  /usr/aarch64-linux-gnu/include/bits/time.h \

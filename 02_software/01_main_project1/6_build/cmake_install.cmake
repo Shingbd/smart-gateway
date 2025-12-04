@@ -1,4 +1,4 @@
-# Install script for directory: /cloudreve/data/Project/Home_gateway/02_software/01_main_project1
+# Install script for directory: /data/Project/Home_gateway/02_software/01_main_project1
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -43,7 +43,7 @@ if(NOT DEFINED CMAKE_OBJDUMP)
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/bin" TYPE EXECUTABLE FILES "/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/bin/home_gatway")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/bin" TYPE EXECUTABLE FILES "/data/Project/Home_gateway/02_software/01_main_project1/6_build/bin/home_gatway")
   if(EXISTS "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/bin/home_gatway" AND
      NOT IS_SYMLINK "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/bin/home_gatway")
     if(CMAKE_INSTALL_DO_STRIP)
@@ -54,10 +54,10 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for each subdirectory.
-  include("/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/1_core/cmake_install.cmake")
-  include("/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/2_untils/cmake_install.cmake")
-  include("/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/3_protocol/cmake_install.cmake")
-  include("/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/4_driver/cmake_install.cmake")
+  include("/data/Project/Home_gateway/02_software/01_main_project1/6_build/1_core/cmake_install.cmake")
+  include("/data/Project/Home_gateway/02_software/01_main_project1/6_build/2_untils/cmake_install.cmake")
+  include("/data/Project/Home_gateway/02_software/01_main_project1/6_build/3_protocol/cmake_install.cmake")
+  include("/data/Project/Home_gateway/02_software/01_main_project1/6_build/4_driver/cmake_install.cmake")
 
 endif()
 
@@ -69,5 +69,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/data/Project/Home_gateway/02_software/01_main_project1/6_build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

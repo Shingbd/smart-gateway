@@ -53,10 +53,10 @@ RM = /opt/st/stm32cubeclt_1.20.0_2/CMake/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /cloudreve/data/Project/Home_gateway/02_software/01_main_project1
+CMAKE_SOURCE_DIR = /data/Project/Home_gateway/02_software/01_main_project1
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build
+CMAKE_BINARY_DIR = /data/Project/Home_gateway/02_software/01_main_project1/6_build
 
 # Include any dependencies generated for this target.
 include 1_core/CMakeFiles/core.dir/depend.make
@@ -70,18 +70,18 @@ include 1_core/CMakeFiles/core.dir/progress.make
 include 1_core/CMakeFiles/core.dir/flags.make
 
 1_core/CMakeFiles/core.dir/device/device_manage.c.o: 1_core/CMakeFiles/core.dir/flags.make
-1_core/CMakeFiles/core.dir/device/device_manage.c.o: /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/1_core/device/device_manage.c
+1_core/CMakeFiles/core.dir/device/device_manage.c.o: /data/Project/Home_gateway/02_software/01_main_project1/1_core/device/device_manage.c
 1_core/CMakeFiles/core.dir/device/device_manage.c.o: 1_core/CMakeFiles/core.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object 1_core/CMakeFiles/core.dir/device/device_manage.c.o"
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/1_core && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT 1_core/CMakeFiles/core.dir/device/device_manage.c.o -MF CMakeFiles/core.dir/device/device_manage.c.o.d -o CMakeFiles/core.dir/device/device_manage.c.o -c /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/1_core/device/device_manage.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object 1_core/CMakeFiles/core.dir/device/device_manage.c.o"
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build/1_core && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT 1_core/CMakeFiles/core.dir/device/device_manage.c.o -MF CMakeFiles/core.dir/device/device_manage.c.o.d -o CMakeFiles/core.dir/device/device_manage.c.o -c /data/Project/Home_gateway/02_software/01_main_project1/1_core/device/device_manage.c
 
 1_core/CMakeFiles/core.dir/device/device_manage.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/core.dir/device/device_manage.c.i"
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/1_core && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/1_core/device/device_manage.c > CMakeFiles/core.dir/device/device_manage.c.i
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build/1_core && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /data/Project/Home_gateway/02_software/01_main_project1/1_core/device/device_manage.c > CMakeFiles/core.dir/device/device_manage.c.i
 
 1_core/CMakeFiles/core.dir/device/device_manage.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/core.dir/device/device_manage.c.s"
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/1_core && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/1_core/device/device_manage.c -o CMakeFiles/core.dir/device/device_manage.c.s
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build/1_core && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /data/Project/Home_gateway/02_software/01_main_project1/1_core/device/device_manage.c -o CMakeFiles/core.dir/device/device_manage.c.s
 
 # Object files for target core
 core_OBJECTS = \
@@ -93,19 +93,19 @@ core_EXTERNAL_OBJECTS =
 1_core/libcore.a: 1_core/CMakeFiles/core.dir/device/device_manage.c.o
 1_core/libcore.a: 1_core/CMakeFiles/core.dir/build.make
 1_core/libcore.a: 1_core/CMakeFiles/core.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking C static library libcore.a"
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/1_core && $(CMAKE_COMMAND) -P CMakeFiles/core.dir/cmake_clean_target.cmake
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/1_core && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/core.dir/link.txt --verbose=$(VERBOSE)
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking C static library libcore.a"
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build/1_core && $(CMAKE_COMMAND) -P CMakeFiles/core.dir/cmake_clean_target.cmake
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build/1_core && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/core.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
 1_core/CMakeFiles/core.dir/build: 1_core/libcore.a
 .PHONY : 1_core/CMakeFiles/core.dir/build
 
 1_core/CMakeFiles/core.dir/clean:
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/1_core && $(CMAKE_COMMAND) -P CMakeFiles/core.dir/cmake_clean.cmake
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build/1_core && $(CMAKE_COMMAND) -P CMakeFiles/core.dir/cmake_clean.cmake
 .PHONY : 1_core/CMakeFiles/core.dir/clean
 
 1_core/CMakeFiles/core.dir/depend:
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /cloudreve/data/Project/Home_gateway/02_software/01_main_project1 /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/1_core /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/1_core /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/1_core/CMakeFiles/core.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /data/Project/Home_gateway/02_software/01_main_project1 /data/Project/Home_gateway/02_software/01_main_project1/1_core /data/Project/Home_gateway/02_software/01_main_project1/6_build /data/Project/Home_gateway/02_software/01_main_project1/6_build/1_core /data/Project/Home_gateway/02_software/01_main_project1/6_build/1_core/CMakeFiles/core.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : 1_core/CMakeFiles/core.dir/depend
 

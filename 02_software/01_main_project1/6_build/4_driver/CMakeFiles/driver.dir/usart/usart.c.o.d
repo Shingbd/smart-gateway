@@ -1,7 +1,7 @@
 4_driver/CMakeFiles/driver.dir/usart/usart.c.o: \
- /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/4_driver/usart/usart.c \
+ /data/Project/Home_gateway/02_software/01_main_project1/4_driver/usart/usart.c \
  /usr/aarch64-linux-gnu/include/stdc-predef.h \
- /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/4_driver/usart/usart.h \
+ /data/Project/Home_gateway/02_software/01_main_project1/4_driver/usart/usart.h \
  /usr/lib/gcc-cross/aarch64-linux-gnu/13/include/stdint.h \
  /usr/aarch64-linux-gnu/include/stdint.h \
  /usr/aarch64-linux-gnu/include/bits/libc-header-start.h \

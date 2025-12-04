@@ -53,10 +53,10 @@ RM = /opt/st/stm32cubeclt_1.20.0_2/CMake/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /cloudreve/data/Project/Home_gateway/02_software/01_main_project1
+CMAKE_SOURCE_DIR = /data/Project/Home_gateway/02_software/01_main_project1
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build
+CMAKE_BINARY_DIR = /data/Project/Home_gateway/02_software/01_main_project1/6_build
 
 # Include any dependencies generated for this target.
 include 4_driver/CMakeFiles/driver.dir/depend.make
@@ -70,18 +70,18 @@ include 4_driver/CMakeFiles/driver.dir/progress.make
 include 4_driver/CMakeFiles/driver.dir/flags.make
 
 4_driver/CMakeFiles/driver.dir/usart/usart.c.o: 4_driver/CMakeFiles/driver.dir/flags.make
-4_driver/CMakeFiles/driver.dir/usart/usart.c.o: /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/4_driver/usart/usart.c
+4_driver/CMakeFiles/driver.dir/usart/usart.c.o: /data/Project/Home_gateway/02_software/01_main_project1/4_driver/usart/usart.c
 4_driver/CMakeFiles/driver.dir/usart/usart.c.o: 4_driver/CMakeFiles/driver.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object 4_driver/CMakeFiles/driver.dir/usart/usart.c.o"
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/4_driver && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT 4_driver/CMakeFiles/driver.dir/usart/usart.c.o -MF CMakeFiles/driver.dir/usart/usart.c.o.d -o CMakeFiles/driver.dir/usart/usart.c.o -c /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/4_driver/usart/usart.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object 4_driver/CMakeFiles/driver.dir/usart/usart.c.o"
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build/4_driver && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT 4_driver/CMakeFiles/driver.dir/usart/usart.c.o -MF CMakeFiles/driver.dir/usart/usart.c.o.d -o CMakeFiles/driver.dir/usart/usart.c.o -c /data/Project/Home_gateway/02_software/01_main_project1/4_driver/usart/usart.c
 
 4_driver/CMakeFiles/driver.dir/usart/usart.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/driver.dir/usart/usart.c.i"
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/4_driver && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/4_driver/usart/usart.c > CMakeFiles/driver.dir/usart/usart.c.i
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build/4_driver && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /data/Project/Home_gateway/02_software/01_main_project1/4_driver/usart/usart.c > CMakeFiles/driver.dir/usart/usart.c.i
 
 4_driver/CMakeFiles/driver.dir/usart/usart.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/driver.dir/usart/usart.c.s"
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/4_driver && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/4_driver/usart/usart.c -o CMakeFiles/driver.dir/usart/usart.c.s
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build/4_driver && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /data/Project/Home_gateway/02_software/01_main_project1/4_driver/usart/usart.c -o CMakeFiles/driver.dir/usart/usart.c.s
 
 # Object files for target driver
 driver_OBJECTS = \
@@ -93,19 +93,19 @@ driver_EXTERNAL_OBJECTS =
 4_driver/libdriver.a: 4_driver/CMakeFiles/driver.dir/usart/usart.c.o
 4_driver/libdriver.a: 4_driver/CMakeFiles/driver.dir/build.make
 4_driver/libdriver.a: 4_driver/CMakeFiles/driver.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking C static library libdriver.a"
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/4_driver && $(CMAKE_COMMAND) -P CMakeFiles/driver.dir/cmake_clean_target.cmake
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/4_driver && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/driver.dir/link.txt --verbose=$(VERBOSE)
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking C static library libdriver.a"
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build/4_driver && $(CMAKE_COMMAND) -P CMakeFiles/driver.dir/cmake_clean_target.cmake
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build/4_driver && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/driver.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
 4_driver/CMakeFiles/driver.dir/build: 4_driver/libdriver.a
 .PHONY : 4_driver/CMakeFiles/driver.dir/build
 
 4_driver/CMakeFiles/driver.dir/clean:
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/4_driver && $(CMAKE_COMMAND) -P CMakeFiles/driver.dir/cmake_clean.cmake
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build/4_driver && $(CMAKE_COMMAND) -P CMakeFiles/driver.dir/cmake_clean.cmake
 .PHONY : 4_driver/CMakeFiles/driver.dir/clean
 
 4_driver/CMakeFiles/driver.dir/depend:
-	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /cloudreve/data/Project/Home_gateway/02_software/01_main_project1 /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/4_driver /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/4_driver /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/4_driver/CMakeFiles/driver.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /data/Project/Home_gateway/02_software/01_main_project1 /data/Project/Home_gateway/02_software/01_main_project1/4_driver /data/Project/Home_gateway/02_software/01_main_project1/6_build /data/Project/Home_gateway/02_software/01_main_project1/6_build/4_driver /data/Project/Home_gateway/02_software/01_main_project1/6_build/4_driver/CMakeFiles/driver.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : 4_driver/CMakeFiles/driver.dir/depend
 

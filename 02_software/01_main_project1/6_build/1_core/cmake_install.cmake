@@ -1,4 +1,4 @@
-# Install script for directory: /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/1_core
+# Install script for directory: /data/Project/Home_gateway/02_software/01_main_project1/1_core
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
