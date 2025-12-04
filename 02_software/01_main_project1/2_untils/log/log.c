@@ -146,22 +146,19 @@ static void rotate_log_file(log_context_t *ctx) {
 
 // 批量文件写入
 static void write_to_file(log_context_t *ctx, const log_entry_t *entry) {
-    static char write_buffer[8192]; // 写入缓冲区
-    static size_t buffer_pos = 0;
-
     if (!ctx || !ctx->platform) return;
 
     // 格式化日志条目
-    int len = format_for_file(write_buffer + buffer_pos,
-                              sizeof(write_buffer) - buffer_pos,
+    int len = format_for_file(ctx->file_write_buffer + ctx->file_buffer_pos,
+                              sizeof(ctx->file_write_buffer) - ctx->file_buffer_pos,
                               entry);
 
     if (len <= 0) return;
 
-    buffer_pos += len;
+    ctx->file_buffer_pos += len;
 
     // 检查是否需要刷新到文件
-    if (buffer_pos >= sizeof(write_buffer) * 0.8 ||
+    if (ctx->file_buffer_pos >= sizeof(ctx->file_write_buffer) * 0.8 ||
         entry->level >= LOG_LEVEL_ERROR) {
 
         ctx->platform->mutex.lock(&ctx->file_mutex);
@@ -172,13 +169,64 @@ static void write_to_file(log_context_t *ctx, const log_entry_t *entry) {
         }
 
         // 写入文件
-        ctx->platform->file.write(write_buffer, 1, buffer_pos, ctx->log_file);
+        ctx->platform->file.write(ctx->file_write_buffer, 1, ctx->file_buffer_pos, ctx->log_file);
         ctx->platform->file.flush(ctx->log_file);
 
         ctx->platform->mutex.unlock(&ctx->file_mutex);
 
-        buffer_pos = 0;
+        ctx->file_buffer_pos = 0;
         }
+}
+
+// 强制刷新文件缓冲区
+static void flush_file_buffer(log_context_t *ctx) {
+    if (!ctx || !ctx->platform || ctx->file_buffer_pos == 0) return;
+
+    ctx->platform->mutex.lock(&ctx->file_mutex);
+
+    // 检查文件大小
+    if ((size_t)ctx->platform->file.tell(ctx->log_file) > ctx->max_file_size) {
+        rotate_log_file(ctx);
+    }
+
+    // 写入剩余数据
+    ctx->platform->file.write(ctx->file_write_buffer, 1, ctx->file_buffer_pos, ctx->log_file);
+    ctx->platform->file.flush(ctx->log_file);
+
+    ctx->platform->mutex.unlock(&ctx->file_mutex);
+
+    ctx->file_buffer_pos = 0;
+}
+
+// 将缓冲区中剩余日志一次性写入文件
+void log_flush_buffer(void) {
+    if (!g_log_ctx || !g_log_ctx->platform || !g_log_ctx->buffer) return;
+
+    log_entry_t entry;
+    int processed = 0;
+    const int max_process = 1000; // 防止无限循环
+
+    // 处理环形缓冲区中剩余的所有日志
+    while (processed < max_process &&
+           ring_buffer_pop(g_log_ctx->buffer, &entry) == 0) {
+
+        // 输出到控制台
+        if (g_log_ctx->output_mask & LOG_OUTPUT_CONSOLE) {
+            write_to_console(&entry);
+        }
+
+        // 输出到文件
+        if (g_log_ctx->output_mask & LOG_OUTPUT_FILE && g_log_ctx->log_file) {
+            write_to_file(g_log_ctx, &entry);
+        }
+
+        processed++;
+    }
+
+    // 强制刷新文件缓冲区中剩余的数据
+    if (g_log_ctx->output_mask & LOG_OUTPUT_FILE && g_log_ctx->log_file) {
+        flush_file_buffer(g_log_ctx);
+    }
 }
 
 
@@ -211,6 +259,7 @@ int ring_buffer_push(ring_buffer_t *rb, const void *item) {
 }
 
 // 无锁读取（单消费者）
+
 int ring_buffer_pop(ring_buffer_t *rb, void *item) {
     if (!g_log_ctx || !g_log_ctx->platform || !rb || !item) return -1;
 
@@ -295,7 +344,7 @@ static void* log_writer_thread(void *arg) {
 
             if (ctx->output_mask & LOG_OUTPUT_FILE && ctx->log_file) {
                 write_to_file(ctx, &entry);
-                LOG_INFO("111111111111111");
+                // LOG_INFO("111111111111111");
             }
 
             // if (ctx->output_mask & LOG_OUTPUT_SYSLOG) {
@@ -303,8 +352,9 @@ static void* log_writer_thread(void *arg) {
             // }
 
             batch_count++;
-               }
+            }
     }
+    
 
     return NULL;
 }
@@ -313,7 +363,10 @@ static void* log_writer_thread(void *arg) {
 void log_system_cleanup(void) {
     if (!g_log_ctx || !g_log_ctx->platform) return;
 
-    // g_log_ctx->running = false;
+    g_log_ctx->running = false;
+
+    // 将缓冲区中剩余的日志一次性写入
+    log_flush_buffer();
 
     // 通知写入线程退出
     g_log_ctx->platform->semaphore.post(&g_log_ctx->write_sem);
@@ -352,6 +405,7 @@ int log_system_init(const log_config_t *config ,pthread_t log_tid) {
     g_log_ctx->output_mask = config->output_mask;
     g_log_ctx->max_file_size = config->max_file_size;
     g_log_ctx->max_backup_count = config->max_backup_count;
+    g_log_ctx->file_buffer_pos = 0;  // 初始化文件缓冲区位置
 
     g_log_ctx->writer_thread = log_tid;
 

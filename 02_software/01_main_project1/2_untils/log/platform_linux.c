@@ -12,6 +12,7 @@
 #include <unistd.h>
 #include <stdatomic.h>
 #include <semaphore.h>
+#include <sys/time.h>
 
 // 线程实现
 static int linux_thread_create(thread_handle_t *thread, thread_func_t func, void *arg) {
@@ -74,12 +75,12 @@ static int linux_sem_destroy(sem_handle_t sem) {
 
 // 时间实现
 static int linux_time_get(platform_time_t *time) {
-    struct timespec ts;
-    if (clock_gettime(CLOCK_MONOTONIC, &ts) != 0) {
+    struct timeval tv;
+    if (gettimeofday(&tv, NULL) != 0) {
         return -1;
     }
-    time->seconds = ts.tv_sec;
-    time->microseconds = ts.tv_nsec / 1000;
+    time->seconds = tv.tv_sec;
+    time->microseconds = tv.tv_usec;
     return 0;
 }
 

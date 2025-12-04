@@ -152,6 +152,10 @@ typedef struct {
     size_t max_file_size;     // 最大文件大小
     int max_backup_count;     // 最大备份数量
 
+    // 文件写入缓冲区
+    char file_write_buffer[2560]; // 文件写入缓冲区
+    size_t file_buffer_pos;       // 缓冲区当前位置
+
     // 网络输出
     char syslog_server[64];   // 远程日志服务器
     uint16_t syslog_port;      // 服务器端口
@@ -217,6 +221,7 @@ int log_register_platform(const platform_interface_t *platform);
 // 日志系统初始化和清理函数
 int log_system_init(const log_config_t *config ,pthread_t log_tid);
 void log_system_cleanup(void);
+void log_flush_buffer(void);
 
 // 日志格式化（高性能版本）
 static inline int format_log_entry(log_entry_t *entry, const char *fmt, va_list args) {
