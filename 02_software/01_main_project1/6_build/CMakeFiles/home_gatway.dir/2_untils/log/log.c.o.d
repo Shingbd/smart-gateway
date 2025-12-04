@@ -1,7 +1,7 @@
 CMakeFiles/home_gatway.dir/2_untils/log/log.c.o: \
- /mnt/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/log.c \
+ /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/log.c \
  /usr/aarch64-linux-gnu/include/stdc-predef.h \
- /mnt/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/log.h \
+ /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/log.h \
  /usr/lib/gcc-cross/aarch64-linux-gnu/13/include/stdbool.h \
  /usr/lib/gcc-cross/aarch64-linux-gnu/13/include/stddef.h \
  /usr/lib/gcc-cross/aarch64-linux-gnu/13/include/stdint.h \

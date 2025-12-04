@@ -53,10 +53,10 @@ RM = /opt/st/stm32cubeclt_1.20.0_2/CMake/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /mnt/data/Project/Home_gateway/02_software/01_main_project1
+CMAKE_SOURCE_DIR = /cloudreve/data/Project/Home_gateway/02_software/01_main_project1
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build
+CMAKE_BINARY_DIR = /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build
 
 # Include any dependencies generated for this target.
 include 3_protocol/CMakeFiles/protocol.dir/depend.make
@@ -70,32 +70,32 @@ include 3_protocol/CMakeFiles/protocol.dir/progress.make
 include 3_protocol/CMakeFiles/protocol.dir/flags.make
 
 3_protocol/CMakeFiles/protocol.dir/mqtt/mqtt_platform.c.o: 3_protocol/CMakeFiles/protocol.dir/flags.make
-3_protocol/CMakeFiles/protocol.dir/mqtt/mqtt_platform.c.o: /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform.c
+3_protocol/CMakeFiles/protocol.dir/mqtt/mqtt_platform.c.o: /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform.c
 3_protocol/CMakeFiles/protocol.dir/mqtt/mqtt_platform.c.o: 3_protocol/CMakeFiles/protocol.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object 3_protocol/CMakeFiles/protocol.dir/mqtt/mqtt_platform.c.o"
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/3_protocol && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT 3_protocol/CMakeFiles/protocol.dir/mqtt/mqtt_platform.c.o -MF CMakeFiles/protocol.dir/mqtt/mqtt_platform.c.o.d -o CMakeFiles/protocol.dir/mqtt/mqtt_platform.c.o -c /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object 3_protocol/CMakeFiles/protocol.dir/mqtt/mqtt_platform.c.o"
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/3_protocol && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT 3_protocol/CMakeFiles/protocol.dir/mqtt/mqtt_platform.c.o -MF CMakeFiles/protocol.dir/mqtt/mqtt_platform.c.o.d -o CMakeFiles/protocol.dir/mqtt/mqtt_platform.c.o -c /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform.c
 
 3_protocol/CMakeFiles/protocol.dir/mqtt/mqtt_platform.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/protocol.dir/mqtt/mqtt_platform.c.i"
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/3_protocol && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform.c > CMakeFiles/protocol.dir/mqtt/mqtt_platform.c.i
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/3_protocol && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform.c > CMakeFiles/protocol.dir/mqtt/mqtt_platform.c.i
 
 3_protocol/CMakeFiles/protocol.dir/mqtt/mqtt_platform.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/protocol.dir/mqtt/mqtt_platform.c.s"
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/3_protocol && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform.c -o CMakeFiles/protocol.dir/mqtt/mqtt_platform.c.s
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/3_protocol && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform.c -o CMakeFiles/protocol.dir/mqtt/mqtt_platform.c.s
 
 3_protocol/CMakeFiles/protocol.dir/zigbee/zigbee.c.o: 3_protocol/CMakeFiles/protocol.dir/flags.make
-3_protocol/CMakeFiles/protocol.dir/zigbee/zigbee.c.o: /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/zigbee/zigbee.c
+3_protocol/CMakeFiles/protocol.dir/zigbee/zigbee.c.o: /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/zigbee/zigbee.c
 3_protocol/CMakeFiles/protocol.dir/zigbee/zigbee.c.o: 3_protocol/CMakeFiles/protocol.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object 3_protocol/CMakeFiles/protocol.dir/zigbee/zigbee.c.o"
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/3_protocol && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT 3_protocol/CMakeFiles/protocol.dir/zigbee/zigbee.c.o -MF CMakeFiles/protocol.dir/zigbee/zigbee.c.o.d -o CMakeFiles/protocol.dir/zigbee/zigbee.c.o -c /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/zigbee/zigbee.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object 3_protocol/CMakeFiles/protocol.dir/zigbee/zigbee.c.o"
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/3_protocol && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT 3_protocol/CMakeFiles/protocol.dir/zigbee/zigbee.c.o -MF CMakeFiles/protocol.dir/zigbee/zigbee.c.o.d -o CMakeFiles/protocol.dir/zigbee/zigbee.c.o -c /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/zigbee/zigbee.c
 
 3_protocol/CMakeFiles/protocol.dir/zigbee/zigbee.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/protocol.dir/zigbee/zigbee.c.i"
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/3_protocol && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/zigbee/zigbee.c > CMakeFiles/protocol.dir/zigbee/zigbee.c.i
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/3_protocol && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/zigbee/zigbee.c > CMakeFiles/protocol.dir/zigbee/zigbee.c.i
 
 3_protocol/CMakeFiles/protocol.dir/zigbee/zigbee.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/protocol.dir/zigbee/zigbee.c.s"
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/3_protocol && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/zigbee/zigbee.c -o CMakeFiles/protocol.dir/zigbee/zigbee.c.s
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/3_protocol && aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/zigbee/zigbee.c -o CMakeFiles/protocol.dir/zigbee/zigbee.c.s
 
 # Object files for target protocol
 protocol_OBJECTS = \
@@ -109,19 +109,19 @@ protocol_EXTERNAL_OBJECTS =
 3_protocol/libprotocol.a: 3_protocol/CMakeFiles/protocol.dir/zigbee/zigbee.c.o
 3_protocol/libprotocol.a: 3_protocol/CMakeFiles/protocol.dir/build.make
 3_protocol/libprotocol.a: 3_protocol/CMakeFiles/protocol.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking C static library libprotocol.a"
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/3_protocol && $(CMAKE_COMMAND) -P CMakeFiles/protocol.dir/cmake_clean_target.cmake
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/3_protocol && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/protocol.dir/link.txt --verbose=$(VERBOSE)
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking C static library libprotocol.a"
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/3_protocol && $(CMAKE_COMMAND) -P CMakeFiles/protocol.dir/cmake_clean_target.cmake
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/3_protocol && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/protocol.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
 3_protocol/CMakeFiles/protocol.dir/build: 3_protocol/libprotocol.a
 .PHONY : 3_protocol/CMakeFiles/protocol.dir/build
 
 3_protocol/CMakeFiles/protocol.dir/clean:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/3_protocol && $(CMAKE_COMMAND) -P CMakeFiles/protocol.dir/cmake_clean.cmake
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/3_protocol && $(CMAKE_COMMAND) -P CMakeFiles/protocol.dir/cmake_clean.cmake
 .PHONY : 3_protocol/CMakeFiles/protocol.dir/clean
 
 3_protocol/CMakeFiles/protocol.dir/depend:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /mnt/data/Project/Home_gateway/02_software/01_main_project1 /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/3_protocol /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/3_protocol/CMakeFiles/protocol.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /cloudreve/data/Project/Home_gateway/02_software/01_main_project1 /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/3_protocol /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/3_protocol /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/3_protocol/CMakeFiles/protocol.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : 3_protocol/CMakeFiles/protocol.dir/depend
 

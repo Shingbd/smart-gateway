@@ -1,7 +1,7 @@
 CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o: \
- /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/zigbee/zigbee.c \
+ /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/zigbee/zigbee.c \
  /usr/aarch64-linux-gnu/include/stdc-predef.h \
- /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/zigbee/zigbee.h \
+ /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/zigbee/zigbee.h \
  /usr/aarch64-linux-gnu/include/stdio.h \
  /usr/aarch64-linux-gnu/include/bits/libc-header-start.h \
  /usr/aarch64-linux-gnu/include/features.h \

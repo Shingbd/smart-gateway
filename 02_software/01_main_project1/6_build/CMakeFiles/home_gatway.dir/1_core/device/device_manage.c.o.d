@@ -1,5 +1,5 @@
 CMakeFiles/home_gatway.dir/1_core/device/device_manage.c.o: \
- /mnt/data/Project/Home_gateway/02_software/01_main_project1/1_core/device/device_manage.c \
+ /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/1_core/device/device_manage.c \
  /usr/aarch64-linux-gnu/include/stdc-predef.h \
  /usr/aarch64-linux-gnu/include/stdlib.h \
  /usr/aarch64-linux-gnu/include/bits/libc-header-start.h \
@@ -44,16 +44,16 @@ CMakeFiles/home_gatway.dir/1_core/device/device_manage.c.o: \
  /usr/aarch64-linux-gnu/include/bits/struct_rwlock.h \
  /usr/aarch64-linux-gnu/include/alloca.h \
  /usr/aarch64-linux-gnu/include/bits/stdlib-float.h \
- /mnt/data/Project/Home_gateway/02_software/01_main_project1/1_core/device/device_manage.h \
+ /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/1_core/device/device_manage.h \
  /usr/lib/gcc-cross/aarch64-linux-gnu/13/include/stdint.h \
  /usr/aarch64-linux-gnu/include/stdint.h \
  /usr/aarch64-linux-gnu/include/bits/wchar.h \
  /usr/aarch64-linux-gnu/include/bits/stdint-uintn.h \
  /usr/aarch64-linux-gnu/include/bits/stdint-least.h \
  /usr/lib/gcc-cross/aarch64-linux-gnu/13/include/stdbool.h \
- /mnt/data/Project/Home_gateway/02_software/01_main_project1/2_untils/list/list.h \
+ /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/2_untils/list/list.h \
  /usr/aarch64-linux-gnu/include/string.h \
  /usr/aarch64-linux-gnu/include/bits/types/locale_t.h \
  /usr/aarch64-linux-gnu/include/bits/types/__locale_t.h \
  /usr/aarch64-linux-gnu/include/strings.h \
- /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform.h
+ /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform.h

@@ -295,6 +295,7 @@ static void* log_writer_thread(void *arg) {
 
             if (ctx->output_mask & LOG_OUTPUT_FILE && ctx->log_file) {
                 write_to_file(ctx, &entry);
+                LOG_INFO("111111111111111");
             }
 
             // if (ctx->output_mask & LOG_OUTPUT_SYSLOG) {

@@ -3,6 +3,7 @@
 #include <string.h>
 #include "mqtt_platform.h"
 #include "MQTTAsync.h"
+#include "../../2_untils/log/log.h"
 
 // 平台相关头文件
 #if !defined(_WIN32)
@@ -36,7 +37,7 @@ static void update_state(mqtt_async_impl_t* impl, mqtt_state_t new_state) {
 // 连接回调函数
 static void on_connect_success(void* context, MQTTAsync_successData* response) {
     mqtt_async_impl_t* impl = (mqtt_async_impl_t*)context;
-    printf("MQTT连接成功\n");
+    LOG_INFO("MQTT连接成功");
     update_state(impl, MQTT_STATE_CONNECTED);
 }
 

@@ -4,6 +4,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include "../log/log.h"
 
 /**
  * 创建一个新的链表
@@ -31,17 +32,17 @@ void list_print(list_t *list){
     list_node_t *curnode = list->head;
     uint8_t count = 0;
     while(curnode != NULL){
-        printf("node:%d, value: ", count);
+        LOG_DEBUG("node:%d, value:", count);
         // 根据元素大小打印数据
         if(list->size > 0){
             printf("[");
             for(uint8_t i = 0; i < list->size; i++){
-                printf("%u", curnode->data[i]);
-                if(i < list->size - 1) printf(", ");
+                LOG_DEBUG("%u", curnode->data[i]);
+                if(i < list->size - 1) LOG_DEBUG(", ");
             }
-            printf("]\n");
+            LOG_DEBUG("]");
         }else{
-            printf("[empty]\n");
+            LOG_DEBUG("[empty]");
         }
         curnode = curnode->next;
         count++;

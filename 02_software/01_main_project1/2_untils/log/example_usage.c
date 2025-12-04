@@ -14,7 +14,7 @@ static volatile bool g_running = true;
 
 // 信号处理函数
 void signal_handler(int sig) {
-    printf("\nReceived signal %d, shutting down...\n", sig);
+    LOG_INFO("收到信号 %d，程序正在关闭...", sig);
     g_running = false;
 }
 
@@ -168,7 +168,7 @@ void log_memory_monitor(void) {
 
 // 网关系统主函数示例
 int main() {
-    printf("=== 高性能日志组件演示程序 ===\n");
+    LOG_INFO("=== 高性能日志组件演示程序 ===");
 
     // 设置信号处理
     signal(SIGINT, signal_handler);

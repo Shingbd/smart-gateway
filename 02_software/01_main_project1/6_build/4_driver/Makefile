@@ -57,10 +57,10 @@ RM = /opt/st/stm32cubeclt_1.20.0_2/CMake/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /mnt/data/Project/Home_gateway/02_software/01_main_project1
+CMAKE_SOURCE_DIR = /cloudreve/data/Project/Home_gateway/02_software/01_main_project1
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build
+CMAKE_BINARY_DIR = /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -132,14 +132,14 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -E cmake_progress_start /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/4_driver//CMakeFiles/progress.marks
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 4_driver/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles 0
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -E cmake_progress_start /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/4_driver//CMakeFiles/progress.marks
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 4_driver/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 4_driver/clean
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 4_driver/clean
 .PHONY : clean
 
 # The main clean target
@@ -148,22 +148,22 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 4_driver/preinstall
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 4_driver/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 4_driver/preinstall
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 4_driver/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Convenience name for target.
 4_driver/CMakeFiles/driver.dir/rule:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 4_driver/CMakeFiles/driver.dir/rule
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 4_driver/CMakeFiles/driver.dir/rule
 .PHONY : 4_driver/CMakeFiles/driver.dir/rule
 
 # Convenience name for target.
@@ -172,7 +172,7 @@ driver: 4_driver/CMakeFiles/driver.dir/rule
 
 # fast build rule for target.
 driver/fast:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 4_driver/CMakeFiles/driver.dir/build.make 4_driver/CMakeFiles/driver.dir/build
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 4_driver/CMakeFiles/driver.dir/build.make 4_driver/CMakeFiles/driver.dir/build
 .PHONY : driver/fast
 
 usart/usart.o: usart/usart.c.o
@@ -180,7 +180,7 @@ usart/usart.o: usart/usart.c.o
 
 # target to build an object file
 usart/usart.c.o:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 4_driver/CMakeFiles/driver.dir/build.make 4_driver/CMakeFiles/driver.dir/usart/usart.c.o
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 4_driver/CMakeFiles/driver.dir/build.make 4_driver/CMakeFiles/driver.dir/usart/usart.c.o
 .PHONY : usart/usart.c.o
 
 usart/usart.i: usart/usart.c.i
@@ -188,7 +188,7 @@ usart/usart.i: usart/usart.c.i
 
 # target to preprocess a source file
 usart/usart.c.i:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 4_driver/CMakeFiles/driver.dir/build.make 4_driver/CMakeFiles/driver.dir/usart/usart.c.i
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 4_driver/CMakeFiles/driver.dir/build.make 4_driver/CMakeFiles/driver.dir/usart/usart.c.i
 .PHONY : usart/usart.c.i
 
 usart/usart.s: usart/usart.c.s
@@ -196,7 +196,7 @@ usart/usart.s: usart/usart.c.s
 
 # target to generate assembly for a file
 usart/usart.c.s:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 4_driver/CMakeFiles/driver.dir/build.make 4_driver/CMakeFiles/driver.dir/usart/usart.c.s
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 4_driver/CMakeFiles/driver.dir/build.make 4_driver/CMakeFiles/driver.dir/usart/usart.c.s
 .PHONY : usart/usart.c.s
 
 # Help Target
@@ -226,6 +226,6 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

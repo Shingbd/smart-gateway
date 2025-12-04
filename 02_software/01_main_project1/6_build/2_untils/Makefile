@@ -57,10 +57,10 @@ RM = /opt/st/stm32cubeclt_1.20.0_2/CMake/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /mnt/data/Project/Home_gateway/02_software/01_main_project1
+CMAKE_SOURCE_DIR = /cloudreve/data/Project/Home_gateway/02_software/01_main_project1
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build
+CMAKE_BINARY_DIR = /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -132,14 +132,14 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -E cmake_progress_start /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/2_untils//CMakeFiles/progress.marks
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 2_untils/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles 0
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -E cmake_progress_start /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/2_untils//CMakeFiles/progress.marks
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 2_untils/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 2_untils/clean
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 2_untils/clean
 .PHONY : clean
 
 # The main clean target
@@ -148,22 +148,22 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 2_untils/preinstall
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 2_untils/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 2_untils/preinstall
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 2_untils/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Convenience name for target.
 2_untils/CMakeFiles/utils.dir/rule:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 2_untils/CMakeFiles/utils.dir/rule
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 2_untils/CMakeFiles/utils.dir/rule
 .PHONY : 2_untils/CMakeFiles/utils.dir/rule
 
 # Convenience name for target.
@@ -172,7 +172,7 @@ utils: 2_untils/CMakeFiles/utils.dir/rule
 
 # fast build rule for target.
 utils/fast:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 2_untils/CMakeFiles/utils.dir/build.make 2_untils/CMakeFiles/utils.dir/build
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 2_untils/CMakeFiles/utils.dir/build.make 2_untils/CMakeFiles/utils.dir/build
 .PHONY : utils/fast
 
 list/list.o: list/list.c.o
@@ -180,7 +180,7 @@ list/list.o: list/list.c.o
 
 # target to build an object file
 list/list.c.o:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 2_untils/CMakeFiles/utils.dir/build.make 2_untils/CMakeFiles/utils.dir/list/list.c.o
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 2_untils/CMakeFiles/utils.dir/build.make 2_untils/CMakeFiles/utils.dir/list/list.c.o
 .PHONY : list/list.c.o
 
 list/list.i: list/list.c.i
@@ -188,7 +188,7 @@ list/list.i: list/list.c.i
 
 # target to preprocess a source file
 list/list.c.i:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 2_untils/CMakeFiles/utils.dir/build.make 2_untils/CMakeFiles/utils.dir/list/list.c.i
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 2_untils/CMakeFiles/utils.dir/build.make 2_untils/CMakeFiles/utils.dir/list/list.c.i
 .PHONY : list/list.c.i
 
 list/list.s: list/list.c.s
@@ -196,7 +196,7 @@ list/list.s: list/list.c.s
 
 # target to generate assembly for a file
 list/list.c.s:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 2_untils/CMakeFiles/utils.dir/build.make 2_untils/CMakeFiles/utils.dir/list/list.c.s
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 2_untils/CMakeFiles/utils.dir/build.make 2_untils/CMakeFiles/utils.dir/list/list.c.s
 .PHONY : list/list.c.s
 
 log/log.o: log/log.c.o
@@ -204,7 +204,7 @@ log/log.o: log/log.c.o
 
 # target to build an object file
 log/log.c.o:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 2_untils/CMakeFiles/utils.dir/build.make 2_untils/CMakeFiles/utils.dir/log/log.c.o
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 2_untils/CMakeFiles/utils.dir/build.make 2_untils/CMakeFiles/utils.dir/log/log.c.o
 .PHONY : log/log.c.o
 
 log/log.i: log/log.c.i
@@ -212,7 +212,7 @@ log/log.i: log/log.c.i
 
 # target to preprocess a source file
 log/log.c.i:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 2_untils/CMakeFiles/utils.dir/build.make 2_untils/CMakeFiles/utils.dir/log/log.c.i
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 2_untils/CMakeFiles/utils.dir/build.make 2_untils/CMakeFiles/utils.dir/log/log.c.i
 .PHONY : log/log.c.i
 
 log/log.s: log/log.c.s
@@ -220,7 +220,7 @@ log/log.s: log/log.c.s
 
 # target to generate assembly for a file
 log/log.c.s:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 2_untils/CMakeFiles/utils.dir/build.make 2_untils/CMakeFiles/utils.dir/log/log.c.s
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 2_untils/CMakeFiles/utils.dir/build.make 2_untils/CMakeFiles/utils.dir/log/log.c.s
 .PHONY : log/log.c.s
 
 log/platform_linux.o: log/platform_linux.c.o
@@ -228,7 +228,7 @@ log/platform_linux.o: log/platform_linux.c.o
 
 # target to build an object file
 log/platform_linux.c.o:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 2_untils/CMakeFiles/utils.dir/build.make 2_untils/CMakeFiles/utils.dir/log/platform_linux.c.o
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 2_untils/CMakeFiles/utils.dir/build.make 2_untils/CMakeFiles/utils.dir/log/platform_linux.c.o
 .PHONY : log/platform_linux.c.o
 
 log/platform_linux.i: log/platform_linux.c.i
@@ -236,7 +236,7 @@ log/platform_linux.i: log/platform_linux.c.i
 
 # target to preprocess a source file
 log/platform_linux.c.i:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 2_untils/CMakeFiles/utils.dir/build.make 2_untils/CMakeFiles/utils.dir/log/platform_linux.c.i
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 2_untils/CMakeFiles/utils.dir/build.make 2_untils/CMakeFiles/utils.dir/log/platform_linux.c.i
 .PHONY : log/platform_linux.c.i
 
 log/platform_linux.s: log/platform_linux.c.s
@@ -244,7 +244,7 @@ log/platform_linux.s: log/platform_linux.c.s
 
 # target to generate assembly for a file
 log/platform_linux.c.s:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 2_untils/CMakeFiles/utils.dir/build.make 2_untils/CMakeFiles/utils.dir/log/platform_linux.c.s
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 2_untils/CMakeFiles/utils.dir/build.make 2_untils/CMakeFiles/utils.dir/log/platform_linux.c.s
 .PHONY : log/platform_linux.c.s
 
 # Help Target
@@ -280,6 +280,6 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

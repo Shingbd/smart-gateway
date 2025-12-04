@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/mnt/data/Project/Home_gateway/02_software/01_main_project1/1_core/device/device_manage.c" "1_core/CMakeFiles/core.dir/device/device_manage.c.o" "gcc" "1_core/CMakeFiles/core.dir/device/device_manage.c.o.d"
+  "/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/1_core/device/device_manage.c" "1_core/CMakeFiles/core.dir/device/device_manage.c.o" "gcc" "1_core/CMakeFiles/core.dir/device/device_manage.c.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

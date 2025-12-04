@@ -53,10 +53,10 @@ RM = /opt/st/stm32cubeclt_1.20.0_2/CMake/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /mnt/data/Project/Home_gateway/02_software/01_main_project1
+CMAKE_SOURCE_DIR = /cloudreve/data/Project/Home_gateway/02_software/01_main_project1
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build
+CMAKE_BINARY_DIR = /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/home_gatway.dir/depend.make
@@ -70,116 +70,116 @@ include CMakeFiles/home_gatway.dir/progress.make
 include CMakeFiles/home_gatway.dir/flags.make
 
 CMakeFiles/home_gatway.dir/1_core/device/device_manage.c.o: CMakeFiles/home_gatway.dir/flags.make
-CMakeFiles/home_gatway.dir/1_core/device/device_manage.c.o: /mnt/data/Project/Home_gateway/02_software/01_main_project1/1_core/device/device_manage.c
+CMakeFiles/home_gatway.dir/1_core/device/device_manage.c.o: /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/1_core/device/device_manage.c
 CMakeFiles/home_gatway.dir/1_core/device/device_manage.c.o: CMakeFiles/home_gatway.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/home_gatway.dir/1_core/device/device_manage.c.o"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/home_gatway.dir/1_core/device/device_manage.c.o -MF CMakeFiles/home_gatway.dir/1_core/device/device_manage.c.o.d -o CMakeFiles/home_gatway.dir/1_core/device/device_manage.c.o -c /mnt/data/Project/Home_gateway/02_software/01_main_project1/1_core/device/device_manage.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/home_gatway.dir/1_core/device/device_manage.c.o"
+	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/home_gatway.dir/1_core/device/device_manage.c.o -MF CMakeFiles/home_gatway.dir/1_core/device/device_manage.c.o.d -o CMakeFiles/home_gatway.dir/1_core/device/device_manage.c.o -c /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/1_core/device/device_manage.c
 
 CMakeFiles/home_gatway.dir/1_core/device/device_manage.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/home_gatway.dir/1_core/device/device_manage.c.i"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /mnt/data/Project/Home_gateway/02_software/01_main_project1/1_core/device/device_manage.c > CMakeFiles/home_gatway.dir/1_core/device/device_manage.c.i
+	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/1_core/device/device_manage.c > CMakeFiles/home_gatway.dir/1_core/device/device_manage.c.i
 
 CMakeFiles/home_gatway.dir/1_core/device/device_manage.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/home_gatway.dir/1_core/device/device_manage.c.s"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /mnt/data/Project/Home_gateway/02_software/01_main_project1/1_core/device/device_manage.c -o CMakeFiles/home_gatway.dir/1_core/device/device_manage.c.s
+	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/1_core/device/device_manage.c -o CMakeFiles/home_gatway.dir/1_core/device/device_manage.c.s
 
 CMakeFiles/home_gatway.dir/1_core/main.c.o: CMakeFiles/home_gatway.dir/flags.make
-CMakeFiles/home_gatway.dir/1_core/main.c.o: /mnt/data/Project/Home_gateway/02_software/01_main_project1/1_core/main.c
+CMakeFiles/home_gatway.dir/1_core/main.c.o: /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/1_core/main.c
 CMakeFiles/home_gatway.dir/1_core/main.c.o: CMakeFiles/home_gatway.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object CMakeFiles/home_gatway.dir/1_core/main.c.o"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/home_gatway.dir/1_core/main.c.o -MF CMakeFiles/home_gatway.dir/1_core/main.c.o.d -o CMakeFiles/home_gatway.dir/1_core/main.c.o -c /mnt/data/Project/Home_gateway/02_software/01_main_project1/1_core/main.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object CMakeFiles/home_gatway.dir/1_core/main.c.o"
+	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/home_gatway.dir/1_core/main.c.o -MF CMakeFiles/home_gatway.dir/1_core/main.c.o.d -o CMakeFiles/home_gatway.dir/1_core/main.c.o -c /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/1_core/main.c
 
 CMakeFiles/home_gatway.dir/1_core/main.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/home_gatway.dir/1_core/main.c.i"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /mnt/data/Project/Home_gateway/02_software/01_main_project1/1_core/main.c > CMakeFiles/home_gatway.dir/1_core/main.c.i
+	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/1_core/main.c > CMakeFiles/home_gatway.dir/1_core/main.c.i
 
 CMakeFiles/home_gatway.dir/1_core/main.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/home_gatway.dir/1_core/main.c.s"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /mnt/data/Project/Home_gateway/02_software/01_main_project1/1_core/main.c -o CMakeFiles/home_gatway.dir/1_core/main.c.s
+	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/1_core/main.c -o CMakeFiles/home_gatway.dir/1_core/main.c.s
 
 CMakeFiles/home_gatway.dir/2_untils/list/list.c.o: CMakeFiles/home_gatway.dir/flags.make
-CMakeFiles/home_gatway.dir/2_untils/list/list.c.o: /mnt/data/Project/Home_gateway/02_software/01_main_project1/2_untils/list/list.c
+CMakeFiles/home_gatway.dir/2_untils/list/list.c.o: /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/2_untils/list/list.c
 CMakeFiles/home_gatway.dir/2_untils/list/list.c.o: CMakeFiles/home_gatway.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building C object CMakeFiles/home_gatway.dir/2_untils/list/list.c.o"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/home_gatway.dir/2_untils/list/list.c.o -MF CMakeFiles/home_gatway.dir/2_untils/list/list.c.o.d -o CMakeFiles/home_gatway.dir/2_untils/list/list.c.o -c /mnt/data/Project/Home_gateway/02_software/01_main_project1/2_untils/list/list.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building C object CMakeFiles/home_gatway.dir/2_untils/list/list.c.o"
+	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/home_gatway.dir/2_untils/list/list.c.o -MF CMakeFiles/home_gatway.dir/2_untils/list/list.c.o.d -o CMakeFiles/home_gatway.dir/2_untils/list/list.c.o -c /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/2_untils/list/list.c
 
 CMakeFiles/home_gatway.dir/2_untils/list/list.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/home_gatway.dir/2_untils/list/list.c.i"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /mnt/data/Project/Home_gateway/02_software/01_main_project1/2_untils/list/list.c > CMakeFiles/home_gatway.dir/2_untils/list/list.c.i
+	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/2_untils/list/list.c > CMakeFiles/home_gatway.dir/2_untils/list/list.c.i
 
 CMakeFiles/home_gatway.dir/2_untils/list/list.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/home_gatway.dir/2_untils/list/list.c.s"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /mnt/data/Project/Home_gateway/02_software/01_main_project1/2_untils/list/list.c -o CMakeFiles/home_gatway.dir/2_untils/list/list.c.s
+	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/2_untils/list/list.c -o CMakeFiles/home_gatway.dir/2_untils/list/list.c.s
 
 CMakeFiles/home_gatway.dir/2_untils/log/log.c.o: CMakeFiles/home_gatway.dir/flags.make
-CMakeFiles/home_gatway.dir/2_untils/log/log.c.o: /mnt/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/log.c
+CMakeFiles/home_gatway.dir/2_untils/log/log.c.o: /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/log.c
 CMakeFiles/home_gatway.dir/2_untils/log/log.c.o: CMakeFiles/home_gatway.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/home_gatway.dir/2_untils/log/log.c.o"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/home_gatway.dir/2_untils/log/log.c.o -MF CMakeFiles/home_gatway.dir/2_untils/log/log.c.o.d -o CMakeFiles/home_gatway.dir/2_untils/log/log.c.o -c /mnt/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/log.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/home_gatway.dir/2_untils/log/log.c.o"
+	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/home_gatway.dir/2_untils/log/log.c.o -MF CMakeFiles/home_gatway.dir/2_untils/log/log.c.o.d -o CMakeFiles/home_gatway.dir/2_untils/log/log.c.o -c /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/log.c
 
 CMakeFiles/home_gatway.dir/2_untils/log/log.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/home_gatway.dir/2_untils/log/log.c.i"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /mnt/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/log.c > CMakeFiles/home_gatway.dir/2_untils/log/log.c.i
+	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/log.c > CMakeFiles/home_gatway.dir/2_untils/log/log.c.i
 
 CMakeFiles/home_gatway.dir/2_untils/log/log.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/home_gatway.dir/2_untils/log/log.c.s"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /mnt/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/log.c -o CMakeFiles/home_gatway.dir/2_untils/log/log.c.s
+	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/log.c -o CMakeFiles/home_gatway.dir/2_untils/log/log.c.s
 
 CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.o: CMakeFiles/home_gatway.dir/flags.make
-CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.o: /mnt/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/platform_linux.c
+CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.o: /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/platform_linux.c
 CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.o: CMakeFiles/home_gatway.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.o"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.o -MF CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.o.d -o CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.o -c /mnt/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/platform_linux.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.o"
+	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.o -MF CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.o.d -o CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.o -c /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/platform_linux.c
 
 CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.i"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /mnt/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/platform_linux.c > CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.i
+	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/platform_linux.c > CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.i
 
 CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.s"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /mnt/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/platform_linux.c -o CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.s
+	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/2_untils/log/platform_linux.c -o CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.s
 
 CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.o: CMakeFiles/home_gatway.dir/flags.make
-CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.o: /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform.c
+CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.o: /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform.c
 CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.o: CMakeFiles/home_gatway.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building C object CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.o"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.o -MF CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.o.d -o CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.o -c /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building C object CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.o"
+	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.o -MF CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.o.d -o CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.o -c /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform.c
 
 CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.i"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform.c > CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.i
+	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform.c > CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.i
 
 CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.s"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform.c -o CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.s
+	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform.c -o CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.s
 
 CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o: CMakeFiles/home_gatway.dir/flags.make
-CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o: /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/zigbee/zigbee.c
+CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o: /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/zigbee/zigbee.c
 CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o: CMakeFiles/home_gatway.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building C object CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o -MF CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o.d -o CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o -c /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/zigbee/zigbee.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building C object CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o"
+	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o -MF CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o.d -o CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o -c /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/zigbee/zigbee.c
 
 CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.i"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/zigbee/zigbee.c > CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.i
+	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/zigbee/zigbee.c > CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.i
 
 CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.s"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/zigbee/zigbee.c -o CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.s
+	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/zigbee/zigbee.c -o CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.s
 
 CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o: CMakeFiles/home_gatway.dir/flags.make
-CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o: /mnt/data/Project/Home_gateway/02_software/01_main_project1/4_driver/usart/usart.c
+CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o: /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/4_driver/usart/usart.c
 CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o: CMakeFiles/home_gatway.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building C object CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o -MF CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o.d -o CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o -c /mnt/data/Project/Home_gateway/02_software/01_main_project1/4_driver/usart/usart.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building C object CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o"
+	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o -MF CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o.d -o CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o -c /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/4_driver/usart/usart.c
 
 CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.i"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /mnt/data/Project/Home_gateway/02_software/01_main_project1/4_driver/usart/usart.c > CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.i
+	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/4_driver/usart/usart.c > CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.i
 
 CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.s"
-	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /mnt/data/Project/Home_gateway/02_software/01_main_project1/4_driver/usart/usart.c -o CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.s
+	aarch64-linux-gnu-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/4_driver/usart/usart.c -o CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.s
 
 # Object files for target home_gatway
 home_gatway_OBJECTS = \
@@ -204,10 +204,10 @@ bin/home_gatway: CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.o
 bin/home_gatway: CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o
 bin/home_gatway: CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o
 bin/home_gatway: CMakeFiles/home_gatway.dir/build.make
-bin/home_gatway: /mnt/data/Project/Home_gateway/02_software/01_main_project1/5_lib/paho.mqtt.c_result/lib/libpaho-mqtt3c.so.1.3
-bin/home_gatway: /mnt/data/Project/Home_gateway/02_software/01_main_project1/5_lib/paho.mqtt.c_result/lib/libpaho-mqtt3a.so.1.3
+bin/home_gatway: /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/5_lib/paho.mqtt.c_result/lib/libpaho-mqtt3c.so.1.3
+bin/home_gatway: /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/5_lib/paho.mqtt.c_result/lib/libpaho-mqtt3a.so.1.3
 bin/home_gatway: CMakeFiles/home_gatway.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Linking C executable bin/home_gatway"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Linking C executable bin/home_gatway"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/home_gatway.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -219,6 +219,6 @@ CMakeFiles/home_gatway.dir/clean:
 .PHONY : CMakeFiles/home_gatway.dir/clean
 
 CMakeFiles/home_gatway.dir/depend:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /mnt/data/Project/Home_gateway/02_software/01_main_project1 /mnt/data/Project/Home_gateway/02_software/01_main_project1 /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles/home_gatway.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /cloudreve/data/Project/Home_gateway/02_software/01_main_project1 /cloudreve/data/Project/Home_gateway/02_software/01_main_project1 /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles/home_gatway.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/home_gatway.dir/depend
 

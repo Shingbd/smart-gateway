@@ -1,5 +1,5 @@
 3_protocol/CMakeFiles/protocol.dir/mqtt/mqtt_platform.c.o: \
- /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform.c \
+ /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform.c \
  /usr/aarch64-linux-gnu/include/stdc-predef.h \
  /usr/aarch64-linux-gnu/include/stdio.h \
  /usr/aarch64-linux-gnu/include/bits/libc-header-start.h \
@@ -58,19 +58,35 @@
  /usr/aarch64-linux-gnu/include/bits/types/locale_t.h \
  /usr/aarch64-linux-gnu/include/bits/types/__locale_t.h \
  /usr/aarch64-linux-gnu/include/strings.h \
- /mnt/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform.h \
+ /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/mqtt_platform.h \
  /usr/lib/gcc-cross/aarch64-linux-gnu/13/include/stdint.h \
  /usr/aarch64-linux-gnu/include/stdint.h \
  /usr/aarch64-linux-gnu/include/bits/wchar.h \
  /usr/aarch64-linux-gnu/include/bits/stdint-uintn.h \
  /usr/aarch64-linux-gnu/include/bits/stdint-least.h \
  /usr/lib/gcc-cross/aarch64-linux-gnu/13/include/stdbool.h \
- /mnt/data/Project/Home_gateway/02_software/01_main_project1/5_lib/paho.mqtt.c_result/include/MQTTAsync.h \
- /mnt/data/Project/Home_gateway/02_software/01_main_project1/5_lib/paho.mqtt.c_result/include/MQTTExportDeclarations.h \
- /mnt/data/Project/Home_gateway/02_software/01_main_project1/5_lib/paho.mqtt.c_result/include/MQTTProperties.h \
- /mnt/data/Project/Home_gateway/02_software/01_main_project1/5_lib/paho.mqtt.c_result/include/MQTTReasonCodes.h \
- /mnt/data/Project/Home_gateway/02_software/01_main_project1/5_lib/paho.mqtt.c_result/include/MQTTSubscribeOpts.h \
- /mnt/data/Project/Home_gateway/02_software/01_main_project1/5_lib/paho.mqtt.c_result/include/MQTTClientPersistence.h \
+ /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/5_lib/paho.mqtt.c_result/include/MQTTAsync.h \
+ /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/5_lib/paho.mqtt.c_result/include/MQTTExportDeclarations.h \
+ /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/5_lib/paho.mqtt.c_result/include/MQTTProperties.h \
+ /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/5_lib/paho.mqtt.c_result/include/MQTTReasonCodes.h \
+ /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/5_lib/paho.mqtt.c_result/include/MQTTSubscribeOpts.h \
+ /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/5_lib/paho.mqtt.c_result/include/MQTTClientPersistence.h \
+ /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/3_protocol/mqtt/../../2_untils/log/log.h \
+ /usr/aarch64-linux-gnu/include/time.h \
+ /usr/aarch64-linux-gnu/include/bits/time.h \
+ /usr/aarch64-linux-gnu/include/bits/types/struct_tm.h \
+ /usr/aarch64-linux-gnu/include/bits/types/struct_itimerspec.h \
+ /usr/aarch64-linux-gnu/include/pthread.h \
+ /usr/aarch64-linux-gnu/include/sched.h \
+ /usr/aarch64-linux-gnu/include/bits/sched.h \
+ /usr/aarch64-linux-gnu/include/bits/types/struct_sched_param.h \
+ /usr/aarch64-linux-gnu/include/bits/cpu-set.h \
+ /usr/aarch64-linux-gnu/include/bits/setjmp.h \
+ /usr/aarch64-linux-gnu/include/bits/types/struct___jmp_buf_tag.h \
+ /usr/aarch64-linux-gnu/include/bits/pthread_stack_min-dynamic.h \
+ /usr/aarch64-linux-gnu/include/bits/pthread_stack_min.h \
+ /usr/aarch64-linux-gnu/include/semaphore.h \
+ /usr/aarch64-linux-gnu/include/bits/semaphore.h \
  /usr/aarch64-linux-gnu/include/unistd.h \
  /usr/aarch64-linux-gnu/include/bits/posix_opt.h \
  /usr/aarch64-linux-gnu/include/bits/environments.h \

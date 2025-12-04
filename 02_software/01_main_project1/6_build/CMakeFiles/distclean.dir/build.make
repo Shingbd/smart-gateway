@@ -53,10 +53,10 @@ RM = /opt/st/stm32cubeclt_1.20.0_2/CMake/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /mnt/data/Project/Home_gateway/02_software/01_main_project1
+CMAKE_SOURCE_DIR = /cloudreve/data/Project/Home_gateway/02_software/01_main_project1
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build
+CMAKE_BINARY_DIR = /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build
 
 # Utility rule file for distclean.
 
@@ -67,11 +67,11 @@ include CMakeFiles/distclean.dir/compiler_depend.make
 include CMakeFiles/distclean.dir/progress.make
 
 CMakeFiles/distclean:
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Cleaning build directory"
-	/opt/st/stm32cubeclt_1.20.0_2/CMake/bin/cmake -E remove_directory /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles
-	/opt/st/stm32cubeclt_1.20.0_2/CMake/bin/cmake -E remove /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeCache.txt
-	/opt/st/stm32cubeclt_1.20.0_2/CMake/bin/cmake -E remove /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/cmake_install.cmake
-	/opt/st/stm32cubeclt_1.20.0_2/CMake/bin/cmake -E remove /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/Makefile
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Cleaning build directory"
+	/opt/st/stm32cubeclt_1.20.0_2/CMake/bin/cmake -E remove_directory /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles
+	/opt/st/stm32cubeclt_1.20.0_2/CMake/bin/cmake -E remove /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeCache.txt
+	/opt/st/stm32cubeclt_1.20.0_2/CMake/bin/cmake -E remove /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/cmake_install.cmake
+	/opt/st/stm32cubeclt_1.20.0_2/CMake/bin/cmake -E remove /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/Makefile
 
 distclean: CMakeFiles/distclean
 distclean: CMakeFiles/distclean.dir/build.make
@@ -86,6 +86,6 @@ CMakeFiles/distclean.dir/clean:
 .PHONY : CMakeFiles/distclean.dir/clean
 
 CMakeFiles/distclean.dir/depend:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /mnt/data/Project/Home_gateway/02_software/01_main_project1 /mnt/data/Project/Home_gateway/02_software/01_main_project1 /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles/distclean.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /cloudreve/data/Project/Home_gateway/02_software/01_main_project1 /cloudreve/data/Project/Home_gateway/02_software/01_main_project1 /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles/distclean.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/distclean.dir/depend
 

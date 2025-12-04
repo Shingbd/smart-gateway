@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/mnt/data/Project/Home_gateway/02_software/01_main_project1/4_driver/usart/usart.c" "4_driver/CMakeFiles/driver.dir/usart/usart.c.o" "gcc" "4_driver/CMakeFiles/driver.dir/usart/usart.c.o.d"
+  "/cloudreve/data/Project/Home_gateway/02_software/01_main_project1/4_driver/usart/usart.c" "4_driver/CMakeFiles/driver.dir/usart/usart.c.o" "gcc" "4_driver/CMakeFiles/driver.dir/usart/usart.c.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

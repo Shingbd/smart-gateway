@@ -57,10 +57,10 @@ RM = /opt/st/stm32cubeclt_1.20.0_2/CMake/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /mnt/data/Project/Home_gateway/02_software/01_main_project1
+CMAKE_SOURCE_DIR = /cloudreve/data/Project/Home_gateway/02_software/01_main_project1
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build
+CMAKE_BINARY_DIR = /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -132,14 +132,14 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -E cmake_progress_start /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/1_core//CMakeFiles/progress.marks
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 1_core/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles 0
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -E cmake_progress_start /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/1_core//CMakeFiles/progress.marks
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 1_core/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 1_core/clean
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 1_core/clean
 .PHONY : clean
 
 # The main clean target
@@ -148,22 +148,22 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 1_core/preinstall
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 1_core/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 1_core/preinstall
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 1_core/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Convenience name for target.
 1_core/CMakeFiles/core.dir/rule:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 1_core/CMakeFiles/core.dir/rule
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 1_core/CMakeFiles/core.dir/rule
 .PHONY : 1_core/CMakeFiles/core.dir/rule
 
 # Convenience name for target.
@@ -172,7 +172,7 @@ core: 1_core/CMakeFiles/core.dir/rule
 
 # fast build rule for target.
 core/fast:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 1_core/CMakeFiles/core.dir/build.make 1_core/CMakeFiles/core.dir/build
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 1_core/CMakeFiles/core.dir/build.make 1_core/CMakeFiles/core.dir/build
 .PHONY : core/fast
 
 device/device_manage.o: device/device_manage.c.o
@@ -180,7 +180,7 @@ device/device_manage.o: device/device_manage.c.o
 
 # target to build an object file
 device/device_manage.c.o:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 1_core/CMakeFiles/core.dir/build.make 1_core/CMakeFiles/core.dir/device/device_manage.c.o
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 1_core/CMakeFiles/core.dir/build.make 1_core/CMakeFiles/core.dir/device/device_manage.c.o
 .PHONY : device/device_manage.c.o
 
 device/device_manage.i: device/device_manage.c.i
@@ -188,7 +188,7 @@ device/device_manage.i: device/device_manage.c.i
 
 # target to preprocess a source file
 device/device_manage.c.i:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 1_core/CMakeFiles/core.dir/build.make 1_core/CMakeFiles/core.dir/device/device_manage.c.i
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 1_core/CMakeFiles/core.dir/build.make 1_core/CMakeFiles/core.dir/device/device_manage.c.i
 .PHONY : device/device_manage.c.i
 
 device/device_manage.s: device/device_manage.c.s
@@ -196,7 +196,7 @@ device/device_manage.s: device/device_manage.c.s
 
 # target to generate assembly for a file
 device/device_manage.c.s:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 1_core/CMakeFiles/core.dir/build.make 1_core/CMakeFiles/core.dir/device/device_manage.c.s
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(MAKE) $(MAKESILENT) -f 1_core/CMakeFiles/core.dir/build.make 1_core/CMakeFiles/core.dir/device/device_manage.c.s
 .PHONY : device/device_manage.c.s
 
 # Help Target
@@ -226,6 +226,6 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd /mnt/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd /cloudreve/data/Project/Home_gateway/02_software/01_main_project1/6_build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 
