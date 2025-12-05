@@ -29,17 +29,18 @@ find_package(Threads REQUIRED)
 
 # 设置包含目录
 include_directories(
-    ${PROJECT_SOURCE_DIR}/1_core
-    ${PROJECT_SOURCE_DIR}/2_untils
-    ${PROJECT_SOURCE_DIR}/2_untils/list
-    ${PROJECT_SOURCE_DIR}/2_untils/log
-    ${PROJECT_SOURCE_DIR}/3_protocol
-    ${PROJECT_SOURCE_DIR}/3_protocol/mqtt
-    ${PROJECT_SOURCE_DIR}/3_protocol/zigbee
-    ${PROJECT_SOURCE_DIR}/4_driver
-    ${PROJECT_SOURCE_DIR}/4_driver/usart
-    ${PROJECT_SOURCE_DIR}/5_lib/paho.mqtt.c_result/include
-    ${PROJECT_SOURCE_DIR}/5_lib/libmodbus-aarch64/include
+        ${PROJECT_SOURCE_DIR}/1_core
+        ${PROJECT_SOURCE_DIR}/2_untils
+        ${PROJECT_SOURCE_DIR}/2_untils/list
+        ${PROJECT_SOURCE_DIR}/2_untils/log
+        ${PROJECT_SOURCE_DIR}/3_protocol
+        ${PROJECT_SOURCE_DIR}/3_protocol/mqtt
+        ${PROJECT_SOURCE_DIR}/3_protocol/zigbee
+        ${PROJECT_SOURCE_DIR}/4_driver
+        ${PROJECT_SOURCE_DIR}/4_driver/usart
+        ${PROJECT_SOURCE_DIR}/5_lib/paho.mqtt.c_result/include
+        ${PROJECT_SOURCE_DIR}/5_lib/libmodbus-aarch64/include
+        ${PROJECT_SOURCE_DIR}/3_protocol/modbus
 )
 
 # 添加库目录
@@ -115,7 +116,7 @@ install(TARGETS ${PROJECT_NAME}
 # 如果是交叉编译环境，设置运行时库路径
 if(RUN_ENVIRONMENT STREQUAL "tspi")
     set_target_properties(${PROJECT_NAME} PROPERTIES
-        INSTALL_RPATH "/home/sky/paho.mqtt.c_result/lib"
+        INSTALL_RPATH "/home/sky/paho.mqtt.c_result/lib:/home/sky/libmodbus-aarch64/lib"
         BUILD_WITH_INSTALL_RPATH TRUE
     )
 endif()
@@ -129,20 +130,20 @@ add_custom_target(distclean
     COMMENT "Cleaning build directory"
 )
 
-# # 添加自定义目标用于SCP部署到远程服务器
-# add_custom_target(deploy
-#     COMMAND scp ${CMAKE_BINARY_DIR}/bin/${PROJECT_NAME} sky@192.168.2.185:/home/sky/
-#     COMMENT "Deploying binary to 192.168.2.185:/home/sky"
-#     VERBATIM
-# )
+ # 添加自定义目标用于SCP部署到远程服务器
+ add_custom_target(deploy
+     COMMAND scp ${CMAKE_BINARY_DIR}/bin/${PROJECT_NAME} sky@192.168.2.185:/home/sky/
+     COMMENT "Deploying binary to 192.168.2.185:/home/sky"
+     VERBATIM
+ )
 
-# # 添加自定义目标用于编译并部署
-# add_custom_target(build-and-deploy
-#     COMMAND ${CMAKE_COMMAND} --build ${CMAKE_BINARY_DIR} --target ${PROJECT_NAME}
-#     COMMAND scp ${CMAKE_BINARY_DIR}/bin/${PROJECT_NAME} sky@192.168.2.185:/home/sky/
-#     COMMENT "Building and deploying binary to 192.168.2.185:/home/sky"
-#     VERBATIM
-# )
+ # 添加自定义目标用于编译并部署
+ add_custom_target(build-and-deploy
+     COMMAND ${CMAKE_COMMAND} --build ${CMAKE_BINARY_DIR} --target ${PROJECT_NAME}
+     COMMAND scp ${CMAKE_BINARY_DIR}/bin/${PROJECT_NAME} sky@192.168.2.185:/home/sky/
+     COMMENT "Building and deploying binary to 192.168.2.185:/home/sky"
+     VERBATIM
+ )
 
-# # 设置deploy目标依赖于主程序
-# add_dependencies(deploy ${PROJECT_NAME})
+ # 设置deploy目标依赖于主程序
+ add_dependencies(deploy ${PROJECT_NAME})

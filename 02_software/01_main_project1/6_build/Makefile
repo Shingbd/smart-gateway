@@ -188,6 +188,19 @@ distclean/fast:
 .PHONY : distclean/fast
 
 #=============================================================================
+# Target rules for targets named build-and-deploy
+
+# Build rule for target.
+build-and-deploy: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 build-and-deploy
+.PHONY : build-and-deploy
+
+# fast build rule for target.
+build-and-deploy/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/build-and-deploy.dir/build.make CMakeFiles/build-and-deploy.dir/build
+.PHONY : build-and-deploy/fast
+
+#=============================================================================
 # Target rules for targets named core
 
 # Build rule for target.
@@ -359,6 +372,30 @@ driver/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/home_gatway.dir/build.make CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.s
 .PHONY : 2_untils/log/platform_linux.c.s
 
+3_protocol/modbus/modbus_app.o: 3_protocol/modbus/modbus_app.c.o
+.PHONY : 3_protocol/modbus/modbus_app.o
+
+# target to build an object file
+3_protocol/modbus/modbus_app.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/home_gatway.dir/build.make CMakeFiles/home_gatway.dir/3_protocol/modbus/modbus_app.c.o
+.PHONY : 3_protocol/modbus/modbus_app.c.o
+
+3_protocol/modbus/modbus_app.i: 3_protocol/modbus/modbus_app.c.i
+.PHONY : 3_protocol/modbus/modbus_app.i
+
+# target to preprocess a source file
+3_protocol/modbus/modbus_app.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/home_gatway.dir/build.make CMakeFiles/home_gatway.dir/3_protocol/modbus/modbus_app.c.i
+.PHONY : 3_protocol/modbus/modbus_app.c.i
+
+3_protocol/modbus/modbus_app.s: 3_protocol/modbus/modbus_app.c.s
+.PHONY : 3_protocol/modbus/modbus_app.s
+
+# target to generate assembly for a file
+3_protocol/modbus/modbus_app.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/home_gatway.dir/build.make CMakeFiles/home_gatway.dir/3_protocol/modbus/modbus_app.c.s
+.PHONY : 3_protocol/modbus/modbus_app.c.s
+
 3_protocol/mqtt/mqtt_platform.o: 3_protocol/mqtt/mqtt_platform.c.o
 .PHONY : 3_protocol/mqtt/mqtt_platform.o
 
@@ -443,6 +480,7 @@ help:
 	@echo "... install/strip"
 	@echo "... list_install_components"
 	@echo "... rebuild_cache"
+	@echo "... build-and-deploy"
 	@echo "... distclean"
 	@echo "... core"
 	@echo "... driver"
@@ -464,6 +502,9 @@ help:
 	@echo "... 2_untils/log/platform_linux.o"
 	@echo "... 2_untils/log/platform_linux.i"
 	@echo "... 2_untils/log/platform_linux.s"
+	@echo "... 3_protocol/modbus/modbus_app.o"
+	@echo "... 3_protocol/modbus/modbus_app.i"
+	@echo "... 3_protocol/modbus/modbus_app.s"
 	@echo "... 3_protocol/mqtt/mqtt_platform.o"
 	@echo "... 3_protocol/mqtt/mqtt_platform.i"
 	@echo "... 3_protocol/mqtt/mqtt_platform.s"

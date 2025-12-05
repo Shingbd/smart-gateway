@@ -20,44 +20,105 @@
   </component>
   <component name="CMakeSettings">
     <configurations>
-      <configuration PROFILE_NAME="Debug" ENABLED="true" CONFIG_NAME="Debug" />
+      <configuration PROFILE_NAME="Debug-tspi" ENABLED="true" CONFIG_NAME="Debug" TOOLCHAIN_NAME="tspi" />
     </configurations>
   </component>
   <component name="ChangeListManager">
     <list default="true" id="4dfbe5b3-21d6-496f-83eb-0f3a8cfb15bd" name="更改" comment="">
+      <change afterPath="$PROJECT_DIR$/../../01_docs/串口性能优化详细方案.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/.name" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.vscode/c_cpp_properties.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/6_build/1_core/CMakeFiles/core.dir/compiler_depend.internal" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/6_build/2_untils/CMakeFiles/utils.dir/compiler_depend.internal" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/6_build/3_protocol/CMakeFiles/protocol.dir/compiler_depend.internal" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/6_build/4_driver/CMakeFiles/driver.dir/compiler_depend.internal" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/6_build/CMakeFiles/build-and-deploy.dir/DependInfo.cmake" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/6_build/CMakeFiles/build-and-deploy.dir/build.make" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/6_build/CMakeFiles/build-and-deploy.dir/cmake_clean.cmake" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/6_build/CMakeFiles/build-and-deploy.dir/compiler_depend.make" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/6_build/CMakeFiles/build-and-deploy.dir/compiler_depend.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/6_build/CMakeFiles/build-and-deploy.dir/progress.make" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/6_build/CMakeFiles/clion-Debug-tspi-log.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/3_protocol/modbus/modbus_app.c.o" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/3_protocol/modbus/modbus_app.c.o.d" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/compiler_depend.internal" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/串口性能优化详细方案.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../.idea/Home_gateway.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/01_main_project1.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../.idea/editor.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../.idea/workspace.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/editor.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/editor.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/1_core/main.c" beforeDir="false" afterPath="$PROJECT_DIR$/1_core/main.c" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/2_untils/log/log.c" beforeDir="false" afterPath="$PROJECT_DIR$/2_untils/log/log.c" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/2_untils/log/log.h" beforeDir="false" afterPath="$PROJECT_DIR$/2_untils/log/log.h" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/2_untils/log/platform_linux.c" beforeDir="false" afterPath="$PROJECT_DIR$/2_untils/log/platform_linux.c" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/1_core/CMakeFiles/core.dir/compiler_depend.internal" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/3_protocol/modbus/modbus_app.c" beforeDir="false" afterPath="$PROJECT_DIR$/3_protocol/modbus/modbus_app.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/3_protocol/modbus/modbus_app.h" beforeDir="false" afterPath="$PROJECT_DIR$/3_protocol/modbus/modbus_app.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/4_driver/usart/usart.c" beforeDir="false" afterPath="$PROJECT_DIR$/4_driver/usart/usart.c" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/6_build/1_core/CMakeFiles/core.dir/compiler_depend.make" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/1_core/CMakeFiles/core.dir/compiler_depend.make" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/2_untils/CMakeFiles/utils.dir/compiler_depend.internal" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/1_core/CMakeFiles/core.dir/flags.make" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/1_core/CMakeFiles/core.dir/flags.make" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/1_core/CMakeFiles/core.dir/progress.make" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/1_core/CMakeFiles/core.dir/progress.make" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/6_build/2_untils/CMakeFiles/utils.dir/compiler_depend.make" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/2_untils/CMakeFiles/utils.dir/compiler_depend.make" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/2_untils/CMakeFiles/utils.dir/log/log.c.o" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/2_untils/CMakeFiles/utils.dir/log/log.c.o" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/2_untils/CMakeFiles/utils.dir/log/platform_linux.c.o.d" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/2_untils/CMakeFiles/utils.dir/log/platform_linux.c.o.d" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/2_untils/CMakeFiles/utils.dir/flags.make" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/2_untils/CMakeFiles/utils.dir/flags.make" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/6_build/2_untils/CMakeFiles/utils.dir/progress.make" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/2_untils/CMakeFiles/utils.dir/progress.make" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/2_untils/libutils.a" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/2_untils/libutils.a" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/3_protocol/CMakeFiles/protocol.dir/compiler_depend.internal" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/6_build/3_protocol/CMakeFiles/protocol.dir/compiler_depend.make" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/3_protocol/CMakeFiles/protocol.dir/compiler_depend.make" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/3_protocol/CMakeFiles/protocol.dir/flags.make" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/3_protocol/CMakeFiles/protocol.dir/flags.make" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/6_build/3_protocol/CMakeFiles/protocol.dir/progress.make" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/3_protocol/CMakeFiles/protocol.dir/progress.make" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/4_driver/CMakeFiles/driver.dir/compiler_depend.internal" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/6_build/4_driver/CMakeFiles/driver.dir/compiler_depend.make" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/4_driver/CMakeFiles/driver.dir/compiler_depend.make" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/4_driver/CMakeFiles/driver.dir/flags.make" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/4_driver/CMakeFiles/driver.dir/flags.make" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/4_driver/CMakeFiles/driver.dir/progress.make" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/4_driver/CMakeFiles/driver.dir/progress.make" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/4_driver/CMakeFiles/driver.dir/usart/usart.c.o.d" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/4_driver/CMakeFiles/driver.dir/usart/usart.c.o.d" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/CMakeRuleHashes.txt" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/CMakeRuleHashes.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/Makefile.cmake" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/Makefile.cmake" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/Makefile2" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/Makefile2" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/1_core/main.c.o" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/1_core/main.c.o" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/1_core/main.c.o.d" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/1_core/main.c.o.d" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/2_untils/log/log.c.o" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/2_untils/log/log.c.o" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.o.d" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.o.d" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/TargetDirectories.txt" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/TargetDirectories.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/distclean.dir/progress.make" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/distclean.dir/progress.make" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o.d" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o.d" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/DependInfo.cmake" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/DependInfo.cmake" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/build.make" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/build.make" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/cmake_clean.cmake" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/cmake_clean.cmake" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/compiler_depend.internal" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/compiler_depend.internal" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/compiler_depend.make" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/compiler_depend.make" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/flags.make" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/flags.make" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/link.txt" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/link.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/progress.make" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/progress.make" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/progress.marks" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/progress.marks" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/6_build/Makefile" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/Makefile" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/bin/home_gatway" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/bin/home_gatway" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/bin/home_gatway" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/aaa.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/.cmake/api/v1/query/client-vscode/query.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/.cmake/api/v1/reply/cache-v2-52cf032b73feeab9a30c.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/.cmake/api/v1/reply/cmakeFiles-v1-8d65170c03a71eefbe52.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/.cmake/api/v1/reply/codemodel-v2-41574c9fd7142e07f6c7.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/.cmake/api/v1/reply/directory-.-Debug-7bc0045b90c60897d366.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/.cmake/api/v1/reply/directory-1_core-Debug-6051efc4b084982d813b.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/.cmake/api/v1/reply/directory-2_untils-Debug-321ba7908867ab58f90b.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/.cmake/api/v1/reply/directory-3_protocol-Debug-9d5be750aed4998b5776.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/.cmake/api/v1/reply/directory-4_driver-Debug-85a28ef3f5bac03d0588.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/.cmake/api/v1/reply/index-2025-12-02T16-10-42-0149.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/.cmake/api/v1/reply/target-core-Debug-b4b0243c173ca7773cb5.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/.cmake/api/v1/reply/target-distclean-Debug-a30b67094a7527bbc25a.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/.cmake/api/v1/reply/target-driver-Debug-8d824eaa3630bdb8b8af.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/.cmake/api/v1/reply/target-home_gatway-Debug-fde239f6dcf6d3f30ce8.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/.cmake/api/v1/reply/target-protocol-Debug-60efd54b0a9e82eff7d8.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/.cmake/api/v1/reply/target-utils-Debug-a7611308c922698aa681.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/.cmake/api/v1/reply/toolchains-v1-cb57c823dc0d80c56dd6.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/1_core/cmake_install.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/2_untils/cmake_install.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/3_protocol/cmake_install.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/4_driver/cmake_install.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/CMakeCache.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/3.28.1/CMakeCCompiler.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/3.28.1/CMakeDetermineCompilerABI_C.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/3.28.1/CMakeSystem.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/3.28.1/CompilerIdC/CMakeCCompilerId.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/3.28.1/CompilerIdC/a.out" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/CMakeConfigureLog.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/TargetDirectories.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/cmake.check_cache" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/CMakeFiles/rules.ninja" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/build.ninja" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/cmake_install.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/compile_commands.json" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -70,6 +131,15 @@
   <component name="ExecutionTargetManager" SELECTED_TARGET="CMakeBuildProfile:Debug" />
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/1_core/device/device_manage.c" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/1_core/device/device_manage.h" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/1_core/main.c" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/2_untils/log/log.h" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/3_protocol/modbus/modbus_app.c" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/3_protocol/modbus/modbus_app.h" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/5_lib/libmodbus-aarch64/include/modbus/modbus.h" root0="FORCE_HIGHLIGHTING" />
   </component>
   <component name="ProjectApplicationVersion">
     <option name="ide" value="CLion" />
@@ -100,16 +170,23 @@
     &quot;RunOnceActivity.west.config.association.type.startup.service&quot;: &quot;true&quot;,
     &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
     &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;log&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;优化串口&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;通义灵码&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;CMakeSettings&quot;,
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
 }</component>
+  <component name="RunManager">
+    <configuration default="true" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+  </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="默认任务">
       <changelist id="4dfbe5b3-21d6-496f-83eb-0f3a8cfb15bd" name="更改" comment="" />

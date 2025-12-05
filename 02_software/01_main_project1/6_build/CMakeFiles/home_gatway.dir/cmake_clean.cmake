@@ -9,6 +9,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/home_gatway.dir/2_untils/log/log.c.o.d"
   "CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.o"
   "CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.o.d"
+  "CMakeFiles/home_gatway.dir/3_protocol/modbus/modbus_app.c.o"
+  "CMakeFiles/home_gatway.dir/3_protocol/modbus/modbus_app.c.o.d"
   "CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.o"
   "CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.o.d"
   "CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o"
