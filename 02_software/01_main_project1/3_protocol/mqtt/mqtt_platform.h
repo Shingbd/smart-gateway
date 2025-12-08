@@ -19,7 +19,7 @@ typedef enum {
 } mqtt_state_t;
 
 // 消息接收回调函数类型
-typedef void (*mqtt_message_callback_t)(const char* topic, const void* payload, size_t payload_len, void* context);
+typedef void (*mqtt_message_callback_t)(const char* topic, const char* payload, int qos, void* user_data);
 
 // 状态变化回调函数类型
 typedef void (*mqtt_state_callback_t)(mqtt_state_t state, void* context);
@@ -38,8 +38,8 @@ typedef struct mqtt_config_t {
 
 // MQTT消息结构体
 typedef struct mqtt_message_t {
-    const char* topic;           // 消息主题
-    const void* payload;         // 消息负载
+    char* topic;           // 消息主题
+    char* payload;         // 消息负载
     size_t payload_len;          // 负载长度
     int qos;                     // 服务质量等级（0, 1, 2）
     bool retained;               // 保留消息标志

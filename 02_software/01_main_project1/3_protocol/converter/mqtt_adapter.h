@@ -57,7 +57,7 @@ conversion_result_t mqtt_to_unified(const protocol_raw_data_t* raw_data,
 conversion_result_t unified_to_mqtt(const unified_device_data_t* unified_data,
                                   protocol_raw_data_t* raw_data);
 
-// 消息处理
+// 消息处理回调函数
 void mqtt_adapter_message_handler(const char* topic, const char* payload,
                                 int qos, void* user_data);
 

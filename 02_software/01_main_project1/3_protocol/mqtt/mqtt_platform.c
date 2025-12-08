@@ -345,7 +345,7 @@ static mqtt_state_t mqtt_async_get_state(void* instance) {
 }
 
 // 设置消息回调函数实现
-static void mqtt_async_set_message_callback(void* instance, mqtt_message_callback_t callback, void* context) {
+static void mqtt_async_set_message_callback(void* instance, const mqtt_message_callback_t callback, void* context) {
     mqtt_async_impl_t* impl = (mqtt_async_impl_t*)instance;
     if (impl) {
         impl->msg_callback = callback;

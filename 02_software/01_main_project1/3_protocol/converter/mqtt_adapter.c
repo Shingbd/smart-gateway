@@ -4,6 +4,8 @@
 #include <string.h>
 #include <time.h>
 #include <cJSON.h>
+#include "log.h"
+#include "mqtt_platform.h"
 
 // 内部函数声明
 static conversion_result_t parse_switch_json(const char* payload, unified_device_data_t* data);
@@ -27,14 +29,17 @@ conversion_result_t mqtt_adapter_init(mqtt_adapter_context_t* ctx,
     }
 
     memset(ctx, 0, sizeof(mqtt_adapter_context_t));
+    mqtt_client->interface->set_message_callback(mqtt_client->instance, mqtt_adapter_message_handler, NULL);
+    // mqtt_client->interface->set_state_callback(mqtt_client->instance, mqtt_state_change_handler, NULL);
 
     ctx->mqtt_client = mqtt_client;
     ctx->converter = converter;
     ctx->initialized = false;
 
+
     // 初始化互斥锁
     if (pthread_mutex_init(&ctx->mutex, NULL) != 0) {
-        printf("[MQTT_ADAPTER] 互斥锁初始化失败\n");
+        LOG_ERROR("[MQTT_ADAPTER] 互斥锁初始化失败\n");
         return CONVERT_ERROR_CONVERSION_FAILED;
     }
 
@@ -43,7 +48,7 @@ conversion_result_t mqtt_adapter_init(mqtt_adapter_context_t* ctx,
     converter->from_unified[PROTOCOL_MQTT] = unified_to_mqtt;
 
     ctx->initialized = true;
-    printf("[MQTT_ADAPTER] MQTT适配器初始化成功\n");
+    LOG_INFO("[MQTT_ADAPTER] MQTT适配器初始化成功\n");
     return CONVERT_SUCCESS;
 }
 
@@ -63,7 +68,7 @@ void mqtt_adapter_cleanup(mqtt_adapter_context_t* ctx) {
     pthread_mutex_destroy(&ctx->mutex);
 
     ctx->initialized = false;
-    printf("[MQTT_ADAPTER] MQTT适配器已清理\n");
+    LOG_INFO("[MQTT_ADAPTER] MQTT适配器已清理\n");
 }
 
 // 添加MQTT设备
@@ -114,13 +119,17 @@ conversion_result_t mqtt_adapter_add_device(mqtt_adapter_context_t* ctx,
         mqtt_generate_topic(subscribe_topic, sizeof(subscribe_topic),
                            topic_prefix, "set", NULL);
 
-        // TODO: 调用MQTT订阅函数
-        printf("[MQTT_ADAPTER] 订阅主题: %s\n", subscribe_topic);
+        // 调用MQTT订阅函数
+        if (ctx->mqtt_client->interface->subscribe(ctx->mqtt_client->instance, topic_prefix, 1) != 0)
+        {
+            LOG_ERROR("[MQTT_ADAPTER] subscribe failed");
+        }
+
     }
 
     pthread_mutex_unlock(&ctx->mutex);
 
-    printf("[MQTT_ADAPTER] 添加MQTT设备: ID=%u, 主题=%s, 类型=%s\n",
+    LOG_INFO("[MQTT_ADAPTER] 添加MQTT设备: ID=%u, 主题=%s, 类型=%s\n",
            device_id, topic_prefix, mqtt_device_type_to_topic(device_type));
     return CONVERT_SUCCESS;
 }
@@ -183,7 +192,7 @@ conversion_result_t mqtt_to_unified(const protocol_raw_data_t* raw_data,
     }
 
     if (device_id == 0) {
-        printf("[MQTT_ADAPTER] 无法从主题解析设备ID: %s\n", mqtt_msg->topic);
+        LOG_ERROR("[MQTT_ADAPTER] 无法从主题解析设备ID: %s\n", mqtt_msg->topic);
         return CONVERT_ERROR_DEVICE_NOT_FOUND;
     }
 
@@ -204,7 +213,7 @@ conversion_result_t mqtt_to_unified(const protocol_raw_data_t* raw_data,
                                                        unified_data);
 
     if (result == CONVERT_SUCCESS) {
-        printf("[MQTT_ADAPTER] MQTT->统一: 设备=%u, 值=%s\n",
+        LOG_INFO("MQTT->统一: 设备=%u, 值=%s\n",
                device_id, mqtt_msg->payload);
     }
 
@@ -223,7 +232,7 @@ conversion_result_t unified_to_mqtt(const unified_device_data_t* unified_data,
     memset(&mqtt_msg, 0, sizeof(mqtt_msg));
     mqtt_msg.timestamp = unified_data->timestamp;
     mqtt_msg.qos = 1; // 默认QoS为1
-    mqtt_msg.retain = false;
+    mqtt_msg.retained = false;
 
     // 生成MQTT主题
     if (unified_data->direction == DATA_DIR_EGRESS) {
@@ -247,7 +256,7 @@ conversion_result_t unified_to_mqtt(const unified_device_data_t* unified_data,
                                                        sizeof(mqtt_msg.payload));
 
     if (result == CONVERT_SUCCESS) {
-        printf("[MQTT_ADAPTER] 统一->MQTT: 设备=%u, 主题=%s, 载荷=%s\n",
+        LOG_INFO("统一->MQTT: 设备=%u, 主题=%s, 载荷=%s\n",
                unified_data->device_id, mqtt_msg.topic, mqtt_msg.payload);
 
         // 设置原始数据
@@ -275,7 +284,7 @@ void mqtt_adapter_message_handler(const char* topic, const char* payload,
 
     mqtt_adapter_context_t* ctx = (mqtt_adapter_context_t*)user_data;
 
-    printf("[MQTT_ADAPTER] 收到MQTT消息: %s = %s\n", topic, payload);
+    LOG_INFO("收到MQTT消息: %s = %s\n", topic, payload);
 
     // 创建原始数据结构
     protocol_raw_data_t raw_data;
@@ -291,7 +300,7 @@ void mqtt_adapter_message_handler(const char* topic, const char* payload,
     strncpy(mqtt_msg.payload, payload, sizeof(mqtt_msg.payload) - 1);
     mqtt_msg.payload[sizeof(mqtt_msg.payload) - 1] = '\0';
     mqtt_msg.qos = qos;
-    mqtt_msg.retain = false;
+    mqtt_msg.retained = false;
     mqtt_msg.timestamp = raw_data.timestamp;
 
     raw_data.raw_data = &mqtt_msg;
@@ -305,7 +314,7 @@ void mqtt_adapter_message_handler(const char* topic, const char* payload,
         // 发送到协议转换器进行自动路由
         converter_auto_route(ctx->converter, &unified_data);
     } else {
-        printf("[MQTT_ADAPTER] 消息转换失败: %s\n",
+        LOG_INFO("消息转换失败: %s\n",
                conversion_result_to_string(result));
     }
 }
@@ -355,7 +364,7 @@ conversion_result_t mqtt_parse_json_payload(const char* payload,
                                           unified_device_data_t* data) {
     cJSON* json = cJSON_Parse(payload);
     if (!json) {
-        printf("[MQTT_ADAPTER] JSON解析失败: %s\n", payload);
+        LOG_ERROR("JSON解析失败: %s\n", payload);
         return CONVERT_ERROR_DATA_FORMAT;
     }
 

@@ -35,31 +35,10 @@
   <component name="ChangeListManager">
     <list default="true" id="4dfbe5b3-21d6-496f-83eb-0f3a8cfb15bd" name="更改" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/1_core/main.c" beforeDir="false" afterPath="$PROJECT_DIR$/1_core/main.c" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/.cmake/api/v1/reply/cache-v2-c1254a88a765f30b3369.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/.cmake/api/v1/reply/cmakeFiles-v1-00bf0ce1b5d47f55c5c9.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/.cmake/api/v1/reply/index-2025-12-07T15-12-34-0225.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/.cmake/api/v1/reply/toolchains-v1-cb57c823dc0d80c56dd6.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/3_protocol/converter/mqtt_adapter.c" beforeDir="false" afterPath="$PROJECT_DIR$/3_protocol/converter/mqtt_adapter.c" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/6_build/.ninja_deps" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/.ninja_deps" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/6_build/.ninja_log" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/.ninja_log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/1_core/cmake_install.cmake" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/1_core/cmake_install.cmake" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/2_untils/cmake_install.cmake" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/2_untils/cmake_install.cmake" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/3_protocol/cmake_install.cmake" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/3_protocol/cmake_install.cmake" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/4_driver/cmake_install.cmake" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/4_driver/cmake_install.cmake" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/CMakeCache.txt" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeCache.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/4.0.2/CMakeCCompiler.cmake" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/4.0.2/CMakeCCompiler.cmake" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/4.0.2/CMakeDetermineCompilerABI_C.bin" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/4.0.2/CMakeDetermineCompilerABI_C.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/4.0.2/CompilerIdC/a.out" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/4.0.2/CompilerIdC/a.out" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/CMakeConfigureLog.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/CMakeConfigureLog.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/clion-Debug-tspi-log.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/clion-environment.txt" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/clion-environment.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/1_core/main.c.o" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/1_core/main.c.o" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/rules.ninja" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/rules.ninja" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/Testing/Temporary/LastTest.log" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/Testing/Temporary/LastTest.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/bin/home_gatway" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/bin/home_gatway" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/build.ninja" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/build.ninja" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/cmake_install.cmake" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/cmake_install.cmake" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CMakeLists.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

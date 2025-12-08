@@ -19,3 +19,13 @@
 6	145	1765167104937640231	CMakeFiles/home_gatway.dir/3_protocol/modbus/modbus_app.c.o	8b1b28bf85aedf9f
 5	151	1765167239800355956	CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.o	e2e965fa44ba4d26
 3	160	1765167239798355961	CMakeFiles/home_gatway.dir/3_protocol/converter/modbus_adapter.c.o	d83e654506fe9d6f
+3	222	1765177203004809138	CMakeFiles/home_gatway.dir/1_core/main.c.o	6f559d27977c376b
+2	236	1765177203003809139	CMakeFiles/home_gatway.dir/1_core/device/device_manage.c.o	4a8580b403ebaae8
+5	128	1765182489438820604	CMakeFiles/home_gatway.dir/1_core/main.c.o	6f559d27977c376b
+4	147	1765182489437820599	CMakeFiles/home_gatway.dir/1_core/device/device_manage.c.o	4a8580b403ebaae8
+147	189	1765182489580821311	CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o	3fd981e6a8d84a9a
+128	278	1765182489561821216	CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.o	e2e965fa44ba4d26
+7	279	1765182489440820614	CMakeFiles/home_gatway.dir/3_protocol/converter/mqtt_adapter.c.o	9c72113fce5e5430
+189	293	1765182489622821520	CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o	df77720da7418e90
+2	190	1765182555113123790	CMakeFiles/home_gatway.dir/3_protocol/converter/mqtt_adapter.c.o	9c72113fce5e5430
+190	252	1765182555300124588	bin/home_gatway	e9dbbe3cd07dde78
