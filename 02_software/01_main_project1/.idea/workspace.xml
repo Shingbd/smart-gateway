@@ -124,12 +124,12 @@
       </method>
     </configuration>
     <list>
-      <item itemvalue="CMake 应用程序.distclean" />
-      <item itemvalue="CMake 应用程序.home_gatway" />
       <item itemvalue="CMake 应用程序.core" />
-      <item itemvalue="CMake 应用程序.utils" />
-      <item itemvalue="CMake 应用程序.protocol" />
+      <item itemvalue="CMake 应用程序.distclean" />
       <item itemvalue="CMake 应用程序.driver" />
+      <item itemvalue="CMake 应用程序.home_gatway" />
+      <item itemvalue="CMake 应用程序.protocol" />
+      <item itemvalue="CMake 应用程序.utils" />
     </list>
   </component>
   <component name="TaskManager">

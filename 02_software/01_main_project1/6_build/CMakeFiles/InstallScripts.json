@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"/data/Project/Home_gateway/02_software/01_main_project1/6_build/cmake_install.cmake",
+		"/data/Project/Home_gateway/02_software/01_main_project1/6_build/1_core/cmake_install.cmake",
+		"/data/Project/Home_gateway/02_software/01_main_project1/6_build/2_untils/cmake_install.cmake",
+		"/data/Project/Home_gateway/02_software/01_main_project1/6_build/3_protocol/cmake_install.cmake",
+		"/data/Project/Home_gateway/02_software/01_main_project1/6_build/4_driver/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

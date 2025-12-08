@@ -3,6 +3,9 @@
 #include <termios.h>
 #include <string.h>
 #include <unistd.h>
+#include <fcntl.h>
+
+
 
 int uart_init(int fd,int speed, int bits,char check,int stop){
     struct termios newtio, oldtio;

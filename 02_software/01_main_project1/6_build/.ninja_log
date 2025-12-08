@@ -1,0 +1,13 @@
+# ninja log v6
+2	107	1765114948230190500	CMakeFiles/home_gatway.dir/1_core/device/device_manage.c.o	5c4a1928eaa7d590
+3	136	1765114948231190499	CMakeFiles/home_gatway.dir/1_core/main.c.o	593ee64443ee7c7d
+3	181	1765114948232957620	CMakeFiles/home_gatway.dir/2_untils/list/list.c.o	7c5f6d427ed90662
+336	398	1765114948564189989	CMakeFiles/home_gatway.dir/4_driver/usart/usart.c.o	790adc14d93bb236
+137	227	1765114948366190292	CMakeFiles/home_gatway.dir/2_untils/log/platform_linux.c.o	cc079b61f28e2bce
+108	271	1765114948337428812	CMakeFiles/home_gatway.dir/2_untils/log/log.c.o	dfb60bb3b6271a30
+271	336	1765114948499190089	CMakeFiles/home_gatway.dir/3_protocol/zigbee/zigbee.c.o	accfd67a1cf051e8
+227	441	1765114948455190156	CMakeFiles/home_gatway.dir/3_protocol/mqtt/mqtt_platform.c.o	d49778bce12ed7b7
+181	413	1765114948409190226	CMakeFiles/home_gatway.dir/3_protocol/modbus/modbus_app.c.o	49b3dd0fdef6f193
+443	506	1765114948671189826	bin/home_gatway	ef28a2479bfcbb9f
+2	188	1765160977958128606	CMakeFiles/home_gatway.dir/1_core/device/device_manage.c.o	5c4a1928eaa7d590
+189	400	1765160978143128321	bin/home_gatway	ef28a2479bfcbb9f

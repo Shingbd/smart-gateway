@@ -50,7 +50,6 @@ typedef struct {
     char unit[8];      // 单位
 } number_data_t;
 
-
 typedef struct {
     uint8_t mode;      // 当前模式
     uint8_t max_modes; // 支持的模式数
@@ -69,46 +68,22 @@ typedef struct {
 
     // 设备参数联合体
     union {
-        struct {
-            bool state;        // 开关状态
-            uint8_t brightness; // 亮度(0-100)
-        } switch_data_t;
-
-        struct {
-            float value;       // 数值
-            float min;         // 最小值
-            float max;         // 最大值
-            char unit[8];      // 单位
-        } number_data_t;
-
-        struct {
-            uint8_t mode;      // 当前模式
-            uint8_t max_modes; // 支持的模式数
-        } mode_data_t;
-
+        switch_data_t switch_data;
+        number_data_t number_data;
+        mode_data_t mode_data;
     } params;
 } device_info_t;
-
-// 设备日志结构体
-typedef struct {
-    uint32_t device_id;        // 设备ID
-    uint32_t timestamp;        // 时间戳
-    device_state_t state;      // 状态变化
-    char message[64];          // 日志信息
-} device_log_t;
 
 // 设备管理器结构体
 typedef struct {
     list_t *device_list;       // 设备列表
-    list_t *log_list;          // 日志列表
     uint32_t next_device_id;   // 下一个设备ID
-    uint8_t log_max_count;     // 最大日志数量
 } device_manager_t;
 
 // 设备管理接口函数声明
 
 // 初始化设备管理器
-device_error_t device_manager_init(device_manager_t *manager, uint8_t max_log_count);
+device_error_t device_manager_init(device_manager_t *manager);
 
 // 销毁设备管理器
 void device_manager_destroy(device_manager_t *manager);
@@ -141,9 +116,9 @@ device_error_t device_manager_get_all_list(device_manager_t *manager,
                                            device_info_t **devices, uint32_t *count);
 
 
-// 获取设备日志
+// 获取设备日志 - 已弃用，使用utils日志系统
 device_error_t device_manager_get_logs(device_manager_t *manager, uint32_t device_id,
-                                       device_log_t **logs, uint32_t *count);
+                                       void **logs, uint32_t *count);
 
 // 设备状态检查
 device_error_t device_manager_check_device(device_manager_t *manager, uint32_t device_id);

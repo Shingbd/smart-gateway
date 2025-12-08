@@ -45,7 +45,7 @@ void mqtt_message_received_handler(const char* topic, const void* payload, size_
 
 int main(int argc, char const *argv[])
 {
-    // printf("程序启动 - PID: %d\n", getpid());
+
 
     pthread_t mqtt_tid;
     int mqtt_ret = pthread_create(&mqtt_tid, NULL, mqtt_service, NULL);

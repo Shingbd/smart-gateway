@@ -1,5 +1,7 @@
 /data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles/home_gatway.dir
 /data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles/distclean.dir
+/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles/deploy.dir
+/data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles/build-and-deploy.dir
 /data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles/edit_cache.dir
 /data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles/rebuild_cache.dir
 /data/Project/Home_gateway/02_software/01_main_project1/6_build/CMakeFiles/list_install_components.dir
