@@ -36,12 +36,13 @@ include_directories(
         ${PROJECT_SOURCE_DIR}/3_protocol
         ${PROJECT_SOURCE_DIR}/3_protocol/mqtt
         ${PROJECT_SOURCE_DIR}/3_protocol/zigbee
+        ${PROJECT_SOURCE_DIR}/3_protocol/modbus
+        ${PROJECT_SOURCE_DIR}/3_protocol/converter
         ${PROJECT_SOURCE_DIR}/4_driver
         ${PROJECT_SOURCE_DIR}/4_driver/usart
         ${PROJECT_SOURCE_DIR}/5_lib/paho.mqtt.c_result/include
         ${PROJECT_SOURCE_DIR}/5_lib/libmodbus-aarch64/include
-        ${PROJECT_SOURCE_DIR}/3_protocol/modbus
-        ${PROJECT_SOURCE_DIR}/3_protocol/modbus
+        ${PROJECT_SOURCE_DIR}/5_lib/cjson-aarch64/include
 )
 
 # 添加库目录
@@ -66,6 +67,13 @@ set_target_properties(modbus PROPERTIES
     INTERFACE_INCLUDE_DIRECTORIES ${MODBUS_LIB_PATH}/include/modbus
 )
 
+# 设置cJSON库
+add_library(cjson STATIC IMPORTED)
+set_target_properties(cjson PROPERTIES
+    IMPORTED_LOCATION ${PROJECT_SOURCE_DIR}/5_lib/cjson-aarch64/lib/libcjson.so.1.7.16
+    INTERFACE_INCLUDE_DIRECTORIES ${PROJECT_SOURCE_DIR}/5_lib/cjson-aarch64/include
+)
+
 # 添加子目录
 add_subdirectory(1_core)
 add_subdirectory(2_untils)
@@ -81,6 +89,7 @@ file(GLOB_RECURSE DRIVER_SOURCES "4_driver/*.c")
 # 排除示例文件和测试文件
 list(FILTER UTILS_SOURCES EXCLUDE REGEX ".*example_usage\\.c$")
 list(FILTER PROTOCOL_SOURCES EXCLUDE REGEX ".*test\\.c$")
+list(FILTER PROTOCOL_SOURCES EXCLUDE REGEX ".*converter_example\\.c$")
 
 # 设置所有源文件
 set(ALL_SOURCES
@@ -99,6 +108,7 @@ target_link_libraries(${PROJECT_NAME}
     paho-mqtt3c
     paho-mqtt3a
     modbus
+    cjson
     m  # 数学库
     dl  # 动态链接库
     rt  # 实时库

@@ -45,6 +45,7 @@ typedef struct mqtt_message_t {
     bool retained;               // 保留消息标志
     bool inform_bool;            // 消息信息bool
     uint8_t inform_int;          // 消息信息整形
+    uint32_t timestamp;           // 时间戳 (Unix时间戳，秒)
 } mqtt_message_t;
 
 

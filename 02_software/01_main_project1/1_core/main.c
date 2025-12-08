@@ -95,6 +95,7 @@ int main(int argc, char const *argv[])
     //主循环
     LOG_INFO("进入主循环 - 等待退出信号...");
     while(!g_exit_flag){  
+
         sleep(1);  // 减少CPU使用率
     }
     LOG_INFO("收到退出信号，主循环结束");

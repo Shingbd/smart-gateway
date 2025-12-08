@@ -16,16 +16,50 @@
     <option name="reloaded" value="true" />
   </component>
   <component name="CMakeRunConfigurationManager">
-    <generated />
+    <generated>
+      <config projectName="home_gatway" targetName="core" />
+      <config projectName="home_gatway" targetName="deploy" />
+      <config projectName="home_gatway" targetName="protocol" />
+      <config projectName="home_gatway" targetName="build-and-deploy" />
+      <config projectName="home_gatway" targetName="home_gatway" />
+      <config projectName="home_gatway" targetName="distclean" />
+      <config projectName="home_gatway" targetName="driver" />
+      <config projectName="home_gatway" targetName="utils" />
+    </generated>
   </component>
   <component name="CMakeSettings">
     <configurations>
-      <configuration PROFILE_NAME="Debug" ENABLED="true" CONFIG_NAME="Debug" />
+      <configuration PROFILE_NAME="Debug" ENABLED="true" GENERATION_DIR="6_build" CONFIG_NAME="Debug" />
     </configurations>
   </component>
   <component name="ChangeListManager">
     <list default="true" id="4dfbe5b3-21d6-496f-83eb-0f3a8cfb15bd" name="更改" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/1_core/main.c" beforeDir="false" afterPath="$PROJECT_DIR$/1_core/main.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/.cmake/api/v1/reply/cache-v2-c1254a88a765f30b3369.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/.cmake/api/v1/reply/cmakeFiles-v1-00bf0ce1b5d47f55c5c9.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/.cmake/api/v1/reply/index-2025-12-07T15-12-34-0225.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/.cmake/api/v1/reply/toolchains-v1-cb57c823dc0d80c56dd6.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/.ninja_deps" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/.ninja_deps" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/.ninja_log" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/.ninja_log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/1_core/cmake_install.cmake" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/1_core/cmake_install.cmake" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/2_untils/cmake_install.cmake" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/2_untils/cmake_install.cmake" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/3_protocol/cmake_install.cmake" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/3_protocol/cmake_install.cmake" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/4_driver/cmake_install.cmake" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/4_driver/cmake_install.cmake" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/CMakeCache.txt" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeCache.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/4.0.2/CMakeCCompiler.cmake" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/4.0.2/CMakeCCompiler.cmake" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/4.0.2/CMakeDetermineCompilerABI_C.bin" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/4.0.2/CMakeDetermineCompilerABI_C.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/4.0.2/CompilerIdC/a.out" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/4.0.2/CompilerIdC/a.out" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/CMakeConfigureLog.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/CMakeConfigureLog.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/clion-Debug-tspi-log.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/clion-environment.txt" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/clion-environment.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/1_core/main.c.o" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/1_core/main.c.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/rules.ninja" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/rules.ninja" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/Testing/Temporary/LastTest.log" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/Testing/Temporary/LastTest.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/bin/home_gatway" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/bin/home_gatway" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/build.ninja" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/build.ninja" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/cmake_install.cmake" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/cmake_install.cmake" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CMakeLists.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -35,18 +69,21 @@
   <component name="ClangdSettings">
     <option name="formatViaClangd" value="false" />
   </component>
-  <component name="ExecutionTargetManager" SELECTED_TARGET="CMakeBuildProfile:Debug-tspi" />
+  <component name="ExecutionTargetManager" SELECTED_TARGET="CMakeBuildProfile:Debug" />
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
   </component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/1_core/device/device_manage.c" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/1_core/device/device_manage.h" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/1_core/device/device_manage.h" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/1_core/main.c" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/2_untils/log/log.h" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/3_protocol/modbus/modbus_app.c" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/3_protocol/modbus/modbus_app.h" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/3_protocol/modbus/modbus_app.h" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/5_lib/libmodbus-aarch64/include/modbus/modbus.h" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock:///dummy.cpp" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock:///dummy.cpp" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock:///dummy.cpp" root0="SKIP_HIGHLIGHTING" />
   </component>
   <component name="ProjectApplicationVersion">
     <option name="ide" value="CLion" />
@@ -65,35 +102,52 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.RadMigrateCodeStyle&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.west.config.association.type.startup.service&quot;: &quot;true&quot;,
-    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
-    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;通义灵码&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.west.config.association.type.startup.service": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "/data/Project/Home_gateway/02_software/01_main_project1/6_build",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "CMakeSettings",
+    "vue.rearranger.settings.migration": "true",
+    "远程 GDB 服务器.tspi.executor": "Debug"
   }
-}</component>
-  <component name="RunManager" selected="CMake 应用程序.home_gatway">
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/docs" />
+    </key>
+  </component>
+  <component name="RunManager" selected="远程 GDB 服务器.tspi">
     <configuration default="true" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
       <method v="2">
         <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
       </method>
     </configuration>
+    <configuration name="build-and-deploy" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="home_gatway" TARGET_NAME="build-and-deploy" CONFIG_NAME="Debug">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="core" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="home_gatway" TARGET_NAME="core" CONFIG_NAME="Debug">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="deploy" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="home_gatway" TARGET_NAME="deploy" CONFIG_NAME="Debug">
       <method v="2">
         <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
       </method>
@@ -123,13 +177,24 @@
         <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
       </method>
     </configuration>
+    <configuration name="tspi" type="com.jetbrains.cidr.remote.gdbserver.type" factoryName="com.jetbrains.cidr.remote.gdbserver.factory" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="home_gatway" TARGET_NAME="home_gatway" CONFIG_NAME="Debug" version="1" RUN_TARGET_PROJECT_NAME="home_gatway" RUN_TARGET_NAME="home_gatway">
+      <custom-gdb-server version="1" gdb-connect="192.168.2.185:1234" executable="" warmup-ms="0" download-type="ALWAYS" sshConfigName="sky@192.168.2.185:22 key" uploadFile="/tmp/CLion/debug/home_gatway" defaultGdbServerArgs=":1234 /tmp/CLion/debug/home_gatway">
+        <debugger kind="GDB" isBundled="true" />
+      </custom-gdb-server>
+      <method v="2">
+        <option name="CLION.COMPOUND.BUILD" enabled="true" />
+      </method>
+    </configuration>
     <list>
-      <item itemvalue="CMake 应用程序.core" />
+      <item itemvalue="CMake 应用程序.build-and-deploy" />
+      <item itemvalue="CMake 应用程序.deploy" />
       <item itemvalue="CMake 应用程序.distclean" />
-      <item itemvalue="CMake 应用程序.driver" />
       <item itemvalue="CMake 应用程序.home_gatway" />
-      <item itemvalue="CMake 应用程序.protocol" />
+      <item itemvalue="CMake 应用程序.core" />
       <item itemvalue="CMake 应用程序.utils" />
+      <item itemvalue="CMake 应用程序.protocol" />
+      <item itemvalue="CMake 应用程序.driver" />
+      <item itemvalue="远程 GDB 服务器.tspi" />
     </list>
   </component>
   <component name="TaskManager">
