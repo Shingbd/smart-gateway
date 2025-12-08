@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="9e441151-9c43-4bd8-a16c-b681ad6cf278" name="\">
+        <fileTransfer rootFolder="/home/sky" accessType="SFTP" host="192.168.2.185" port="22" sshConfigId="f2d7f277-f200-43e3-b295-bd54865abf7e" sshConfig="sky@192.168.2.185:22 key" keyPair="true">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" keepAliveTimeout="0" passiveMode="true" shareSSLContext="true" isUseRsync="true" isUseSudo="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>

@@ -1,4 +1,4 @@
-无法生成至 /data/Project/Home_gateway/02_software/01_main_project1/6_build
-它由不兼容的生成器 'Unix Makefiles' 创建
-
-请手动删除或选择其他生成目录
+/snap/clion/401/bin/cmake/linux/x64/bin/cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_MAKE_PROGRAM=/snap/clion/401/bin/ninja/linux/x64/ninja -DCMAKE_C_COMPILER=/usr/bin/aarch64-linux-gnu-gcc -DCMAKE_CXX_COMPILER=/usr/bin/aarch64-linux-gnu-g++ -G Ninja -S /data/Project/Home_gateway/02_software/01_main_project1 -B /data/Project/Home_gateway/02_software/01_main_project1/6_build
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /data/Project/Home_gateway/02_software/01_main_project1/6_build

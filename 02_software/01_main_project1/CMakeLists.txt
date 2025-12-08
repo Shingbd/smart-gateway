@@ -41,6 +41,7 @@ include_directories(
         ${PROJECT_SOURCE_DIR}/5_lib/paho.mqtt.c_result/include
         ${PROJECT_SOURCE_DIR}/5_lib/libmodbus-aarch64/include
         ${PROJECT_SOURCE_DIR}/3_protocol/modbus
+        ${PROJECT_SOURCE_DIR}/3_protocol/modbus
 )
 
 # 添加库目录
