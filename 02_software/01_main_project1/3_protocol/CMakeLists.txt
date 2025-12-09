@@ -3,7 +3,7 @@ cmake_minimum_required(VERSION 3.10.0)
 
 # 收集协议模块源文件
 set(PROTOCOL_SOURCES
-    mqtt/mqtt_platform.c
+        mqtt/mqtt_client.c
     zigbee/zigbee.c
 )
 

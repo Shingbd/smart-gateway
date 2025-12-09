@@ -30,6 +30,7 @@ find_package(Threads REQUIRED)
 # 设置包含目录
 include_directories(
         ${PROJECT_SOURCE_DIR}/1_core
+        ${PROJECT_SOURCE_DIR}/1_core/thread
         ${PROJECT_SOURCE_DIR}/2_untils
         ${PROJECT_SOURCE_DIR}/2_untils/list
         ${PROJECT_SOURCE_DIR}/2_untils/log

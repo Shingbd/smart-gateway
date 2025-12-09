@@ -2,7 +2,7 @@
 #include <string.h>
 #include <time.h>
 #include "device_manage.h"
-#include "mqtt_platform.h"
+#include "mqtt_client.h"
 #include "list.h"
 #include "log.h"
 

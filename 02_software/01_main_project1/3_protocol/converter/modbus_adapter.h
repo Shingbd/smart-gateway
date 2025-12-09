@@ -2,7 +2,7 @@
 #define MODBUS_ADAPTER_H
 
 #include "unified_converter.h"
-#include "../modbus/modbus_app.h"
+#include "../modbus/modbus_client.h"
 #include "protocol_types.h"
 
 #ifdef __cplusplus

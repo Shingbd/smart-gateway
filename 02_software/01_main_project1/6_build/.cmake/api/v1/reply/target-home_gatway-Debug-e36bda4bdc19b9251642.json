@@ -28,19 +28,13 @@
 			{
 				"command" : 0,
 				"file" : 0,
-				"line" : 103,
+				"line" : 104,
 				"parent" : 0
 			},
 			{
 				"command" : 1,
 				"file" : 0,
-				"line" : 123,
-				"parent" : 0
-			},
-			{
-				"command" : 2,
-				"file" : 0,
-				"line" : 49,
+				"line" : 124,
 				"parent" : 0
 			},
 			{
@@ -50,9 +44,15 @@
 				"parent" : 0
 			},
 			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 51,
+				"parent" : 0
+			},
+			{
 				"command" : 3,
 				"file" : 0,
-				"line" : 106,
+				"line" : 107,
 				"parent" : 0
 			},
 			{
@@ -77,6 +77,10 @@
 				{
 					"backtrace" : 6,
 					"path" : "/data/Project/Home_gateway/02_software/01_main_project1/1_core"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "/data/Project/Home_gateway/02_software/01_main_project1/1_core/thread"
 				},
 				{
 					"backtrace" : 6,
@@ -160,7 +164,8 @@
 				9,
 				10,
 				11,
-				12
+				12,
+				13
 			]
 		}
 	],
@@ -264,7 +269,8 @@
 				9,
 				10,
 				11,
-				12
+				12,
+				13
 			]
 		}
 	],
@@ -280,6 +286,12 @@
 			"backtrace" : 1,
 			"compileGroupIndex" : 0,
 			"path" : "1_core/main.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "1_core/thread/thread.c",
 			"sourceGroupIndex" : 0
 		},
 		{

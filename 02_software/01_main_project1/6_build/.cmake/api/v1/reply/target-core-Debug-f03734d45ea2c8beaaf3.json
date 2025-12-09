@@ -65,6 +65,10 @@
 				},
 				{
 					"backtrace" : 3,
+					"path" : "/data/Project/Home_gateway/02_software/01_main_project1/1_core/thread"
+				},
+				{
+					"backtrace" : 3,
 					"path" : "/data/Project/Home_gateway/02_software/01_main_project1/2_untils"
 				},
 				{

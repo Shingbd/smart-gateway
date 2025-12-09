@@ -2,7 +2,7 @@
 #define MQTT_ADAPTER_H
 
 #include "unified_converter.h"
-#include "../mqtt/mqtt_platform.h"
+#include "../mqtt/mqtt_client.h"
 
 #ifdef __cplusplus
 extern "C" {

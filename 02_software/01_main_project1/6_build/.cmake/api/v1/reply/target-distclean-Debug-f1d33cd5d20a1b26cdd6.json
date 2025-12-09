@@ -4,8 +4,7 @@
 	{
 		"commands" : 
 		[
-			"add_custom_target",
-			"add_dependencies"
+			"add_custom_target"
 		],
 		"files" : 
 		[
@@ -19,26 +18,13 @@
 			{
 				"command" : 0,
 				"file" : 0,
-				"line" : 145,
-				"parent" : 0
-			},
-			{
-				"command" : 1,
-				"file" : 0,
-				"line" : 160,
+				"line" : 137,
 				"parent" : 0
 			}
 		]
 	},
-	"dependencies" : 
-	[
-		{
-			"backtrace" : 2,
-			"id" : "home_gatway::@6890427a1f51a3e7e1df"
-		}
-	],
-	"id" : "deploy::@6890427a1f51a3e7e1df",
-	"name" : "deploy",
+	"id" : "distclean::@6890427a1f51a3e7e1df",
+	"name" : "distclean",
 	"paths" : 
 	{
 		"build" : ".",
@@ -66,13 +52,13 @@
 		{
 			"backtrace" : 1,
 			"isGenerated" : true,
-			"path" : "6_build/CMakeFiles/deploy",
+			"path" : "6_build/CMakeFiles/distclean",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 0,
 			"isGenerated" : true,
-			"path" : "6_build/CMakeFiles/deploy.rule",
+			"path" : "6_build/CMakeFiles/distclean.rule",
 			"sourceGroupIndex" : 1
 		}
 	],

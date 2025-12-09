@@ -2,7 +2,7 @@
 #include <stdlib.h>
 #include <unistd.h>
 #include <string.h>
-#include "mqtt_platform.h"
+#include "mqtt_client.h"
 #include <signal.h>
 #include "usart.h"
 #include <fcntl.h>

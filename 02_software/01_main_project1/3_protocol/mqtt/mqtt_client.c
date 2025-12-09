@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-#include "mqtt_platform.h"
+#include "mqtt_client.h"
 #include "MQTTAsync.h"
 #include "../../2_untils/log/log.h"
 
@@ -43,34 +43,34 @@ static void on_connect_success(void* context, MQTTAsync_successData* response) {
 
 static void on_connect_failure(void* context, MQTTAsync_failureData* response) {
     mqtt_async_impl_t* impl = (mqtt_async_impl_t*)context;
-    printf("MQTT连接失败，错误码: %d\n", response->code);
+    LOG_ERROR("MQTT连接失败，错误码: %d\n", response->code);
     update_state(impl, MQTT_STATE_ERROR);
 }
 
 // 断开连接回调函数
 static void on_disconnect_success(void* context, MQTTAsync_successData* response) {
     mqtt_async_impl_t* impl = (mqtt_async_impl_t*)context;
-    printf("MQTT断开连接成功\n");
+    LOG_INFO("MQTT断开连接成功\n");
     update_state(impl, MQTT_STATE_DISCONNECTED);
 }
 
 static void on_disconnect_failure(void* context, MQTTAsync_failureData* response) {
     mqtt_async_impl_t* impl = (mqtt_async_impl_t*)context;
-    printf("MQTT断开连接失败，错误码: %d\n", response->code);
+    LOG_ERROR("MQTT断开连接失败，错误码: %d\n", response->code);
     update_state(impl, MQTT_STATE_ERROR);
 }
 
 // 连接丢失回调函数
 static void on_connection_lost(void* context, char* cause) {
     mqtt_async_impl_t* impl = (mqtt_async_impl_t*)context;
-    printf("MQTT连接丢失\n");
+    LOG_ERROR("MQTT连接丢失\n");
     if (cause) {
-        printf("    原因: %s\n", cause);
+        LOG_TRACE("    原因: %s\n", cause);
     }
     update_state(impl, MQTT_STATE_DISCONNECTED);
     
     // 尝试重连
-    printf("正在重连...\n");
+    LOG_TRACE("正在重连...\n");
     update_state(impl, MQTT_STATE_CONNECTING);
     MQTTAsync_connectOptions conn_opts = MQTTAsync_connectOptions_initializer;
     conn_opts.keepAliveInterval = impl->config.keepalive_interval;
@@ -98,29 +98,29 @@ static int on_message_arrived(void* context, char* topicName, int topicLen, MQTT
 
 // 发布消息成功回调
 static void on_publish_success(void* context, MQTTAsync_successData* response) {
-    printf("MQTT消息发布成功，令牌: %d\n", response->token);
+    LOG_INFO("MQTT消息发布成功，令牌: %d\n", response->token);
 }
 
 static void on_publish_failure(void* context, MQTTAsync_failureData* response) {
-    printf("MQTT消息发布失败，令牌: %d, 错误码: %d\n", response->token, response->code);
+    LOG_INFO("MQTT消息发布失败，令牌: %d, 错误码: %d\n", response->token, response->code);
 }
 
 // 订阅成功回调
 static void on_subscribe_success(void* context, MQTTAsync_successData* response) {
-    printf("MQTT订阅成功\n");
+    LOG_INFO("MQTT订阅成功\n");
 }
 
 static void on_subscribe_failure(void* context, MQTTAsync_failureData* response) {
-    printf("MQTT订阅失败，错误码: %d\n", response->code);
+    LOG_INFO("MQTT订阅失败，错误码: %d\n", response->code);
 }
 
 // 取消订阅成功回调
 static void on_unsubscribe_success(void* context, MQTTAsync_successData* response) {
-    printf("MQTT取消订阅成功\n");
+    LOG_INFO("MQTT取消订阅成功\n");
 }
 
 static void on_unsubscribe_failure(void* context, MQTTAsync_failureData* response) {
-    printf("MQTT取消订阅失败，错误码: %d\n", response->code);
+    LOG_INFO("MQTT取消订阅失败，错误码: %d\n", response->code);
 }
 
 // 初始化函数实现
@@ -146,7 +146,7 @@ static int mqtt_async_init(void* instance, const mqtt_config_t* config) {
     rc = MQTTAsync_create(&impl->client, impl->config.broker_address, 
                          impl->config.client_id, MQTTCLIENT_PERSISTENCE_NONE, NULL);
     if (rc != MQTTASYNC_SUCCESS) {
-        printf("创建MQTT客户端失败，返回码: %d\n", rc);
+        LOG_ERROR("创建MQTT客户端失败，返回码: %d\n", rc);
         return rc;
     }
     
@@ -154,7 +154,7 @@ static int mqtt_async_init(void* instance, const mqtt_config_t* config) {
     rc = MQTTAsync_setCallbacks(impl->client, impl, on_connection_lost, 
                                on_message_arrived, NULL);
     if (rc != MQTTASYNC_SUCCESS) {
-        printf("设置MQTT回调失败，返回码: %d\n", rc);
+        LOG_ERROR("设置MQTT回调失败，返回码: %d\n", rc);
         MQTTAsync_destroy(&impl->client);
         return rc;
     }
@@ -197,7 +197,7 @@ static int mqtt_async_connect(void* instance) {
     // 发起连接
     rc = MQTTAsync_connect(impl->client, &conn_opts);
     if (rc != MQTTASYNC_SUCCESS) {
-        printf("连接MQTT代理失败，返回码: %d\n", rc);
+        LOG_ERROR("连接MQTT代理失败，返回码: %d\n", rc);
         update_state(impl, MQTT_STATE_ERROR);
         return rc;
     }

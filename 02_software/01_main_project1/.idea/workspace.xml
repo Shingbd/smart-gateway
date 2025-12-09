@@ -17,14 +17,14 @@
   </component>
   <component name="CMakeRunConfigurationManager">
     <generated>
-      <config projectName="home_gatway" targetName="core" />
+      <config projectName="home_gatway" targetName="build-and-deploy" />
+      <config projectName="home_gatway" targetName="driver" />
       <config projectName="home_gatway" targetName="deploy" />
       <config projectName="home_gatway" targetName="protocol" />
-      <config projectName="home_gatway" targetName="build-and-deploy" />
-      <config projectName="home_gatway" targetName="home_gatway" />
-      <config projectName="home_gatway" targetName="distclean" />
-      <config projectName="home_gatway" targetName="driver" />
       <config projectName="home_gatway" targetName="utils" />
+      <config projectName="home_gatway" targetName="core" />
+      <config projectName="home_gatway" targetName="distclean" />
+      <config projectName="home_gatway" targetName="home_gatway" />
     </generated>
   </component>
   <component name="CMakeSettings">
@@ -34,11 +34,44 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="4dfbe5b3-21d6-496f-83eb-0f3a8cfb15bd" name="更改" comment="">
+      <change afterPath="$PROJECT_DIR$/1_core/thread/thread.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/1_core/thread/thread.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/01_main_project1.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/01_main_project1.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/1_core/device/device_manage.c" beforeDir="false" afterPath="$PROJECT_DIR$/1_core/device/device_manage.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/1_core/main.c" beforeDir="false" afterPath="$PROJECT_DIR$/1_core/main.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/3_protocol/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/3_protocol/CMakeLists.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/3_protocol/converter/mqtt_adapter.c" beforeDir="false" afterPath="$PROJECT_DIR$/3_protocol/converter/mqtt_adapter.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/3_protocol/converter/mqtt_adapter.h" beforeDir="false" afterPath="$PROJECT_DIR$/3_protocol/converter/mqtt_adapter.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/3_protocol/mqtt/mqtt_platform.c" beforeDir="false" afterPath="$PROJECT_DIR$/3_protocol/mqtt/mqtt_client.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/3_protocol/mqtt/mqtt_platform.h" beforeDir="false" afterPath="$PROJECT_DIR$/3_protocol/mqtt/mqtt_client.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/.cmake/api/v1/reply/cache-v2-4c6c1ae72498d127fd0c.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/.cmake/api/v1/reply/cmakeFiles-v1-00bf0ce1b5d47f55c5c9.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/.cmake/api/v1/reply/codemodel-v2-4dcd55309280f8850c34.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/.cmake/api/v1/reply/directory-.-Debug-1edef6dfebd82d7cd725.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/.cmake/api/v1/reply/index-2025-12-08T04-08-00-0891.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/.cmake/api/v1/reply/target-build-and-deploy-Debug-309cae113d3b21e85d9a.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/.cmake/api/v1/reply/target-core-Debug-a4a68ecffa916069cfcd.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/.cmake/api/v1/reply/target-deploy-Debug-90fdbbcbf79f48cacbb6.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/.cmake/api/v1/reply/target-distclean-Debug-0232ecb161e4037d4c37.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/.cmake/api/v1/reply/target-driver-Debug-a2e3562be69e6665181c.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/.cmake/api/v1/reply/target-home_gatway-Debug-9400209469606b42c36e.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/.cmake/api/v1/reply/target-protocol-Debug-b8b70eaa023721fe0f98.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/.cmake/api/v1/reply/target-utils-Debug-7898ac53e728a4b4a191.json" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/6_build/.ninja_deps" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/.ninja_deps" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/6_build/.ninja_log" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/.ninja_log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/1_core/main.c.o" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/home_gatway.dir/1_core/main.c.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/CMakeCache.txt" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeCache.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/4.0.2/CMakeCCompiler.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/4.0.2/CMakeDetermineCompilerABI_C.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/4.0.2/CMakeSystem.cmake" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/4.0.2/CompilerIdC/CMakeCCompilerId.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/4.0.2/CompilerIdC/a.out" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/CMakeConfigureLog.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/CMakeConfigureLog.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/clion-Debug-log.txt" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/clion-Debug-log.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/clion-environment.txt" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/clion-environment.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/CMakeFiles/rules.ninja" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/CMakeFiles/rules.ninja" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/6_build/build.ninja" beforeDir="false" afterPath="$PROJECT_DIR$/6_build/build.ninja" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CMakeLists.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -59,10 +92,10 @@
     <setting file="file://$PROJECT_DIR$/2_untils/log/log.h" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/3_protocol/modbus/modbus_app.c" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/3_protocol/modbus/modbus_app.h" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/5_lib/libmodbus-aarch64/include/modbus/modbus.h" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock:///dummy.cpp" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock:///dummy.cpp" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock:///dummy.cpp" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/5_lib/libmodbus-aarch64/include/modbus/modbus.h" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="MacroExpansionManager">
+    <option name="directoryName" value="QzbZFejD" />
   </component>
   <component name="ProjectApplicationVersion">
     <option name="ide" value="CLion" />
@@ -90,6 +123,7 @@
     "RunOnceActivity.cidr.known.project.marker": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "RunOnceActivity.west.config.association.type.startup.service": "true",
     "cf.first.check.clang-format": "false",
     "cidr.known.project.marker": "true",
@@ -107,6 +141,7 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/1_core/thread" />
       <recent name="$PROJECT_DIR$/docs" />
     </key>
   </component>
@@ -166,13 +201,13 @@
     </configuration>
     <list>
       <item itemvalue="CMake 应用程序.build-and-deploy" />
+      <item itemvalue="CMake 应用程序.core" />
       <item itemvalue="CMake 应用程序.deploy" />
       <item itemvalue="CMake 应用程序.distclean" />
-      <item itemvalue="CMake 应用程序.home_gatway" />
-      <item itemvalue="CMake 应用程序.core" />
-      <item itemvalue="CMake 应用程序.utils" />
-      <item itemvalue="CMake 应用程序.protocol" />
       <item itemvalue="CMake 应用程序.driver" />
+      <item itemvalue="CMake 应用程序.home_gatway" />
+      <item itemvalue="CMake 应用程序.protocol" />
+      <item itemvalue="CMake 应用程序.utils" />
       <item itemvalue="远程 GDB 服务器.tspi" />
     </list>
   </component>
@@ -192,6 +227,8 @@
       <workItem from="1764679170020" duration="10000" />
       <workItem from="1764679591891" duration="83000" />
       <workItem from="1764679695285" duration="95000" />
+      <workItem from="1765200662744" duration="24000" />
+      <workItem from="1765250741506" duration="1869000" />
     </task>
     <servers />
   </component>

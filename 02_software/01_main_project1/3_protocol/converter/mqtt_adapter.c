@@ -5,7 +5,7 @@
 #include <time.h>
 #include <cJSON.h>
 #include "log.h"
-#include "mqtt_platform.h"
+#include "mqtt_client.h"
 
 // 内部函数声明
 static conversion_result_t parse_switch_json(const char* payload, unified_device_data_t* data);

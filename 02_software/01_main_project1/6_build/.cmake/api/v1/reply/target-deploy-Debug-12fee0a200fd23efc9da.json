@@ -4,7 +4,8 @@
 	{
 		"commands" : 
 		[
-			"add_custom_target"
+			"add_custom_target",
+			"add_dependencies"
 		],
 		"files" : 
 		[
@@ -18,13 +19,26 @@
 			{
 				"command" : 0,
 				"file" : 0,
-				"line" : 152,
+				"line" : 146,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 161,
 				"parent" : 0
 			}
 		]
 	},
-	"id" : "build-and-deploy::@6890427a1f51a3e7e1df",
-	"name" : "build-and-deploy",
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "home_gatway::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "deploy::@6890427a1f51a3e7e1df",
+	"name" : "deploy",
 	"paths" : 
 	{
 		"build" : ".",
@@ -52,13 +66,13 @@
 		{
 			"backtrace" : 1,
 			"isGenerated" : true,
-			"path" : "6_build/CMakeFiles/build-and-deploy",
+			"path" : "6_build/CMakeFiles/deploy",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 0,
 			"isGenerated" : true,
-			"path" : "6_build/CMakeFiles/build-and-deploy.rule",
+			"path" : "6_build/CMakeFiles/deploy.rule",
 			"sourceGroupIndex" : 1
 		}
 	],
