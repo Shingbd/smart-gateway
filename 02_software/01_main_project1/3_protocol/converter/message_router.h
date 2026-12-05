@@ -65,12 +65,21 @@ typedef struct {
     } params;
 } route_condition_t;
 
+// 令牌桶限流器状态（按路由规则独立维护）
+typedef struct {
+    double tokens;                  // 当前可用令牌数
+    double capacity;                // 桶容量（最大突发量 burst）
+    double refill_rate;             // 令牌补给速率（令牌/秒，由 max_rate / 60.0 换算）
+    uint64_t last_refill_ns;        // 上次补给的单调时钟时间戳（CLOCK_MONOTONIC，纳秒）
+    bool initialized;               // 是否已初始化
+} route_token_bucket_t;
+
 // 消息路由规则
 typedef struct {
     uint32_t rule_id;               // 规则ID
     char name[64];                  // 规则名称
     route_type_t type;              // 路由类型
-    route_priority_t priority;      // 优先级
+    route_priority_t priority;      // 优先级（数值越大越高：CRITICAL > HIGH > NORMAL > LOW）
 
     // 源条件
     protocol_type_t src_protocol;   // 源协议类型
@@ -93,24 +102,31 @@ typedef struct {
 
     // 控制参数
     bool enabled;                   // 是否启用
-    bool bidirectional;            // 是否双向
-    uint32_t max_rate;             // 最大速率（次/分钟，0=无限制）
-    uint32_t delay_ms;             // 延迟时间（毫秒）
+    bool bidirectional;             // 是否双向
+    uint32_t max_rate;              // 最大速率（次/分钟，0=无限制）
+    uint32_t rate_burst;            // 令牌桶突发容量（0=默认等于max_rate）
+    uint32_t delay_ms;              // 延迟时间（毫秒）
+
+    // 令牌桶运行态（内部维护，由 router->queue_mutex 保护）
+    route_token_bucket_t rate_limiter;
 
     // 统计信息
-    uint32_t match_count;          // 匹配次数
-    uint32_t forward_count;        // 转发次数
-    uint32_t error_count;          // 错误次数
-    uint32_t last_match_time;      // 最后匹配时间
+    uint32_t match_count;           // 匹配次数
+    uint32_t forward_count;         // 转发次数
+    uint32_t error_count;           // 错误次数
+    uint32_t rate_limited_count;    // 触发限流拒绝次数
+    uint32_t last_match_time;       // 最后匹配时间
 } message_route_rule_t;
 
 // 消息队列项
 typedef struct message_queue_item {
-    unified_device_data_t data;    // 统一设备数据
-    message_route_rule_t* rule;    // 匹配的规则
-    uint32_t timestamp;            // 时间戳
-    uint32_t retry_count;          // 重试次数
-    struct message_queue_item* next; // 下一个项
+    unified_device_data_t data;     // 统一设备数据
+    message_route_rule_t* rule;     // 匹配的规则
+    uint32_t rule_id;               // 匹配的规则ID快照
+    route_priority_t priority;      // 入队优先级快照（数值越大越高）
+    uint64_t seq;                   // 单调递增入队序号（同优先级保持 FIFO）
+    uint32_t timestamp;             // 时间戳
+    uint32_t retry_count;           // 重试次数
 } message_queue_item_t;
 
 // 消息路由器上下文
@@ -119,23 +135,25 @@ typedef struct {
     message_route_rule_t* rules;     // 路由规则
     size_t rule_count;               // 规则数量
 
-    // 消息队列
-    message_queue_item_t* queue_head; // 队列头
-    message_queue_item_t* queue_tail; // 队列尾
-    size_t queue_size;              // 队列大小
-    size_t max_queue_size;          // 最大队列大小
+    // 优先级消息队列（二叉大顶堆：priority 降序，同优先级 seq 升序 FIFO）
+    message_queue_item_t** heap;     // 二叉堆数组（0-based）
+    size_t heap_capacity;            // 堆数组已分配容量
+    size_t queue_size;               // 当前队列大小
+    size_t max_queue_size;           // 最大队列大小（满则拒绝入队）
+    uint64_t next_seq;               // 单调递增入队序号
 
     // 线程和同步
-    pthread_t worker_thread;        // 工作线程
-    pthread_mutex_t queue_mutex;    // 队列互斥锁
-    pthread_cond_t queue_cond;      // 队列条件变量
-    volatile bool running;          // 运行标志
+    pthread_t worker_thread;         // 工作线程
+    pthread_mutex_t queue_mutex;     // 队列与规则互斥锁
+    pthread_cond_t queue_cond;       // 队列条件变量
+    volatile bool running;           // 运行标志
 
     // 统计信息
-    uint32_t total_messages;        // 总消息数
-    uint32_t routed_messages;       // 已路由消息数
-    uint32_t dropped_messages;      // 丢弃消息数
-    uint32_t queue_overflows;       // 队列溢出次数
+    uint32_t total_messages;         // 总消息数
+    uint32_t routed_messages;        // 已路由消息数
+    uint32_t dropped_messages;       // 丢弃消息数
+    uint32_t queue_overflows;        // 队列溢出次数
+    uint32_t rate_limited_messages;  // 限流拒绝总次数
 } message_router_t;
 
 // 消息路由器生命周期
@@ -143,6 +161,10 @@ conversion_result_t message_router_create(message_router_t** router,
                                          protocol_converter_t* converter);
 
 void message_router_destroy(message_router_t* router);
+
+conversion_result_t router_start(message_router_t* router);
+
+void router_stop(message_router_t* router);
 
 // 路由规则管理
 conversion_result_t router_add_rule(message_router_t* router,
@@ -202,8 +224,8 @@ bool router_match_time_condition(const route_condition_t* condition);
 bool router_match_state_change(const route_condition_t* condition,
                               const unified_device_data_t* data);
 
-// 速率限制
-bool router_check_rate_limit(const message_route_rule_t* rule);
+// 速率限制（令牌桶；并发调用需持有 router->queue_mutex）
+bool router_check_rate_limit(message_route_rule_t* rule);
 
 // 规则加载和保存
 conversion_result_t router_load_rules_from_file(message_router_t* router,
