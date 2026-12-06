@@ -8,7 +8,11 @@
 
 #include <stdint.h>
 #include <stdbool.h>
+#include <pthread.h>
 #include "list.h"
+
+#define DEVICE_UNIQUE_ID_MAX_LEN   64
+#define DEVICE_TOPIC_MAX_LEN       64
 
 // 设备类型枚举
 typedef enum {
@@ -65,6 +69,9 @@ typedef struct {
     uint8_t group;             // 设备分组
     device_state_t state;      // 设备状态
     uint32_t timestamp;        // 最后更新时间
+    char unique_id[DEVICE_UNIQUE_ID_MAX_LEN];   // 外部发现唯一标识（如 HA MQTT Discovery unique_id）
+    char state_topic[DEVICE_TOPIC_MAX_LEN];     // 状态主题（可选，MQTT stat_t）
+    char command_topic[DEVICE_TOPIC_MAX_LEN];   // 控制主题（可选，MQTT cmd_t）
 
     // 设备参数联合体
     union {
@@ -78,6 +85,7 @@ typedef struct {
 typedef struct {
     list_t *device_list;       // 设备列表
     uint32_t next_device_id;   // 下一个设备ID
+    pthread_mutex_t lock;      // 设备表互斥锁（与现网协议层风格一致，保护并发查询与发现注册）
 } device_manager_t;
 
 // 设备管理接口函数声明
@@ -125,5 +133,24 @@ device_error_t device_manager_check_device(device_manager_t *manager, uint32_t d
 
 // 批量状态检查
 device_error_t device_manager_check_all(device_manager_t *manager);
+
+// 发现设备幂等注册/更新：同 unique_id（或同非零 id）原地更新元数据与在线状态，不重复建节点
+device_error_t device_manager_upsert_discovered(device_manager_t *manager,
+                                                const device_info_t *device,
+                                                uint32_t *out_device_id,
+                                                bool *out_created);
+
+// 按 unique_id 查找设备（线程安全，拷贝快照到 out_device）
+device_error_t device_manager_find_by_unique_id(device_manager_t *manager,
+                                                const char *unique_id,
+                                                device_info_t *out_device);
+
+// 按 unique_id 显式更新设备状态（如 LWT 或 HA 空 config 清除）
+device_error_t device_manager_set_state_by_unique_id(device_manager_t *manager,
+                                                     const char *unique_id,
+                                                     device_state_t state);
+
+// 获取当前设备总数
+device_error_t device_manager_count(device_manager_t *manager, uint32_t *count);
 
 #endif //HOME_GATWAY_DEVICE_MANAGE_H

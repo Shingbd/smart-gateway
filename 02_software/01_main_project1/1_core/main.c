@@ -3,6 +3,8 @@
 #include <unistd.h>
 #include <string.h>
 #include "mqtt_client.h"
+#include "device_manage.h"
+#include "mqtt_discovery.h"
 #include <signal.h>
 #include "usart.h"
 #include <fcntl.h>
@@ -12,6 +14,8 @@
 
 // 静态全局上下文，用于在信号处理函数中安全访问资源
 static volatile sig_atomic_t g_exit_flag = 0;  // 简化为全局变量避免内存对齐问题
+static device_manager_t *g_device_manager = NULL;
+static mqtt_discovery_t g_mqtt_discovery;
 
 
 
@@ -37,15 +41,54 @@ void mqtt_state_change_handler(mqtt_state_t state, void* context) {
     }
 }
 
-// 简单的MQTT消息回调处理
-void mqtt_message_received_handler(const char* topic, const void* payload, size_t payload_len, void* context) {
-    LOG_INFO("收到消息 - 主题: %s", topic);
-    LOG_INFO("消息内容: %.*s", (int)payload_len, (const char*)payload);
+// 简单的MQTT消息回调处理（发现消息在回调内仅做轻量解析并幂等入表，无慢I/O）
+void mqtt_message_received_handler(const char* topic, const char* payload, int payload_len, void* context) {
+    mqtt_discovery_t *discovery = (mqtt_discovery_t *)context;
+    if (discovery != NULL && topic != NULL && payload_len >= 0) {
+        uint32_t dev_id = 0;
+        bool created = false;
+        mqtt_discovery_result_t res = mqtt_discovery_handle_message(
+            discovery, topic, payload, (size_t)payload_len, &dev_id, &created);
+        if (res == MQTT_DISCOVERY_OK) {
+            LOG_INFO("MQTT设备发现%s - topic=%s, device_id=%u",
+                     created ? "新入表" : "去重更新", topic, dev_id);
+            return;
+        }
+        if (res == MQTT_DISCOVERY_REMOVED) {
+            LOG_INFO("MQTT设备发现清除(离线) - topic=%s", topic);
+            return;
+        }
+        if (res != MQTT_DISCOVERY_IGNORED) {
+            LOG_WARN("MQTT设备发现消息解析失败 - topic=%s, reason=%s",
+                     topic, mqtt_discovery_result_to_string(res));
+            return;
+        }
+    }
+
+    LOG_INFO("收到消息 - 主题: %s", topic ? topic : "(null)");
+    if (payload != NULL && payload_len > 0) {
+        LOG_INFO("消息内容: %.*s", payload_len, payload);
+    }
 }
 
 int main(int argc, char const *argv[])
 {
 
+
+    // 初始化设备管理器与 MQTT 约定层自动发现模块（默认开启，前缀 homeassistant）
+    g_device_manager = (device_manager_t *)malloc(sizeof(device_manager_t));
+    if (g_device_manager == NULL || device_manager_init(g_device_manager) != DEVICE_OK) {
+        fprintf(stderr, "Failed to initialize device manager\n");
+        free(g_device_manager);
+        g_device_manager = NULL;
+        return -1;
+    }
+    if (mqtt_discovery_init(&g_mqtt_discovery, g_device_manager, NULL) != MQTT_DISCOVERY_OK) {
+        fprintf(stderr, "Failed to initialize MQTT discovery\n");
+        device_manager_destroy(g_device_manager);
+        g_device_manager = NULL;
+        return -1;
+    }
 
     pthread_t mqtt_tid;
     int mqtt_ret = pthread_create(&mqtt_tid, NULL, mqtt_service, NULL);
@@ -99,6 +142,13 @@ int main(int argc, char const *argv[])
         sleep(1);  // 减少CPU使用率
     }
     LOG_INFO("收到退出信号，主循环结束");
+    if (mqtt_ret == 0) {
+        pthread_join(mqtt_tid, NULL);
+    }
+    if (g_device_manager != NULL) {
+        device_manager_destroy(g_device_manager);
+        g_device_manager = NULL;
+    }
     log_system_cleanup();
     sleep(2);
     LOG_INFO("主线程退出");
@@ -119,7 +169,7 @@ static void *mqtt_service(void *arg) {
         return NULL;
     }
     
-    client->interface->set_message_callback(client->instance, mqtt_message_received_handler, NULL);
+    client->interface->set_message_callback(client->instance, mqtt_message_received_handler, &g_mqtt_discovery);
     client->interface->set_state_callback(client->instance, mqtt_state_change_handler, NULL);
     if (client->interface->connect(client->instance) != 0) {
         LOG_ERROR("MQTT连接失败");
@@ -128,9 +178,13 @@ static void *mqtt_service(void *arg) {
         return NULL;
     }
     sleep(2); // 等待连接稳定
-    // 订阅主题
+    // 订阅业务主题
     if (client->interface->subscribe(client->instance, "tspi0", 1) != 0) {
         LOG_ERROR("订阅主题失败");
+    }
+    // 订阅 Home Assistant MQTT Discovery 主题（默认 homeassistant/+/+/config）
+    if (mqtt_discovery_subscribe(&g_mqtt_discovery, client) != MQTT_DISCOVERY_OK) {
+        LOG_WARN("订阅MQTT设备发现主题失败");
     }
     
     // 主循环
