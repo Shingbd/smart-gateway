@@ -11,7 +11,7 @@
  * size: 链表中每个节点存储数据的大小
  * return: 返回创建好的链表指针，创建失败返回NULL
  */
-list_t *list_init(uint8_t size)
+list_t *list_init(size_t size)
 {
     list_t *list = (list_t *)malloc(sizeof(list_t));
     if (list == NULL) {
@@ -36,7 +36,7 @@ void list_print(list_t *list){
         // 根据元素大小打印数据
         if(list->size > 0){
             printf("[");
-            for(uint8_t i = 0; i < list->size; i++){
+            for(size_t i = 0; i < list->size; i++){
                 LOG_DEBUG("%u", curnode->data[i]);
                 if(i < list->size - 1) LOG_DEBUG(", ");
             }
@@ -66,7 +66,7 @@ void list_clear(list_t *list){
  * data: 节点存储的数据
  * return: 返回创建好的节点指针，创建失败返回NULL
  */
-list_node_t *list_node_creat(const void *data, uint8_t size){
+list_node_t *list_node_creat(const void *data, size_t size){
     list_node_t *newnode = malloc(sizeof(list_node_t) + size);
     if (newnode == NULL) {
         return NULL;

@@ -26,8 +26,8 @@ typedef struct list{
 
 void list_print(list_t *list);
 void list_clear(list_t *list);
-list_t *list_init(uint8_t size);
-list_node_t *list_node_creat(const void *data, uint8_t size);
+list_t *list_init(size_t size);
+list_node_t *list_node_creat(const void *data, size_t size);
 uint8_t list_tail_insert(list_t *list, list_node_t *newnode);
 uint8_t list_head_insert(list_t *list, list_node_t *newnode);
 uint8_t list_posInsert_after(list_t *list, list_node_t *pos, list_node_t *newnode);
