@@ -1,0 +1,18 @@
+//
+// Created by sky on 2025/11/28.
+//
+
+#ifndef HOME_GATWAY_PLATFORM_LINUX_H
+#define HOME_GATWAY_PLATFORM_LINUX_H
+
+#include "log.h"
+#include <pthread.h>
+#include <semaphore.h>
+#include <stdatomic.h>
+#include <unistd.h>
+#include <sys/time.h>
+
+int platform_linux_init(void);
+const platform_interface_t* get_linux_platform_interface(void);
+
+#endif //HOME_GATWAY_PLATFORM_LINUX_H

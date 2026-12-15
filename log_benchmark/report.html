@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>日志系统提取与基准测试报告</title>
+<style>
+  :root {
+    --bg: #0d1117;
+    --card: #161b22;
+    --border: #30363d;
+    --text: #c9d1d9;
+    --muted: #8b949e;
+    --accent: #58a6ff;
+    --green: #3fb950;
+    --red: #f85149;
+    --orange: #d2991d;
+    --purple: #bc8cff;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, monospace;
+    background: var(--bg); color: var(--text); line-height: 1.6;
+    padding: 2rem; max-width: 960px; margin: 0 auto;
+  }
+  h1 { font-size: 1.8rem; margin-bottom: .5rem; color: #fff; }
+  h2 { font-size: 1.3rem; margin: 2rem 0 1rem; padding-bottom: .4rem; border-bottom: 1px solid var(--border); }
+  h3 { font-size: 1rem; margin: 1.2rem 0 .6rem; color: var(--accent); }
+  .subtitle { color: var(--muted); margin-bottom: 1.5rem; }
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 8px;
+    padding: 1.2rem 1.5rem; margin: 1rem 0;
+  }
+  table { width: 100%; border-collapse: collapse; margin: .8rem 0; }
+  th, td { text-align: left; padding: .5rem .8rem; border-bottom: 1px solid var(--border); font-size: .9rem; }
+  th { color: var(--muted); font-weight: 600; }
+  code {
+    background: #1c2129; color: var(--accent); padding: .15em .4em;
+    border-radius: 4px; font-size: .85em;
+  }
+  pre {
+    background: #1c2129; color: var(--text); padding: 1rem 1.2rem;
+    border-radius: 6px; overflow-x: auto; font-size: .85rem; line-height: 1.5;
+    border: 1px solid var(--border); margin: .5rem 0;
+  }
+  .tag { font-size: .75rem; padding: .15em .5em; border-radius: 10px; font-weight: 600; }
+  .tag-bug { background: rgba(248,81,73,.15); color: var(--red); }
+  .tag-fix { background: rgba(63,185,80,.15); color: var(--green); }
+  .tag-files { background: rgba(88,166,255,.15); color: var(--accent); }
+  .tag-perf { background: rgba(188,140,255,.15); color: var(--purple); }
+  .metric { font-size: 2rem; font-weight: 700; color: var(--green); }
+  .metric-label { color: var(--muted); font-size: .8rem; }
+  ul, ol { padding-left: 1.5rem; margin: .5rem 0; }
+  li { margin: .25rem 0; }
+</style>
+</head>
+<body>
+
+<h1>高性能日志系统 — 提取 &amp; 基准测试</h1>
+<p class="subtitle">从 Smart Gateway 项目提取日志子系统，独立编译运行，测试写入吞吐量</p>
+
+<!-- ────────── Overview ────────── -->
+<h2>1. 项目概述</h2>
+<div class="card">
+  <table>
+    <tr><th>提取源</th><td><code>02_software/01_main_project1/2_untils/log/</code></td></tr>
+    <tr><th>目标目录</th><td><code>log_benchmark/</code></td></tr>
+    <tr><th>日志架构</th><td>无锁环形缓冲区 (CAS) + 异步写入线程 + 批量冲刷</td></tr>
+    <tr><th>平台</th><td>Ubuntu ARM64 / GCC C11 + pthread</td></tr>
+    <tr><th>测试目标</th><td>8线程并发写入 10 秒，统计每秒吞吐量 &amp; 文件输出</td></tr>
+  </table>
+</div>
+
+<!-- ────────── File Table ────────── -->
+<h2>2. 文件结构</h2>
+<div class="card">
+  <table>
+    <thead><tr><th>文件</th><th>行数</th><th>来源</th><th>说明</th></tr></thead>
+    <tbody>
+      <tr><td><code>log.h</code></td><td>248</td><td>原项目复制</td><td>日志 API 头文件 — 结构体、宏、接口声明</td></tr>
+      <tr><td><code>log.c</code></td><td>380</td><td>原项目复制</td><td>核心实现 — 环形缓冲区、异步写入、文件轮转</td></tr>
+      <tr><td><code>platform_linux.h</code></td><td>21</td><td>原项目复制</td><td>Linux 平台抽象头文件</td></tr>
+      <tr><td><code>platform_linux.c</code></td><td>208</td><td>原项目复制</td><td>Linux 平台接口实现 (pthread/原子/文件)</td></tr>
+      <tr><td><code>benchmark.c</code></td><td>145</td><td><span class="tag tag-files">新建</span></td><td>吞吐量基准测试程序</td></tr>
+      <tr><td><code>Makefile</code></td><td>12</td><td><span class="tag tag-files">新建</span></td><td>GCC 编译配置</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ────────── Change Log ────────── -->
+<h2>3. 代码修改日志</h2>
+
+<h3>3.1 修复 <code>pthread_mutex_t</code> 内存溢出 <span class="tag tag-bug">P0 崩溃</span></h3>
+<div class="card">
+  <p><strong>症状：</strong>warmup 阶段崩溃 — <code>pthread_mutex_lock Assertion 'mutex->__data.__owner == 0' failed</code></p>
+  <p><strong>根因：</strong></p>
+  <ul>
+    <li><code>mutex_handle_t</code> 定义为 <code>void*</code>，仅 <strong>8 字节</strong></li>
+    <li>Linux ARM64 上 <code>pthread_mutex_t</code> 需要 <strong>48 字节</strong></li>
+    <li><code>pthread_mutex_init</code> 写入 48 字节到仅 8 字节的空间，<strong>溢出覆盖</strong>了相邻字段 <code>write_sem</code>、<code>running</code>、<code>total_logs</code></li>
+  </ul>
+  <p><strong>修复：</strong></p>
+  <pre>// log.h — 修改前
+thread_handle_t writer_thread;
+mutex_handle_t file_mutex;    // void* — 8 字节, 不够
+sem_t write_sem;
+
+// log.h — 修改后
+thread_handle_t writer_thread;
+pthread_mutex_t file_mutex;   // 直接使用 pthread_mutex_t (48 字节)
+sem_t write_sem;</pre>
+  <p>同时将 <code>log.c</code> 中所有 <code>platform->mutex.lock/unlock/init/destroy</code> 替换为直接调用：</p>
+  <pre>pthread_mutex_lock(&ctx->file_mutex);
+pthread_mutex_unlock(&ctx->file_mutex);
+pthread_mutex_init(&g_log_ctx->file_mutex, NULL);
+pthread_mutex_destroy(&g_log_ctx->file_mutex);</pre>
+</div>
+
+<h3>3.2 修复 <code>log_system_cleanup</code> 顺序 <span class="tag tag-fix">逻辑错误</span></h3>
+<div class="card">
+  <p><strong>问题：</strong>原代码先 <code>log_flush_buffer()</code> 再 <code>thread.join()</code>，导致 writer 线程与 flush 同时竞争环形缓冲区 pop 操作，触发数据竞争（环形缓冲区仅支持单消费者）。</p>
+  <p><strong>修复后流程：</strong></p>
+  <pre>running = false → semaphore.post → thread.join → log_flush_buffer → 释放资源</pre>
+  <p><em>先安全停止 writer 线程，再同步排干缓冲区，避免竞争。</em></p>
+</div>
+
+<h3>3.3 修复 <code>log_flush_buffer</code> 1000 条限制 <span class="tag tag-fix">flush 不完整</span></h3>
+<div class="card">
+  <p><strong>问题：</strong>原代码 <code>max_process = 1000</code> 硬限制，测试产生千万级日志时仅排干 1000 条，文件几乎为空。</p>
+  <pre>// log.c — 修改前
+const int max_process = 1000;
+while (processed < max_process && ring_buffer_pop(…) == 0) { … }
+
+// log.c — 修改后
+while (ring_buffer_pop(g_log_ctx->buffer, &entry) == 0) { … }</pre>
+</div>
+
+<h3>3.4 benchmark.c 清理流程简化</h3>
+<div class="card">
+  <p><strong>问题：</strong>原代码在 <code>benchmark.c</code> 手动设置 <code>running=false</code>、<code>sem_post</code>、<code>thread_join</code> 后再调用 <code>log_system_cleanup()</code>，导致 <strong>双重 pthread_join</strong>（undefined behavior）。</p>
+  <p><strong>修复：</strong><code>log_system_cleanup()</code> 自行处理全流程，benchmark 仅调用一次。</p>
+  <p><strong>新增：</strong>文件输出统计 — 使用 <code>stat()</code> 读取文件大小和条目数。</p>
+</div>
+
+<h3>3.5 macOS 平台兼容修复</h3>
+<div class="card">
+  <table>
+    <tr><td><code>pthread_setname_np</code></td><td>macOS 仅接受 1 个参数</td></tr>
+    <tr><td><code>pthread_t → uint32_t</code></td><td>增加 <code>uintptr_t</code> 中间转换</td></tr>
+    <tr><td><code>_Atomic</code> 类型</td><td>volatile 字段改为 <code>volatile _Atomic uint32_t</code></td></tr>
+    <tr><td><code>sem_init/destroy</code></td><td>macOS deprecated 警告（仅警告，不影响）</td></tr>
+  </table>
+</div>
+
+<!-- ────────── Debug Steps ────────── -->
+<h2>4. 崩溃排查步骤</h2>
+
+<div class="card">
+  <h3>Step 1 — 解读崩溃信息</h3>
+  <pre>benchmark: pthread_mutex_lock.c:94: ___pthread_mutex_lock:
+Assertion `mutex->__data.__owner == 0' failed.</pre>
+  <table>
+    <tr><th>结论</th><td>mutex 的 <code>__owner</code> 字段为 0，但 glibc 断言要求该值 ≠ 0（表示已被当前线程持有）</td></tr>
+    <tr><th>推测</th><td>mutex 内部数据结构已损坏，可能是内存越界写入导致</td></tr>
+  </table>
+</div>
+
+<div class="card">
+  <h3>Step 2 — 定位崩溃场景</h3>
+  <p>崩溃发生在 <strong>warmup 阶段</strong>，不是在清理流程。说明问题出在正常运行时的文件写入路径。</p>
+  <p>检查调用链：</p>
+  <pre>writer 线程 → write_to_file() → pthread_mutex_lock(&file_mutex) → 崩溃</pre>
+  <p>writer 线程是单消费者，不会重复获取同一把锁 <br>→ 结论：<strong>mutex 本身已损坏，而非逻辑上的重入</strong>。</p>
+</div>
+
+<div class="card">
+  <h3>Step 3 — 怀疑内存越界</h3>
+  <p><strong>检查方法：</strong>对比类型大小。</p>
+  <pre>// terminal 验证
+$ echo '#include &lt;pthread.h&gt;
+#include &lt;stdio.h&gt;
+int main(){ printf("size=%zu\\n", sizeof(pthread_mutex_t)); }' | gcc -xc - && ./a.out
+
+// 输出: size=48  (不同平台可能不同)</pre>
+  <table>
+    <tr><th>字段</th><th>类型</th><th>预期大小</th></tr>
+    <tr><td><code>file_mutex</code></td><td><code>mutex_handle_t</code> → <code>void*</code></td><td style="color:var(--red)">8 字节</td></tr>
+    <tr><td><code>pthread_mutex_t</code></td><td>实际需要的空间</td><td style="color:var(--green)">48 字节</td></tr>
+    <tr><td></td><td><strong>差值</strong></td><td style="color:var(--red)"><strong>溢出 40 字节</strong></td></tr>
+  </table>
+</div>
+
+<div class="card">
+  <h3>Step 4 — 模拟溢出范围</h3>
+  <p>构造一个最小复现程序，验证假设：</p>
+  <pre>// test_overflow.c — 模拟最小场景
+#include &lt;pthread.h&gt;
+#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+typedef struct {
+    char padding[8];
+    void * file_mutex;   // 仅 8 字节
+    int   next_field;    // 相邻字段
+} ctx_t;
+
+int main() {
+    ctx_t *ctx = calloc(1, sizeof(ctx_t));
+    ctx->next_field = 0xDEADBEEF;  // 标记值
+
+    // 模拟原代码: 把 pthread_mutex_t (48B) 写入 void* (8B) 的空间
+    pthread_mutex_init((pthread_mutex_t*)&ctx->file_mutex, NULL);
+
+    printf("next_field = 0x%x (期望 0xDEADBEEF)\n", ctx->next_field);
+    // 输出: next_field = 0x00000000  ← 已被覆盖！
+    return 0;
+}</pre>
+  <p><strong>验证结果：</strong><code>next_field</code> 被 <code>pthread_mutex_init</code> 越界写入覆盖为 0。</p>
+</div>
+
+<div class="card">
+  <h3>Step 5 — 确认被覆盖的字段</h3>
+  <p>检查 <code>log_context_t</code> 结构体中 <code>file_mutex</code> 之后的字段：</p>
+  <div style="overflow-x:auto;">
+  <table>
+    <thead><tr><th>偏移</th><th>字段</th><th>大小</th><th>是否被覆盖</th></tr></thead>
+    <tbody>
+      <tr><td>file_mutex + 0</td><td><code>sem_t write_sem</code></td><td>~32B</td><td style="color:var(--red)">✅ 被覆盖 (semaphore 损坏)</td></tr>
+      <tr><td>file_mutex + 32</td><td><code>bool running</code></td><td>1B</td><td style="color:var(--red)">✅ 被覆盖</td></tr>
+      <tr><td>file_mutex + 36</td><td><code>_Atomic uint32_t total_logs</code></td><td>4B</td><td style="color:var(--red)">✅ 被覆盖</td></tr>
+      <tr><td>file_mutex + 40</td><td><code>_Atomic uint32_t dropped_logs</code></td><td>4B</td><td style="color:var(--red)">✅ 被覆盖</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>48 字节的 <code>pthread_mutex_t</code> 覆盖了 4 个相邻字段，导致所有下游操作使用损坏的数据。</p>
+</div>
+
+<div class="card">
+  <h3>Step 6 — 修复 &amp; 验证</h3>
+  <ol>
+    <li><strong>改类型：</strong><code>mutex_handle_t file_mutex</code> → <code>pthread_mutex_t file_mutex</code>（48 字节，刚好容纳）</li>
+    <li><strong>改调用：</strong>去掉平台抽象层的 mutex 封装，直接用 <code>pthread_mutex_lock/unlock/init/destroy</code></li>
+    <li><strong>改顺序：</strong><code>log_system_cleanup</code> 中先 join writer 线程，再 flush 缓冲区（避免竞争）</li>
+    <li><strong>编译运行：</strong>崩溃消失，吞吐量正常输出</li>
+  </ol>
+</div>
+
+<div class="card">
+  <h3>排查方法论总结</h3>
+  <table>
+    <thead><tr><th>#</th><th>方法</th><th>工具/手段</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>读崩溃栈，定位断言条件</td><td>glibc 源码 + 错误信息</td></tr>
+      <tr><td>2</td><td>排除逻辑错误，定位 crash 阶段</td><td>对比 warmup vs cleanup 时序</td></tr>
+      <tr><td>3</td><td>怀疑内存损坏 → 对比类型大小</td><td><code>sizeof()</code> 逐字段计算</td></tr>
+      <tr><td>4</td><td>构造最小复现用例验证假设</td><td>独立 C 程序模拟越界写入</td></tr>
+      <tr><td>5</td><td>遍历结构体字段，确认受影响范围</td><td>按偏移量逐字段分析</td></tr>
+      <tr><td>6</td><td>定点修复 + 编译验证</td><td>改代码 → make → 运行</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ────────── Test Results ────────── -->
+<h2>5. 测试结果</h2>
+
+<div class="card" style="display:flex; gap:2rem; flex-wrap:wrap;">
+  <div>
+    <div class="metric">15,185,773</div>
+    <div class="metric-label">每秒吞吐量 (logs/s)</div>
+  </div>
+  <div>
+    <div class="metric">151,858,695</div>
+    <div class="metric-label">10秒总日志数</div>
+  </div>
+  <div>
+    <div class="metric">0</div>
+    <div class="metric-label">丢包数</div>
+  </div>
+  <div>
+    <div class="metric">8</div>
+    <div class="metric-label">并发写线程</div>
+  </div>
+</div>
+
+<h3>5.1 各线程详情</h3>
+<div class="card">
+  <table>
+    <thead><tr><th>线程</th><th>日志条数</th><th>每秒吞吐</th><th>占比</th></tr></thead>
+    <tbody>
+      <tr><td>Thread 0</td><td>17,360,622</td><td>1,736,051/s</td><td>11.4%</td></tr>
+      <tr><td>Thread 1</td><td>17,469,657</td><td>1,746,955/s</td><td>11.5%</td></tr>
+      <tr><td>Thread 2</td><td>17,314,561</td><td>1,731,445/s</td><td>11.4%</td></tr>
+      <tr><td>Thread 3</td><td>22,210,940</td><td>2,221,080/s</td><td>14.6%</td></tr>
+      <tr><td>Thread 4</td><td>16,919,776</td><td>1,691,967/s</td><td>11.1%</td></tr>
+      <tr><td>Thread 5</td><td>22,094,930</td><td>2,209,479/s</td><td>14.5%</td></tr>
+      <tr><td>Thread 6</td><td>19,308,055</td><td>1,930,793/s</td><td>12.7%</td></tr>
+      <tr><td>Thread 7</td><td>19,180,154</td><td>1,918,003/s</td><td>12.6%</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ────────── Build & Run ────────── -->
+<h2>6. 编译 &amp; 运行</h2>
+<div class="card">
+  <h3>编译</h3>
+  <pre>cd log_benchmark
+make clean && make</pre>
+  <p style="color:var(--muted);">等价于：<code>gcc -O2 -std=c11 -pthread -Wall -o benchmark benchmark.c log.c platform_linux.c</code></p>
+
+  <h3>运行</h3>
+  <pre>./benchmark</pre>
+
+  <h3>修改测试参数</h3>
+  <p>编辑 <code>benchmark.c</code> 顶部的宏：</p>
+  <pre>#define NUM_THREADS     8    // 并发写线程数
+#define TEST_DURATION   10   // 测试时长(秒)
+#define WARMUP_DURATION 3    // 预热时长(秒)
+#define MSG_LEN         128  // 每条消息长度(字节)</pre>
+</div>
+
+<!-- ────────── Architecture ────────── -->
+<h2>7. 日志系统架构</h2>
+<div class="card">
+  <table>
+    <tr><th>环形缓冲区大小</th><td>4096 条目 × sizeof(log_entry_t)</td></tr>
+    <tr><th>写入方式</th><td>CAS 无锁 push (多生产者)，单消费者 pop</td></tr>
+    <tr><th>异步线程</th><td>1 个专用 writer 线程，批量处理（每次最多 100 条）</td></tr>
+    <tr><th>文件缓冲</th><td>2560 字节 write buffer，80% 满或 ERROR 级别强制冲刷</td></tr>
+    <tr><th>文件轮转</th><td>超过 10MB 自动切分，保留最近 5 个备份</td></tr>
+    <tr><th>消息上限</th><td>每条 128 字节 (LOG_MAX_MSG_LEN)</td></tr>
+    <tr><th>丢包处理</th><td>缓冲区满时丢弃并计数</td></tr>
+  </table>
+</div>
+
+</body>
+</html>
